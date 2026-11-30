@@ -4,7 +4,7 @@ No webcam or trained model needed. Run: python test_predict_live_ctc.py
 """
 import numpy as np
 import dataset as D
-from predict_live_ctc import LiveSession, HOW_LINES, key_lines
+from predict_live_ctc import LiveSession, HOW_LINES, key_lines, time_decoding
 
 
 def check(name, got, want):
@@ -34,7 +34,8 @@ class FakeRecognizer:
 
     def log_probs(self, clip):
         self.seen.append(len(clip.mask))
-        return sharp_output(self.words.pop(0))
+        w = self.words.pop(0)
+        return sharp_output(w) if isinstance(w, str) else w
 
 
 rng = np.random.default_rng(0)
@@ -122,10 +123,67 @@ results.append(check("h hides the guide", s.show_help, False))
 results.append(check("'how it works' box is short (fits top right)", 2 <= len(HOW_LINES) <= 6, True))
 keys = key_lines(LiveSession(FakeRecognizer([])))
 results.append(check("keys box: one key per line, every key the app uses",
-                     [line.split()[0] for line in keys], ["space", "backspace", "c", "w", "h", "q"]))
+                     [line.split()[0] for line in keys], ["space", "backspace", "c", "w", "l", "h", "q"]))
 s = LiveSession(FakeRecognizer([]))
-results.append(check("keys box shows the practice-word list is off", any("OFF" in line for line in key_lines(s)), True))
+results.append(check("keys box shows the practice-word list is off",
+                     any("practice" in line and "OFF" in line for line in key_lines(s)), True))
 s.toggle_word_list()
-results.append(check("keys box shows it is on after w", any("ON" in line for line in key_lines(s)), True))
+results.append(check("keys box shows it is on after w",
+                     any("practice" in line and "ON" in line for line in key_lines(s)), True))
+
+# --- Step 9 Part 1: the letter language model (Step 8, lm.py) in the live app ---
+import lm as LM
+tiny_lm = LM.CharLM(order=4).fit(["BOOK", "LOOK", "COOK", "BOOT", "LOVE", "MOVE", "DOVE", "QUIZ", "QUICK"])
+
+
+def unclear_booook():
+    """The sign model slightly prefers BOOOK (an unsure third O); spelling knowledge says BOOK."""
+    rows = [{"B": .9}, {"O": .9}, {"-": .9}, {"O": .9}, {"-": .75, "O": .2}, {"O": .75, "-": .2}, {"K": .9}]
+    out = []
+    for row in rows:
+        p = np.full(D.NUM_CLASSES, 1e-4)
+        for k, v in row.items():
+            p[D.BLANK if k == "-" else D.encode(k)[0]] = v
+        out.append(np.log(p / p.sum()))
+    return np.array(out)
+
+
+s = LiveSession(FakeRecognizer([unclear_booook()]))
+feed(s, "H" * 20 + "." * 40)
+results.append(check("without a language model: BOOOK (as before)", s.text, "BOOOK"))
+results.append(check("without a language model, l does nothing", (s.toggle_lm(), s.lm_on)[1], False))
+
+s = LiveSession(FakeRecognizer([unclear_booook()]), lm=tiny_lm)
+results.append(check("--lm: the language model starts on", s.lm_on, True))
+feed(s, "H" * 20 + "." * 40)
+results.append(check("language model on: BOOOK becomes BOOK", s.text, "BOOK"))
+results.append(check("language model on: confidence still between 0 and 1", 0 < s.confidence <= 1, True))
+results.append(check("language model on: guesses still sorted, word not repeated",
+                     ([c for _, c in s.next_guesses] == sorted([c for _, c in s.next_guesses], reverse=True),
+                      "BOOK" not in [w for w, _ in s.next_guesses]), (True, True)))
+
+s = LiveSession(FakeRecognizer([unclear_booook(), unclear_booook()]), lm=tiny_lm)
+s.toggle_lm()
+results.append(check("l turns it off", s.lm_on, False))
+feed(s, "H" * 20 + "." * 40)
+results.append(check("turned off: same output as without a language model", s.text, "BOOOK"))
+s.toggle_lm()
+feed(s, "H" * 20 + "." * 40, start=10.0)
+results.append(check("turned back on: BOOK again", s.text, "BOOOK BOOK"))
+
+results.append(check("keys box shows the language model ON",
+                     any(line.startswith("l ") and "ON" in line for line in key_lines(s)), True))
+s.toggle_lm()
+results.append(check("keys box shows it OFF after l",
+                     any(line.startswith("l ") and "OFF" in line for line in key_lines(s)), True))
+results.append(check("keys box says when no language model is loaded",
+                     any(line.startswith("l ") and "not loaded" in line for line in key_lines(LiveSession(FakeRecognizer([])))), True))
+
+# --- timing: milliseconds to decode each finished word, without and with the language model ---
+clip_stub = type("Clip", (), {"mask": np.ones(20, bool)})()
+t = time_decoding(FakeRecognizer(["CAT", "DOG", "CAT", "DOG"]), [clip_stub, clip_stub], tiny_lm)
+results.append(check("timing: one number per word for each decoder", {k: len(v) for k, v in t.items()},
+                     {"beam": 2, "beam + language model": 2}))
+results.append(check("timing: all times are positive milliseconds", all(x > 0 for v in t.values() for x in v), True))
 
 print("\nPASS: all predict_live_ctc tests passed" if all(results) else "\nFAIL: some predict_live_ctc tests failed")

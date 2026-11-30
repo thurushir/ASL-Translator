@@ -1,12 +1,13 @@
 """
 Live fingerspelling with the temporal model (LSTM + CTC). predict_live.py (the static model) is unchanged.
 
-Run: python predict_live_ctc.py [--model models/<name>.pt] [--word-list]
+Run: python predict_live_ctc.py [--model models/<name>.pt] [--word-list] [--lm]
   Fingerspell a word, then drop your hand (or press space): after 1 s the word appears in the text bar.
   The model reads the whole word at once, so words appear when you finish them, not letter by letter.
   The overlay shows the word from beam search, its confidence and the next two guesses.
 Keys: space = end the word now, backspace = delete last word, c = clear,
-      w = show/hide the closest word from word_list.txt (off by default), h = show/hide the on-screen guide, q = quit.
+      w = show/hide the closest word from word_list.txt (off by default), h = show/hide the on-screen guide,
+      l = letter language model on/off (with --lm; Step 9), q = quit.
 
 The word-list line only ever picks one of our 55 practice words, so it can't spell a new word (a name, say);
 the text bar always keeps the model's own spelling.
@@ -16,10 +17,12 @@ that never trained on you: --model models/step6_check_<yourname>.pt (trained on 
 import argparse
 import time
 import decode as DE
+import lm_decode as LD
 from live_ctc import WordBuilder, Recognizer
 
 DEFAULT_MODEL = "models/step6_final.pt"
 WORD_LIST = "word_list.txt"
+LM_WEIGHT, LM_BONUS = 1.5, 3.0  # Step 8: the language-model setting that was best across all three of us
 HOW_LINES = [  # top-right box of the on-screen guide (h hides both boxes)
     "1. Fingerspell a whole word",
     "2. Drop your hand: it appears in 1 s",
@@ -34,6 +37,7 @@ def key_lines(session):
             "backspace   delete last word",
             "c           clear all",
             f"w           practice words: {'ON' if session.show_word_list else 'OFF'}",
+            f"l           spelling model: {'not loaded' if session.lm is None else 'ON' if session.lm_on else 'OFF'}",
             "h           hide this guide",
             "q           quit"]
 
@@ -41,8 +45,11 @@ def key_lines(session):
 class LiveSession:
     """Webcam frames in, text and overlay out. Free of camera code so it can be tested (test_predict_live_ctc.py)."""
 
-    def __init__(self, recognizer, builder=None, on_word=None, words=None, show_word_list=False):
+    def __init__(self, recognizer, builder=None, on_word=None, words=None, show_word_list=False, lm=None,
+                 lm_weight=LM_WEIGHT, lm_bonus=LM_BONUS):
         self.recognizer = recognizer
+        self.lm, self.lm_on = lm, lm is not None  # Step 9: letter language model (lm.py); starts on when given
+        self.lm_weight, self.lm_bonus = lm_weight, lm_bonus
         self.builder = builder or WordBuilder()
         self.on_word = on_word  # called with (word, frames) for every finished word, e.g. to log it
         self.words = list(words or [])
@@ -68,7 +75,10 @@ class LiveSession:
         if clip is None:
             return
         lp = self.recognizer.log_probs(clip)
-        ranked = DE.confidence(DE.beam_search(lp))
+        if self.lm_on:  # same output format as plain beam search, so confidence and guesses work unchanged
+            ranked = DE.confidence(LD.lm_beam_search(lp, self.lm, self.lm_weight, self.lm_bonus, prune=LD.PRUNE))
+        else:
+            ranked = DE.confidence(DE.beam_search(lp))
         word, conf = ranked[0]
         if word:
             self.last_word, self.confidence = word, conf
@@ -81,6 +91,10 @@ class LiveSession:
     def toggle_word_list(self):
         self.show_word_list = not self.show_word_list
 
+    def toggle_lm(self):
+        """l key: language model on/off (does nothing if none was loaded)."""
+        self.lm_on = self.lm is not None and not self.lm_on
+
     def toggle_help(self):
         self.show_help = not self.show_help
 
@@ -92,6 +106,24 @@ class LiveSession:
         self._clear_overlay()
 
 
+def time_decoding(recognizer, clips, lm, weight=LM_WEIGHT, bonus=LM_BONUS):
+    """
+    Milliseconds from a finished word to its answer (model + decoding), per clip, for plain beam search and for
+    beam search + language model. What a user waits for after the 1 s pause.
+    """
+    out = {"beam": [], "beam + language model": []}
+    for clip in clips:
+        for name in out:
+            start = time.perf_counter()
+            lp = recognizer.log_probs(clip)
+            if name == "beam":
+                DE.beam_search(lp)
+            else:
+                LD.lm_beam_search(lp, lm, weight, bonus, prune=LD.PRUNE)
+            out[name].append((time.perf_counter() - start) * 1000)
+    return out
+
+
 def main():
     import cv2
     import hand_utils as h
@@ -101,16 +133,36 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--model", default=DEFAULT_MODEL, help=f"saved model (default {DEFAULT_MODEL})")
     p.add_argument("--word-list", action="store_true", help="start with the closest-known-word line shown (w toggles)")
+    p.add_argument("--lm", action="store_true",
+                   help="decode with the letter language model (models/char_lm.json, python lm.py build); l toggles it")
+    p.add_argument("--time", action="store_true",
+                   help="no webcam: replay every recorded clip and report ms per word with and without the language model")
     args = p.parse_args()
+    lm = None
+    if args.lm or args.time:
+        import lm as LM
+        lm = LM.CharLM.load()
+    if args.time:
+        import numpy as np
+        import dataset as D
+        from live_ctc import replay
+        clips = [c for p_ in sorted(D.load_clips(), key=lambda c: c.path) for c in replay(p_.path, WordBuilder())]
+        t = time_decoding(Recognizer.load(args.model), clips, lm)
+        print(f"{len(clips)} replayed words, model {args.model}:")
+        for name, ms in t.items():
+            print(f"  {name:<24} median {np.median(ms):6.1f} ms   90th percentile {np.percentile(ms, 90):6.1f} ms"
+                  f"   max {max(ms):6.1f} ms")
+        return
     start = time.time()
 
     def log(word, frames):
         extra = (f"  conf {session.confidence:.0%}" if word else "") + \
-                (f"  known word: {session.known_word}" if word and session.known_word else "")
+                (f"  known word: {session.known_word}" if word and session.known_word else "") + \
+                ("  [spelling model on]" if session.lm_on else "")
         print(f"[{time.time() - start:6.1f}s] {word or '(nothing)':<12} ({frames} frames){extra}")
 
     session = LiveSession(Recognizer.load(args.model), on_word=log, words=load_word_list(WORD_LIST),
-                          show_word_list=args.word_list)
+                          show_word_list=args.word_list, lm=lm)
     font = cv2.FONT_HERSHEY_TRIPLEX
 
     def conf_color(c):  # BGR: green when sure, orange, red when unsure
@@ -175,10 +227,12 @@ def main():
             session.toggle_word_list()
         elif key == ord("h"):
             session.toggle_help()
+        elif key == ord("l"):
+            session.toggle_lm()
         return False
 
     print(f"Model: {args.model}\nKeys: space = end word, backspace = delete word, c = clear, "
-          f"w = practice-word list on/off, h = guide on/off, q = quit.\n")
+          f"w = practice-word list on/off, l = spelling model on/off, h = guide on/off, q = quit.\n")
     h.start_video(h.init_hands(static_mode=False), process_frame, handle_key)
     session.end_word()
     if session.text:
