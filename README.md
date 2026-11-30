@@ -47,12 +47,17 @@ ASL-Translator/
 ├── decode.py # Beam search, word-list decoding, confidence
 ├── predict_live_ctc.py # Live app for the temporal model (LSTM + CTC)
 ├── kaggle_data.py # Converts Kaggle fingerspelling recordings into our clip format (Step 7)
-├── results/ # All scores (baseline, lstm_ctc*, step5_*, step6_*, step7_*, live tests)
+├── lm.py # Letter language model (Step 8)
+├── lm_decode.py # Beam search + letter language model, and its evaluation (Step 8)
+├── wordlm.py # Word-frequency re-ranking on top of the language model (Step 9)
+├── summary.py # Builds results/SUMMARY.md: every step in one table (Step 9)
+├── results/ # All scores; results/SUMMARY.md is the one-table overview
 ├── test_dataset.py, test_metrics.py, test_eval_baseline.py # Tests for the above
 ├── test_model_ctc.py, test_train_ctc.py, test_compare_runs.py # Tests for the LSTM code
 ├── test_motion.py, test_evaluate.py # Tests for Step 5
 ├── test_live_ctc.py, test_decode.py, test_predict_live_ctc.py # Tests for the live app and decoding
 ├── test_kaggle_data.py # Tests for the Kaggle conversion (fake data, no download needed)
+├── test_lm.py, test_lm_decode.py, test_wordlm.py, test_summary.py # Tests for Steps 8 and 9
 ├── check_features.py # Verifies feature extraction matches the original
 ├── test_transcript.py # Tests the on-screen text rules
 ├── baseline_results.json # Static model accuracy (reference baseline)

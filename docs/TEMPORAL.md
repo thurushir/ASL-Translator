@@ -299,11 +299,76 @@ Files: `results/step7_*_3seeds.md` (`_2f` = two files).
 - Retrain the 3 final models with pretraining (`--final --pretrain-kaggle --speed-aug`, seeds 0-2).
 - Outside signers (needs `collect_sequences.py --dir` and a scoring script), scored once at the end.
 
+## Step 8: letter language model (done, Saaya)
+
+Full write-up in Saaya's *Step 8 Results*; numbers in `results/step8_lm.md`.
+
+| File | What it does |
+|---|---|
+| `lm.py` | `CharLM`: a 5-gram letter model (each letter predicted from the 4 before it, Witten-Bell smoothing), learned by counting letters in 234,400 English words (`/usr/share/dict/words` on a Mac) **with our 55 words left out**. `python lm.py build` -> `models/char_lm.json` (seconds; not in git). `python lm.py show` prints example scores. |
+| `lm_decode.py` | `lm_beam_search(lp, lm, weight, bonus)`: the CTC prefix beam search plus `weight` × the language model's log-probability for each letter and `bonus` per letter (offsets its preference for short words). With no language model it is exactly `decode.beam_search`. `python lm_decode.py --model <run> --out <name>` scores greedy / beam / beam + language model on all 495 clips; (weight, bonus) comes from a fixed 36-pair grid, chosen for each held-out signer using only the other two. |
+| `test_lm.py`, `test_lm_decode.py` | 29 checks, no data needed. |
+
+**Result** (Step 5 speed-augmentation model, seed 0): greedy 20.7%, beam 20.8%, **beam + language model 16.5% CER**;
+fully correct words 39.8% -> 56.4%. It mostly fixes Anna's junk first letter (FAPPLE -> APPLE) and doubled or dropped
+letters (APPPLE, BIRTHAY), but slightly hurts 2–3 letter words (22.4% -> 23.7%; CAT -> FAT, HI -> I, MY -> MAY).
+
+## Step 9: language model live, on the Kaggle model, word step, summary (done, Thurushi)
+
+| File / option | What it does |
+|---|---|
+| `predict_live_ctc.py --lm` | The live app decodes with the letter language model (the setting best across all three of us, 1.5 / 3.0); the `l` key turns it on and off, and the Keys box shows its state. `--time`: no webcam, replays every recorded clip and reports milliseconds per word with and without it. |
+| `wordlm.py` | Word-frequency step: re-ranks beam search + language model's top 10 words by + weight × the word's Zipf frequency (`wordfreq`; 0 for unknown words such as names, so they are never ruled out). `python wordlm.py --model <run> --lm-results <lm_decode results> --out <name>`: the weight is chosen for each held-out signer from a fixed grid using only the other two, with the full frequency list and **without our 55 words** in it. It first checks that with the step off it reproduces `lm_decode`'s answers exactly. |
+| `lm_decode.py --holdout-words` | Adds new-word vs seen-word rows for sign models trained with `--holdout-words`. |
+| `summary.py` | `results/SUMMARY.md`: the whole project in one table, read from the result files; stops and names any missing file. |
+| `requirements.txt` | Adds `wordfreq` (keeps `numpy<2`). |
+| `test_wordlm.py`, `test_summary.py` | New tests; `test_predict_live_ctc.py` and `test_lm_decode.py` gained checks. |
+
+### How to verify
+```bash
+python test_predict_live_ctc.py; python test_wordlm.py; python test_lm_decode.py; python test_summary.py   # PASS each
+python lm.py build                                         # models/char_lm.json (seconds)
+python train_ctc.py --pretrain-kaggle --speed-aug --save --name step9_kaggle    # also --seed 1/2 (_seed1/_seed2)
+python train_ctc.py --speed-aug --save --seed 1 --name step9_speed_seed1        # no Kaggle, same laptop (and seed 2)
+python lm_decode.py --model step9_kaggle --out step9_lm_kaggle                  # language model on the Kaggle model
+python wordlm.py --model step9_kaggle --lm-results step9_lm_kaggle --out step9_wordlm_kaggle
+python train_ctc.py --pretrain-kaggle --speed-aug --save --holdout-words CAT,DOG,MILK,WATER,BOX,LOVE,GOOD,ZERO --name step9_kaggle_new_words
+python lm_decode.py --model step9_kaggle_new_words --holdout-words CAT,DOG,MILK,WATER,BOX,LOVE,GOOD,ZERO --out step9_lm_kaggle_new_words
+python summary.py                                          # results/SUMMARY.md
+python predict_live_ctc.py --time                          # ms per word, no webcam
+python predict_live_ctc.py --lm                            # live, l toggles the language model
+```
+Thurushi's laptop reproduces Saaya's runs exactly (no-Kaggle seeds 0–2: 20.7 / 25.7 / 24.1%).
+
+### Results (all 3 runs per row, one laptop; full table in `results/SUMMARY.md`)
+| System (held-out signer) | CER | Words fully right | New-word CER |
+|---|---|---|---|
+| + speed augmentation (Step 5) | 23.5% | 35.0% | 32.1% |
+| + Kaggle pretraining | 22.6% | 39.5% | 31.9% |
+| + letter language model | **18.9%** | **55.5%** | **23.0%** |
+| + word-frequency step, full English list (flattered) | 16.8% | 64.7% | – |
+| + word-frequency step, our 55 words removed (fair) | 18.9% (weight 0 chosen) | 55.5% | – |
+
+- **Kaggle pretraining (2 files) is not a clear gain on this laptop.** Greedy 22.6% vs 23.5%, but worse on seed 0
+  (21.7% vs 20.7%); new words 31.9% vs 32.1%. With the language model it is better on every run, but only by about
+  0.4 points (18.9% vs 19.3%). Anna's Step 7 gain (21.3% vs 23.8%) was on her laptop; more Kaggle files may be needed.
+- **The letter language model is the big gain, and it carries over:** about 4 points on both sign models, and on words
+  the sign model never trained on 31.9% -> 23.0% (the language model never contains any of our 55 words).
+- **The word-frequency step only helps common words.** With the full list it fixes most words the letter model broke
+  (YESS -> YES, MAY -> MY, PHI -> HI, CALT -> CAT; not FAT or I, which are as common or more common). With our 55 words
+  removed, the fair weight choice is 0 for every signer and every run: it can't help a word it doesn't know. Real
+  fingerspelling is mostly names and rare words (like the Kaggle phrases), so the letter model is the part that matters.
+- **Live speed:** about 8 ms per word with the language model (median of 495 replayed words; max 32 ms), so the 1 s pause
+  dominates. Plain beam search is slower (about 70 ms) because it tries all 27 outputs every frame.
+- Not done: final models with Kaggle (cancelled: Kaggle is not a clear gain here), the live check of `--lm` (Thurushi),
+  the word step on unseen Kaggle signers' names, outside signers.
+
 ## Decisions carried forward
 - **Baseline is frozen.** Do not tune the static model; B is the reference.
 - **Best model:** LSTM + speed augmentation. Motion features and the Transformer stay in the code, off, as measured negative results.
 - **Every setting is fixed before it is tested**, chosen with validation data from the training signers, never with a held-out or outside signer's scores. Judge changes on 3 runs.
-- **Kaggle pretraining (2 files) is in**: 21.3% vs 23.8% CER, and new Kaggle signers 56.0% vs 83.0%. Final models should use it; outside signers are scored on those, once, after everything else.
+- **Kaggle pretraining (2 files):** a clear gain on Anna's laptop (21.3% vs 23.8%) and on unseen Kaggle signers (56.0% vs 83.0%), but not a clear gain on Thurushi's laptop in Step 9 (22.6% vs 23.5%, worse on one run; no change on new words). Decide with more files before the final models use it.
+- **Best decoding: beam search + letter language model** (Step 8). The word-frequency step is reported both ways (with and without our 55 words); without them it changes nothing.
 - **Outside signers are scored once**, on the final models, after everything else.
 - **Word-list decoding is reported next to plain decoding, never instead of it.**
 - Words with J or Z are reported separately. Never commit `data_seq/`, outside clips, `data/`, `model.pickle` or `models/`; do commit `results/`.
