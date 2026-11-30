@@ -101,7 +101,25 @@ def _scores(truths, preds, signer_of):
     return out
 
 
-def run(model_name, out, lm_path=L.DEFAULT_PATH, log=print):
+def new_word_scores(truths, preds_by_method, held_words):
+    """
+    Step 9: for a sign model trained with --holdout-words, scores per decoding method split into the held-out
+    ("new words") and the rest ("seen words"). {} when there are no held-out words.
+    """
+    held = {w.strip().upper() for w in held_words if w.strip()}
+    if not held:
+        return {}
+    out = {}
+    for m, preds in preds_by_method.items():
+        out[m] = {}
+        for group, keep in (("new words", True), ("seen words", False)):
+            idx = [i for i, t in enumerate(truths) if (t in held) == keep]
+            sc = M.score([truths[i] for i in idx], [preds[i] for i in idx])
+            out[m][group] = {k: sc[k] for k in ("cer", "word_acc", "letter_recall", "n")}
+    return out
+
+
+def run(model_name, out, lm_path=L.DEFAULT_PATH, log=print, holdout_words=()):
     import torch
     import model_ctc as MC
 
@@ -142,6 +160,7 @@ def run(model_name, out, lm_path=L.DEFAULT_PATH, log=print):
            "grid": GRID, "prune": PRUNE, "chosen": {s: list(c) for s, c in chosen.items()},
            "grid_cer": {f"{w},{b}": {s: v for s, v in t.items()} for (w, b), t in table.items()},
            "scores": {m: _scores(truths, p, signer_of) for m, p in methods.items()},
+           "holdout_words": list(holdout_words), "new_words": new_word_scores(truths, methods, holdout_words),
            "predictions": [{"path": paths[i], "word": truths[i], "signer": signer_of[i], "greedy": greedy[i],
                             "beam": beam[i], "beam_lm": with_lm[i]} for i in range(len(truths))]}
     os.makedirs(RESULTS_DIR, exist_ok=True)
@@ -168,6 +187,16 @@ def write_markdown(res, path):
         L_.append(f"| {m} | " + " | ".join(pct(sc[s]["cer"]) for s in signers)
                   + f" | **{pct(sc['all']['cer'])}** | {pct(sc['all']['word_acc'])} | {pct(sc['all']['letter_recall'])} |")
     L_ += ["", "CER per held-out signer (lower is better).", ""]
+    if res.get("new_words"):
+        L_ += ["## New words vs seen words", "",
+               f"The sign model never trained on these words: {', '.join(res['holdout_words'])}. "
+               "(The language model never contains any of our 55 words.)", "",
+               "| Decoding | New words: CER | New words: word acc | Seen words: CER | Seen words: word acc |",
+               "|---|---|---|---|---|"]
+        for m, g in res["new_words"].items():
+            L_.append(f"| {m} | {pct(g['new words']['cer'])} | {pct(g['new words']['word_acc'])} "
+                      f"| {pct(g['seen words']['cer'])} | {pct(g['seen words']['word_acc'])} |")
+        L_ += [""]
     preds = res["predictions"]
     fixed = [p for p in preds if p["beam"] != p["word"] and p["beam_lm"] == p["word"]]
     broke = [p for p in preds if p["beam"] == p["word"] and p["beam_lm"] != p["word"]]
@@ -185,8 +214,10 @@ def main():
     p.add_argument("--model", default="step5_speed", help="saved per-signer models models/<model>_<signer>.pt")
     p.add_argument("--out", default="step8_lm")
     p.add_argument("--lm", default=L.DEFAULT_PATH)
+    p.add_argument("--holdout-words", default="",
+                   help="the words the sign model was trained without (train_ctc.py --holdout-words): adds new vs seen rows")
     a = p.parse_args()
-    run(a.model, a.out, a.lm)
+    run(a.model, a.out, a.lm, holdout_words=[w for w in a.holdout_words.split(",") if w.strip()])
 
 
 if __name__ == "__main__":

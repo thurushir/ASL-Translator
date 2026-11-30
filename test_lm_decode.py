@@ -72,4 +72,16 @@ results.append(check("ties go to the smaller weight", LD.choose_weights(tie, "a"
 # --- the grid of settings is fixed in the code, and includes 'off' ---
 results.append(check("settings grid includes the language model switched off", (0.0, 0.0) in LD.GRID, True))
 
+# --- Step 9: new vs seen words (for runs trained with --holdout-words) ---
+truths = ["CAT", "DOG", "HELLO", "BOOK"]
+preds = {"Greedy": ["CAT", "DG", "HELO", "BOOK"], "Beam search + language model": ["CAT", "DOG", "HELLO", "BOK"]}
+split = LD.new_word_scores(truths, preds, held_words=["CAT", "DOG"])
+results.append(check("new words are the held-out ones", split["Greedy"]["new words"]["n"], 2))
+results.append(check("seen words are the rest", split["Greedy"]["seen words"]["n"], 2))
+results.append(check("greedy: new-word CER = 1 edit / 6 letters", round(split["Greedy"]["new words"]["cer"], 4), round(1 / 6, 4)))
+results.append(check("greedy: seen-word CER = 1 edit / 9 letters", round(split["Greedy"]["seen words"]["cer"], 4), round(1 / 9, 4)))
+results.append(check("language model: new words all right", split["Beam search + language model"]["new words"]["word_acc"], 1.0))
+results.append(check("held-out words are matched case-insensitively", LD.new_word_scores(["CAT"], {"G": ["CAT"]}, ["cat"])["G"]["new words"]["n"], 1))
+results.append(check("no held-out words: no split", LD.new_word_scores(truths, preds, held_words=[]), {}))
+
 print("\nPASS: all lm_decode tests passed" if all(results) else "\nFAIL: some lm_decode tests failed")
