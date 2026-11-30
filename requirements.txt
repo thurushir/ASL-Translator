@@ -10,3 +10,5 @@ torch>=2.2
 # Step 7 (kaggle_data.py): reading the Kaggle .parquet files. These ranges still work with numpy<2.0
 pandas>=2.0,<2.3
 pyarrow>=14,<18
+# Step 9 (wordlm.py): English word frequencies for re-ranking candidate words
+wordfreq>=3.0,<4
