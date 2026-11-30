@@ -1,0 +1,4769 @@
+{
+ "date": "2026-11-30",
+ "model": "step9_kaggle_new_words_seed1",
+ "lm": "models/char_lm.json",
+ "lm_order": 5,
+ "grid": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.5
+  ],
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.5
+  ],
+  [
+   0.0,
+   2.0
+  ],
+  [
+   0.0,
+   3.0
+  ],
+  [
+   0.25,
+   0.0
+  ],
+  [
+   0.25,
+   0.5
+  ],
+  [
+   0.25,
+   1.0
+  ],
+  [
+   0.25,
+   1.5
+  ],
+  [
+   0.25,
+   2.0
+  ],
+  [
+   0.25,
+   3.0
+  ],
+  [
+   0.5,
+   0.0
+  ],
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.5,
+   1.0
+  ],
+  [
+   0.5,
+   1.5
+  ],
+  [
+   0.5,
+   2.0
+  ],
+  [
+   0.5,
+   3.0
+  ],
+  [
+   0.75,
+   0.0
+  ],
+  [
+   0.75,
+   0.5
+  ],
+  [
+   0.75,
+   1.0
+  ],
+  [
+   0.75,
+   1.5
+  ],
+  [
+   0.75,
+   2.0
+  ],
+  [
+   0.75,
+   3.0
+  ],
+  [
+   1.0,
+   0.0
+  ],
+  [
+   1.0,
+   0.5
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   1.0,
+   1.5
+  ],
+  [
+   1.0,
+   2.0
+  ],
+  [
+   1.0,
+   3.0
+  ],
+  [
+   1.5,
+   0.0
+  ],
+  [
+   1.5,
+   0.5
+  ],
+  [
+   1.5,
+   1.0
+  ],
+  [
+   1.5,
+   1.5
+  ],
+  [
+   1.5,
+   2.0
+  ],
+  [
+   1.5,
+   3.0
+  ]
+ ],
+ "prune": 0.001,
+ "chosen": {
+  "anna": [
+   1.5,
+   2.0
+  ],
+  "saaya": [
+   1.0,
+   0.0
+  ],
+  "thurushi": [
+   1.5,
+   0.0
+  ]
+ },
+ "grid_cer": {
+  "0.0,0.0": {
+   "thurushi": [
+    174,
+    705
+   ],
+   "anna": [
+    246,
+    705
+   ],
+   "saaya": [
+    87,
+    705
+   ]
+  },
+  "0.0,0.5": {
+   "thurushi": [
+    183,
+    705
+   ],
+   "anna": [
+    268,
+    705
+   ],
+   "saaya": [
+    109,
+    705
+   ]
+  },
+  "0.0,1.0": {
+   "thurushi": [
+    199,
+    705
+   ],
+   "anna": [
+    303,
+    705
+   ],
+   "saaya": [
+    142,
+    705
+   ]
+  },
+  "0.0,1.5": {
+   "thurushi": [
+    230,
+    705
+   ],
+   "anna": [
+    370,
+    705
+   ],
+   "saaya": [
+    197,
+    705
+   ]
+  },
+  "0.0,2.0": {
+   "thurushi": [
+    265,
+    705
+   ],
+   "anna": [
+    431,
+    705
+   ],
+   "saaya": [
+    270,
+    705
+   ]
+  },
+  "0.0,3.0": {
+   "thurushi": [
+    393,
+    705
+   ],
+   "anna": [
+    603,
+    705
+   ],
+   "saaya": [
+    508,
+    705
+   ]
+  },
+  "0.25,0.0": {
+   "thurushi": [
+    148,
+    705
+   ],
+   "anna": [
+    174,
+    705
+   ],
+   "saaya": [
+    53,
+    705
+   ]
+  },
+  "0.25,0.5": {
+   "thurushi": [
+    144,
+    705
+   ],
+   "anna": [
+    187,
+    705
+   ],
+   "saaya": [
+    55,
+    705
+   ]
+  },
+  "0.25,1.0": {
+   "thurushi": [
+    145,
+    705
+   ],
+   "anna": [
+    215,
+    705
+   ],
+   "saaya": [
+    61,
+    705
+   ]
+  },
+  "0.25,1.5": {
+   "thurushi": [
+    146,
+    705
+   ],
+   "anna": [
+    230,
+    705
+   ],
+   "saaya": [
+    71,
+    705
+   ]
+  },
+  "0.25,2.0": {
+   "thurushi": [
+    144,
+    705
+   ],
+   "anna": [
+    258,
+    705
+   ],
+   "saaya": [
+    83,
+    705
+   ]
+  },
+  "0.25,3.0": {
+   "thurushi": [
+    197,
+    705
+   ],
+   "anna": [
+    332,
+    705
+   ],
+   "saaya": [
+    142,
+    705
+   ]
+  },
+  "0.5,0.0": {
+   "thurushi": [
+    144,
+    705
+   ],
+   "anna": [
+    153,
+    705
+   ],
+   "saaya": [
+    45,
+    705
+   ]
+  },
+  "0.5,0.5": {
+   "thurushi": [
+    146,
+    705
+   ],
+   "anna": [
+    151,
+    705
+   ],
+   "saaya": [
+    49,
+    705
+   ]
+  },
+  "0.5,1.0": {
+   "thurushi": [
+    139,
+    705
+   ],
+   "anna": [
+    156,
+    705
+   ],
+   "saaya": [
+    48,
+    705
+   ]
+  },
+  "0.5,1.5": {
+   "thurushi": [
+    133,
+    705
+   ],
+   "anna": [
+    169,
+    705
+   ],
+   "saaya": [
+    49,
+    705
+   ]
+  },
+  "0.5,2.0": {
+   "thurushi": [
+    133,
+    705
+   ],
+   "anna": [
+    187,
+    705
+   ],
+   "saaya": [
+    50,
+    705
+   ]
+  },
+  "0.5,3.0": {
+   "thurushi": [
+    142,
+    705
+   ],
+   "anna": [
+    237,
+    705
+   ],
+   "saaya": [
+    78,
+    705
+   ]
+  },
+  "0.75,0.0": {
+   "thurushi": [
+    145,
+    705
+   ],
+   "anna": [
+    132,
+    705
+   ],
+   "saaya": [
+    41,
+    705
+   ]
+  },
+  "0.75,0.5": {
+   "thurushi": [
+    139,
+    705
+   ],
+   "anna": [
+    141,
+    705
+   ],
+   "saaya": [
+    34,
+    705
+   ]
+  },
+  "0.75,1.0": {
+   "thurushi": [
+    135,
+    705
+   ],
+   "anna": [
+    150,
+    705
+   ],
+   "saaya": [
+    42,
+    705
+   ]
+  },
+  "0.75,1.5": {
+   "thurushi": [
+    129,
+    705
+   ],
+   "anna": [
+    156,
+    705
+   ],
+   "saaya": [
+    43,
+    705
+   ]
+  },
+  "0.75,2.0": {
+   "thurushi": [
+    128,
+    705
+   ],
+   "anna": [
+    161,
+    705
+   ],
+   "saaya": [
+    41,
+    705
+   ]
+  },
+  "0.75,3.0": {
+   "thurushi": [
+    128,
+    705
+   ],
+   "anna": [
+    182,
+    705
+   ],
+   "saaya": [
+    51,
+    705
+   ]
+  },
+  "1.0,0.0": {
+   "thurushi": [
+    140,
+    705
+   ],
+   "anna": [
+    125,
+    705
+   ],
+   "saaya": [
+    37,
+    705
+   ]
+  },
+  "1.0,0.5": {
+   "thurushi": [
+    139,
+    705
+   ],
+   "anna": [
+    128,
+    705
+   ],
+   "saaya": [
+    35,
+    705
+   ]
+  },
+  "1.0,1.0": {
+   "thurushi": [
+    135,
+    705
+   ],
+   "anna": [
+    137,
+    705
+   ],
+   "saaya": [
+    35,
+    705
+   ]
+  },
+  "1.0,1.5": {
+   "thurushi": [
+    133,
+    705
+   ],
+   "anna": [
+    144,
+    705
+   ],
+   "saaya": [
+    37,
+    705
+   ]
+  },
+  "1.0,2.0": {
+   "thurushi": [
+    130,
+    705
+   ],
+   "anna": [
+    150,
+    705
+   ],
+   "saaya": [
+    37,
+    705
+   ]
+  },
+  "1.0,3.0": {
+   "thurushi": [
+    129,
+    705
+   ],
+   "anna": [
+    163,
+    705
+   ],
+   "saaya": [
+    43,
+    705
+   ]
+  },
+  "1.5,0.0": {
+   "thurushi": [
+    141,
+    705
+   ],
+   "anna": [
+    126,
+    705
+   ],
+   "saaya": [
+    33,
+    705
+   ]
+  },
+  "1.5,0.5": {
+   "thurushi": [
+    138,
+    705
+   ],
+   "anna": [
+    128,
+    705
+   ],
+   "saaya": [
+    32,
+    705
+   ]
+  },
+  "1.5,1.0": {
+   "thurushi": [
+    139,
+    705
+   ],
+   "anna": [
+    131,
+    705
+   ],
+   "saaya": [
+    32,
+    705
+   ]
+  },
+  "1.5,1.5": {
+   "thurushi": [
+    135,
+    705
+   ],
+   "anna": [
+    136,
+    705
+   ],
+   "saaya": [
+    31,
+    705
+   ]
+  },
+  "1.5,2.0": {
+   "thurushi": [
+    132,
+    705
+   ],
+   "anna": [
+    141,
+    705
+   ],
+   "saaya": [
+    29,
+    705
+   ]
+  },
+  "1.5,3.0": {
+   "thurushi": [
+    131,
+    705
+   ],
+   "anna": [
+    151,
+    705
+   ],
+   "saaya": [
+    36,
+    705
+   ]
+  }
+ },
+ "scores": {
+  "Greedy": {
+   "anna": {
+    "cer": 0.3475177304964539,
+    "word_acc": 0.15151515151515152,
+    "letter_recall": 0.875177304964539,
+    "n": 165
+   },
+   "saaya": {
+    "cer": 0.09645390070921986,
+    "word_acc": 0.6484848484848484,
+    "letter_recall": 0.9418439716312057,
+    "n": 165
+   },
+   "thurushi": {
+    "cer": 0.24113475177304963,
+    "word_acc": 0.2909090909090909,
+    "letter_recall": 0.7801418439716312,
+    "n": 165
+   },
+   "all": {
+    "cer": 0.22836879432624113,
+    "word_acc": 0.36363636363636365,
+    "letter_recall": 0.8657210401891253,
+    "n": 495
+   }
+  },
+  "Beam search": {
+   "anna": {
+    "cer": 0.34893617021276596,
+    "word_acc": 0.15151515151515152,
+    "letter_recall": 0.8865248226950354,
+    "n": 165
+   },
+   "saaya": {
+    "cer": 0.12340425531914893,
+    "word_acc": 0.6,
+    "letter_recall": 0.9404255319148936,
+    "n": 165
+   },
+   "thurushi": {
+    "cer": 0.24680851063829787,
+    "word_acc": 0.2909090909090909,
+    "letter_recall": 0.7858156028368795,
+    "n": 165
+   },
+   "all": {
+    "cer": 0.2397163120567376,
+    "word_acc": 0.3474747474747475,
+    "letter_recall": 0.8709219858156029,
+    "n": 495
+   }
+  },
+  "Beam search + language model": {
+   "anna": {
+    "cer": 0.2,
+    "word_acc": 0.5515151515151515,
+    "letter_recall": 0.8964539007092198,
+    "n": 165
+   },
+   "saaya": {
+    "cer": 0.0524822695035461,
+    "word_acc": 0.806060606060606,
+    "letter_recall": 0.9645390070921985,
+    "n": 165
+   },
+   "thurushi": {
+    "cer": 0.2,
+    "word_acc": 0.43636363636363634,
+    "letter_recall": 0.8070921985815603,
+    "n": 165
+   },
+   "all": {
+    "cer": 0.1508274231678487,
+    "word_acc": 0.597979797979798,
+    "letter_recall": 0.8893617021276595,
+    "n": 495
+   }
+  }
+ },
+ "holdout_words": [
+  "CAT",
+  "DOG",
+  "MILK",
+  "WATER",
+  "BOX",
+  "LOVE",
+  "GOOD",
+  "ZERO"
+ ],
+ "new_words": {
+  "Greedy": {
+   "new words": {
+    "cer": 0.35555555555555557,
+    "word_acc": 0.2361111111111111,
+    "letter_recall": 0.7962962962962963,
+    "n": 72
+   },
+   "seen words": {
+    "cer": 0.2097560975609756,
+    "word_acc": 0.38534278959810875,
+    "letter_recall": 0.8758807588075881,
+    "n": 423
+   }
+  },
+  "Beam search": {
+   "new words": {
+    "cer": 0.37777777777777777,
+    "word_acc": 0.19444444444444445,
+    "letter_recall": 0.8,
+    "n": 72
+   },
+   "seen words": {
+    "cer": 0.21951219512195122,
+    "word_acc": 0.3735224586288416,
+    "letter_recall": 0.8813008130081301,
+    "n": 423
+   }
+  },
+  "Beam search + language model": {
+   "new words": {
+    "cer": 0.2222222222222222,
+    "word_acc": 0.4305555555555556,
+    "letter_recall": 0.8518518518518519,
+    "n": 72
+   },
+   "seen words": {
+    "cer": 0.14037940379403793,
+    "word_acc": 0.6264775413711584,
+    "letter_recall": 0.8948509485094851,
+    "n": 423
+   }
+  }
+ },
+ "predictions": [
+  {
+   "path": "./data_seq/APPLE/anna_0.npz",
+   "word": "APPLE",
+   "signer": "anna",
+   "greedy": "BAPPPLE",
+   "beam": "BAPPPLE",
+   "beam_lm": "APPLE"
+  },
+  {
+   "path": "./data_seq/APPLE/anna_1.npz",
+   "word": "APPLE",
+   "signer": "anna",
+   "greedy": "BAPPPLE",
+   "beam": "BAPPPLE",
+   "beam_lm": "APPLE"
+  },
+  {
+   "path": "./data_seq/APPLE/anna_2.npz",
+   "word": "APPLE",
+   "signer": "anna",
+   "greedy": "BAPQUPPLE",
+   "beam": "BAPQPPPLE",
+   "beam_lm": "APPLE"
+  },
+  {
+   "path": "./data_seq/BALL/anna_0.npz",
+   "word": "BALL",
+   "signer": "anna",
+   "greedy": "BAL",
+   "beam": "BAL",
+   "beam_lm": "BAL"
+  },
+  {
+   "path": "./data_seq/BALL/anna_1.npz",
+   "word": "BALL",
+   "signer": "anna",
+   "greedy": "BAL",
+   "beam": "BBAL",
+   "beam_lm": "BALL"
+  },
+  {
+   "path": "./data_seq/BALL/anna_2.npz",
+   "word": "BALL",
+   "signer": "anna",
+   "greedy": "BALL",
+   "beam": "BALL",
+   "beam_lm": "BALL"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/anna_0.npz",
+   "word": "BIRTHDAY",
+   "signer": "anna",
+   "greedy": "BIRHAYAY",
+   "beam": "BIRHAYAY",
+   "beam_lm": "BIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/anna_1.npz",
+   "word": "BIRTHDAY",
+   "signer": "anna",
+   "greedy": "BIRHAY",
+   "beam": "BIRHAY",
+   "beam_lm": "BIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/anna_2.npz",
+   "word": "BIRTHDAY",
+   "signer": "anna",
+   "greedy": "FRIRHAY",
+   "beam": "FRIRHAY",
+   "beam_lm": "FIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BOOK/anna_0.npz",
+   "word": "BOOK",
+   "signer": "anna",
+   "greedy": "BOOK",
+   "beam": "BOOK",
+   "beam_lm": "BOOK"
+  },
+  {
+   "path": "./data_seq/BOOK/anna_1.npz",
+   "word": "BOOK",
+   "signer": "anna",
+   "greedy": "FOOK",
+   "beam": "FOOK",
+   "beam_lm": "BOOK"
+  },
+  {
+   "path": "./data_seq/BOOK/anna_2.npz",
+   "word": "BOOK",
+   "signer": "anna",
+   "greedy": "FBOOK",
+   "beam": "FBOOK",
+   "beam_lm": "BOOK"
+  },
+  {
+   "path": "./data_seq/BOX/anna_0.npz",
+   "word": "BOX",
+   "signer": "anna",
+   "greedy": "FBOX",
+   "beam": "FBOX",
+   "beam_lm": "BOX"
+  },
+  {
+   "path": "./data_seq/BOX/anna_1.npz",
+   "word": "BOX",
+   "signer": "anna",
+   "greedy": "FBOX",
+   "beam": "FBOX",
+   "beam_lm": "BOX"
+  },
+  {
+   "path": "./data_seq/BOX/anna_2.npz",
+   "word": "BOX",
+   "signer": "anna",
+   "greedy": "BOX",
+   "beam": "BOX",
+   "beam_lm": "BOX"
+  },
+  {
+   "path": "./data_seq/CAT/anna_0.npz",
+   "word": "CAT",
+   "signer": "anna",
+   "greedy": "CA",
+   "beam": "CA",
+   "beam_lm": "COAT"
+  },
+  {
+   "path": "./data_seq/CAT/anna_1.npz",
+   "word": "CAT",
+   "signer": "anna",
+   "greedy": "CA",
+   "beam": "CA",
+   "beam_lm": "COAT"
+  },
+  {
+   "path": "./data_seq/CAT/anna_2.npz",
+   "word": "CAT",
+   "signer": "anna",
+   "greedy": "CAT",
+   "beam": "CAT",
+   "beam_lm": "COAT"
+  },
+  {
+   "path": "./data_seq/COFFEE/anna_0.npz",
+   "word": "COFFEE",
+   "signer": "anna",
+   "greedy": "CCOFFEE",
+   "beam": "CCOFFEE",
+   "beam_lm": "COFFEE"
+  },
+  {
+   "path": "./data_seq/COFFEE/anna_1.npz",
+   "word": "COFFEE",
+   "signer": "anna",
+   "greedy": "LCOFFEE",
+   "beam": "LCOFFEE",
+   "beam_lm": "COFFEE"
+  },
+  {
+   "path": "./data_seq/COFFEE/anna_2.npz",
+   "word": "COFFEE",
+   "signer": "anna",
+   "greedy": "CCOFFEE",
+   "beam": "CCOFFEE",
+   "beam_lm": "COFFEE"
+  },
+  {
+   "path": "./data_seq/DAD/anna_0.npz",
+   "word": "DAD",
+   "signer": "anna",
+   "greedy": "FRARD",
+   "beam": "FORARD",
+   "beam_lm": "CORDAR"
+  },
+  {
+   "path": "./data_seq/DAD/anna_1.npz",
+   "word": "DAD",
+   "signer": "anna",
+   "greedy": "CALD",
+   "beam": "CAL",
+   "beam_lm": "CAL"
+  },
+  {
+   "path": "./data_seq/DAD/anna_2.npz",
+   "word": "DAD",
+   "signer": "anna",
+   "greedy": "BACL",
+   "beam": "BACL",
+   "beam_lm": "BACK"
+  },
+  {
+   "path": "./data_seq/DOG/anna_0.npz",
+   "word": "DOG",
+   "signer": "anna",
+   "greedy": "FG",
+   "beam": "FGG",
+   "beam_lm": "BOG"
+  },
+  {
+   "path": "./data_seq/DOG/anna_1.npz",
+   "word": "DOG",
+   "signer": "anna",
+   "greedy": "FROG",
+   "beam": "FROGG",
+   "beam_lm": "FROG"
+  },
+  {
+   "path": "./data_seq/DOG/anna_2.npz",
+   "word": "DOG",
+   "signer": "anna",
+   "greedy": "FOG",
+   "beam": "FOG",
+   "beam_lm": "FOG"
+  },
+  {
+   "path": "./data_seq/EGG/anna_0.npz",
+   "word": "EGG",
+   "signer": "anna",
+   "greedy": "FEZP",
+   "beam": "FEZP",
+   "beam_lm": "FEZ"
+  },
+  {
+   "path": "./data_seq/EGG/anna_1.npz",
+   "word": "EGG",
+   "signer": "anna",
+   "greedy": "FELZP",
+   "beam": "FELZP",
+   "beam_lm": "FELT"
+  },
+  {
+   "path": "./data_seq/EGG/anna_2.npz",
+   "word": "EGG",
+   "signer": "anna",
+   "greedy": "FEG",
+   "beam": "FEGZG",
+   "beam_lm": "FEZ"
+  },
+  {
+   "path": "./data_seq/ENJOY/anna_0.npz",
+   "word": "ENJOY",
+   "signer": "anna",
+   "greedy": "FENJOY",
+   "beam": "FENJOY",
+   "beam_lm": "ENJOY"
+  },
+  {
+   "path": "./data_seq/ENJOY/anna_1.npz",
+   "word": "ENJOY",
+   "signer": "anna",
+   "greedy": "JENJOY",
+   "beam": "JENJOY",
+   "beam_lm": "ENJOY"
+  },
+  {
+   "path": "./data_seq/ENJOY/anna_2.npz",
+   "word": "ENJOY",
+   "signer": "anna",
+   "greedy": "FENJOY",
+   "beam": "FENJOY",
+   "beam_lm": "ENJOY"
+  },
+  {
+   "path": "./data_seq/EXTRA/anna_0.npz",
+   "word": "EXTRA",
+   "signer": "anna",
+   "greedy": "FEXTRA",
+   "beam": "FEXTRA",
+   "beam_lm": "EXTRA"
+  },
+  {
+   "path": "./data_seq/EXTRA/anna_1.npz",
+   "word": "EXTRA",
+   "signer": "anna",
+   "greedy": "FEXTRA",
+   "beam": "FEXTRA",
+   "beam_lm": "EXTRA"
+  },
+  {
+   "path": "./data_seq/EXTRA/anna_2.npz",
+   "word": "EXTRA",
+   "signer": "anna",
+   "greedy": "FEXTRA",
+   "beam": "FEXTRA",
+   "beam_lm": "EXTRA"
+  },
+  {
+   "path": "./data_seq/FAMILY/anna_0.npz",
+   "word": "FAMILY",
+   "signer": "anna",
+   "greedy": "FAMILY",
+   "beam": "FAMILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FAMILY/anna_1.npz",
+   "word": "FAMILY",
+   "signer": "anna",
+   "greedy": "FAMILY",
+   "beam": "FAMILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FAMILY/anna_2.npz",
+   "word": "FAMILY",
+   "signer": "anna",
+   "greedy": "FAMILY",
+   "beam": "FAMILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FOX/anna_0.npz",
+   "word": "FOX",
+   "signer": "anna",
+   "greedy": "FOX",
+   "beam": "FOX",
+   "beam_lm": "FOX"
+  },
+  {
+   "path": "./data_seq/FOX/anna_1.npz",
+   "word": "FOX",
+   "signer": "anna",
+   "greedy": "FOD",
+   "beam": "FOD",
+   "beam_lm": "FOOD"
+  },
+  {
+   "path": "./data_seq/FOX/anna_2.npz",
+   "word": "FOX",
+   "signer": "anna",
+   "greedy": "FOX",
+   "beam": "FOX",
+   "beam_lm": "FOX"
+  },
+  {
+   "path": "./data_seq/FRIEND/anna_0.npz",
+   "word": "FRIEND",
+   "signer": "anna",
+   "greedy": "FRIEND",
+   "beam": "FRIEND",
+   "beam_lm": "FRIEND"
+  },
+  {
+   "path": "./data_seq/FRIEND/anna_1.npz",
+   "word": "FRIEND",
+   "signer": "anna",
+   "greedy": "FRIEND",
+   "beam": "FRIEND",
+   "beam_lm": "FRIEND"
+  },
+  {
+   "path": "./data_seq/FRIEND/anna_2.npz",
+   "word": "FRIEND",
+   "signer": "anna",
+   "greedy": "FRIENK",
+   "beam": "FRIENK",
+   "beam_lm": "FRIEND"
+  },
+  {
+   "path": "./data_seq/FUZZY/anna_0.npz",
+   "word": "FUZZY",
+   "signer": "anna",
+   "greedy": "FRZZY",
+   "beam": "FRZZZY",
+   "beam_lm": "FURZZY"
+  },
+  {
+   "path": "./data_seq/FUZZY/anna_1.npz",
+   "word": "FUZZY",
+   "signer": "anna",
+   "greedy": "FRUZY",
+   "beam": "FRUZY",
+   "beam_lm": "FURZY"
+  },
+  {
+   "path": "./data_seq/FUZZY/anna_2.npz",
+   "word": "FUZZY",
+   "signer": "anna",
+   "greedy": "FRUZZY",
+   "beam": "FRUZZY",
+   "beam_lm": "FUZZY"
+  },
+  {
+   "path": "./data_seq/GIFT/anna_0.npz",
+   "word": "GIFT",
+   "signer": "anna",
+   "greedy": "CLPIFT",
+   "beam": "CLPGPIFT",
+   "beam_lm": "CALPIFT"
+  },
+  {
+   "path": "./data_seq/GIFT/anna_1.npz",
+   "word": "GIFT",
+   "signer": "anna",
+   "greedy": "CPIFT",
+   "beam": "FPGPIFT",
+   "beam_lm": "GIFT"
+  },
+  {
+   "path": "./data_seq/GIFT/anna_2.npz",
+   "word": "GIFT",
+   "signer": "anna",
+   "greedy": "CPLIFT",
+   "beam": "CPGIFT",
+   "beam_lm": "CAPIT"
+  },
+  {
+   "path": "./data_seq/GOOD/anna_0.npz",
+   "word": "GOOD",
+   "signer": "anna",
+   "greedy": "CLGLCOX",
+   "beam": "CLGLCOX",
+   "beam_lm": "CLOD"
+  },
+  {
+   "path": "./data_seq/GOOD/anna_1.npz",
+   "word": "GOOD",
+   "signer": "anna",
+   "greedy": "CGLCOL",
+   "beam": "CGLCOL",
+   "beam_lm": "CLOD"
+  },
+  {
+   "path": "./data_seq/GOOD/anna_2.npz",
+   "word": "GOOD",
+   "signer": "anna",
+   "greedy": "CGLCOX",
+   "beam": "CGLCOX",
+   "beam_lm": "COLD"
+  },
+  {
+   "path": "./data_seq/GYM/anna_0.npz",
+   "word": "GYM",
+   "signer": "anna",
+   "greedy": "CGYM",
+   "beam": "CGYM",
+   "beam_lm": "CYM"
+  },
+  {
+   "path": "./data_seq/GYM/anna_1.npz",
+   "word": "GYM",
+   "signer": "anna",
+   "greedy": "FGYM",
+   "beam": "FGYM",
+   "beam_lm": "CYM"
+  },
+  {
+   "path": "./data_seq/GYM/anna_2.npz",
+   "word": "GYM",
+   "signer": "anna",
+   "greedy": "CGYM",
+   "beam": "CGYM",
+   "beam_lm": "CYM"
+  },
+  {
+   "path": "./data_seq/HELLO/anna_0.npz",
+   "word": "HELLO",
+   "signer": "anna",
+   "greedy": "EHELLO",
+   "beam": "EHELLO",
+   "beam_lm": "BEHELLO"
+  },
+  {
+   "path": "./data_seq/HELLO/anna_1.npz",
+   "word": "HELLO",
+   "signer": "anna",
+   "greedy": "HELLO",
+   "beam": "EHELLO",
+   "beam_lm": "HELLO"
+  },
+  {
+   "path": "./data_seq/HELLO/anna_2.npz",
+   "word": "HELLO",
+   "signer": "anna",
+   "greedy": "EHELLO",
+   "beam": "EHELLOO",
+   "beam_lm": "HELLO"
+  },
+  {
+   "path": "./data_seq/HI/anna_0.npz",
+   "word": "HI",
+   "signer": "anna",
+   "greedy": "FHIIR",
+   "beam": "FHIIR",
+   "beam_lm": "CHITIS"
+  },
+  {
+   "path": "./data_seq/HI/anna_1.npz",
+   "word": "HI",
+   "signer": "anna",
+   "greedy": "EHILX",
+   "beam": "EHIL",
+   "beam_lm": "ETHIC"
+  },
+  {
+   "path": "./data_seq/HI/anna_2.npz",
+   "word": "HI",
+   "signer": "anna",
+   "greedy": "HIPL",
+   "beam": "HIPL",
+   "beam_lm": "HIP"
+  },
+  {
+   "path": "./data_seq/JAZZ/anna_0.npz",
+   "word": "JAZZ",
+   "signer": "anna",
+   "greedy": "FIAZZUO",
+   "beam": "FIAZZZO",
+   "beam_lm": "FIAZZO"
+  },
+  {
+   "path": "./data_seq/JAZZ/anna_1.npz",
+   "word": "JAZZ",
+   "signer": "anna",
+   "greedy": "FIAZZZPOR",
+   "beam": "FIAZZZPOR",
+   "beam_lm": "FIAZZO"
+  },
+  {
+   "path": "./data_seq/JAZZ/anna_2.npz",
+   "word": "JAZZ",
+   "signer": "anna",
+   "greedy": "FIAZZO",
+   "beam": "FIAZZO",
+   "beam_lm": "FIAZZO"
+  },
+  {
+   "path": "./data_seq/JOB/anna_0.npz",
+   "word": "JOB",
+   "signer": "anna",
+   "greedy": "BIOB",
+   "beam": "BIOB",
+   "beam_lm": "BIORB"
+  },
+  {
+   "path": "./data_seq/JOB/anna_1.npz",
+   "word": "JOB",
+   "signer": "anna",
+   "greedy": "FIJOB",
+   "beam": "FIJOB",
+   "beam_lm": "FIJOB"
+  },
+  {
+   "path": "./data_seq/JOB/anna_2.npz",
+   "word": "JOB",
+   "signer": "anna",
+   "greedy": "FIOB",
+   "beam": "FIOB",
+   "beam_lm": "FIJOB"
+  },
+  {
+   "path": "./data_seq/JUICE/anna_0.npz",
+   "word": "JUICE",
+   "signer": "anna",
+   "greedy": "FBIUICE",
+   "beam": "FIUICE",
+   "beam_lm": "BIJUICE"
+  },
+  {
+   "path": "./data_seq/JUICE/anna_1.npz",
+   "word": "JUICE",
+   "signer": "anna",
+   "greedy": "FIUICE",
+   "beam": "FIUICE",
+   "beam_lm": "FIJUICE"
+  },
+  {
+   "path": "./data_seq/JUICE/anna_2.npz",
+   "word": "JUICE",
+   "signer": "anna",
+   "greedy": "FIUICE",
+   "beam": "FIOUICE",
+   "beam_lm": "FIJUICE"
+  },
+  {
+   "path": "./data_seq/JUMP/anna_0.npz",
+   "word": "JUMP",
+   "signer": "anna",
+   "greedy": "FIUMP",
+   "beam": "FIUMP",
+   "beam_lm": "FIUM"
+  },
+  {
+   "path": "./data_seq/JUMP/anna_1.npz",
+   "word": "JUMP",
+   "signer": "anna",
+   "greedy": "FIJUMP",
+   "beam": "FIJUMP",
+   "beam_lm": "FIUM"
+  },
+  {
+   "path": "./data_seq/JUMP/anna_2.npz",
+   "word": "JUMP",
+   "signer": "anna",
+   "greedy": "FIUMP",
+   "beam": "FIUMP",
+   "beam_lm": "FIUM"
+  },
+  {
+   "path": "./data_seq/KEY/anna_0.npz",
+   "word": "KEY",
+   "signer": "anna",
+   "greedy": "EY",
+   "beam": "EY",
+   "beam_lm": "FEY"
+  },
+  {
+   "path": "./data_seq/KEY/anna_1.npz",
+   "word": "KEY",
+   "signer": "anna",
+   "greedy": "FKEY",
+   "beam": "FKEY",
+   "beam_lm": "KEY"
+  },
+  {
+   "path": "./data_seq/KEY/anna_2.npz",
+   "word": "KEY",
+   "signer": "anna",
+   "greedy": "KEY",
+   "beam": "KEY",
+   "beam_lm": "KEY"
+  },
+  {
+   "path": "./data_seq/LETTER/anna_0.npz",
+   "word": "LETTER",
+   "signer": "anna",
+   "greedy": "LLEER",
+   "beam": "LLEER",
+   "beam_lm": "FLEER"
+  },
+  {
+   "path": "./data_seq/LETTER/anna_1.npz",
+   "word": "LETTER",
+   "signer": "anna",
+   "greedy": "LLEER",
+   "beam": "LLLEER",
+   "beam_lm": "FLEER"
+  },
+  {
+   "path": "./data_seq/LETTER/anna_2.npz",
+   "word": "LETTER",
+   "signer": "anna",
+   "greedy": "LLLETTERAL",
+   "beam": "LLLETTERAL",
+   "beam_lm": "LETTERAL"
+  },
+  {
+   "path": "./data_seq/LOVE/anna_0.npz",
+   "word": "LOVE",
+   "signer": "anna",
+   "greedy": "LLOWVE",
+   "beam": "LLOWVE",
+   "beam_lm": "LOVE"
+  },
+  {
+   "path": "./data_seq/LOVE/anna_1.npz",
+   "word": "LOVE",
+   "signer": "anna",
+   "greedy": "LLLOWVE",
+   "beam": "LLLOWVE",
+   "beam_lm": "CLOVE"
+  },
+  {
+   "path": "./data_seq/LOVE/anna_2.npz",
+   "word": "LOVE",
+   "signer": "anna",
+   "greedy": "LOWE",
+   "beam": "LOWVE",
+   "beam_lm": "LOVE"
+  },
+  {
+   "path": "./data_seq/MILK/anna_0.npz",
+   "word": "MILK",
+   "signer": "anna",
+   "greedy": "FMILK",
+   "beam": "FMILK",
+   "beam_lm": "MILK"
+  },
+  {
+   "path": "./data_seq/MILK/anna_1.npz",
+   "word": "MILK",
+   "signer": "anna",
+   "greedy": "FMIL",
+   "beam": "FMIL",
+   "beam_lm": "MILK"
+  },
+  {
+   "path": "./data_seq/MILK/anna_2.npz",
+   "word": "MILK",
+   "signer": "anna",
+   "greedy": "FMILK",
+   "beam": "FMILK",
+   "beam_lm": "MILK"
+  },
+  {
+   "path": "./data_seq/MY/anna_0.npz",
+   "word": "MY",
+   "signer": "anna",
+   "greedy": "FMY",
+   "beam": "FMY",
+   "beam_lm": "MY"
+  },
+  {
+   "path": "./data_seq/MY/anna_1.npz",
+   "word": "MY",
+   "signer": "anna",
+   "greedy": "FMY",
+   "beam": "FMY",
+   "beam_lm": "MY"
+  },
+  {
+   "path": "./data_seq/MY/anna_2.npz",
+   "word": "MY",
+   "signer": "anna",
+   "greedy": "FMY",
+   "beam": "FMY",
+   "beam_lm": "MY"
+  },
+  {
+   "path": "./data_seq/NAME/anna_0.npz",
+   "word": "NAME",
+   "signer": "anna",
+   "greedy": "FNAME",
+   "beam": "FNAME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NAME/anna_1.npz",
+   "word": "NAME",
+   "signer": "anna",
+   "greedy": "FNAME",
+   "beam": "FNAME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NAME/anna_2.npz",
+   "word": "NAME",
+   "signer": "anna",
+   "greedy": "FNAME",
+   "beam": "FNAME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NO/anna_0.npz",
+   "word": "NO",
+   "signer": "anna",
+   "greedy": "FO",
+   "beam": "FO",
+   "beam_lm": "FO"
+  },
+  {
+   "path": "./data_seq/NO/anna_1.npz",
+   "word": "NO",
+   "signer": "anna",
+   "greedy": "FO",
+   "beam": "FO",
+   "beam_lm": "FO"
+  },
+  {
+   "path": "./data_seq/NO/anna_2.npz",
+   "word": "NO",
+   "signer": "anna",
+   "greedy": "FO",
+   "beam": "FO",
+   "beam_lm": "FO"
+  },
+  {
+   "path": "./data_seq/PIZZA/anna_0.npz",
+   "word": "PIZZA",
+   "signer": "anna",
+   "greedy": "CPIZZZA",
+   "beam": "CPIZZZA",
+   "beam_lm": "PIZZZA"
+  },
+  {
+   "path": "./data_seq/PIZZA/anna_1.npz",
+   "word": "PIZZA",
+   "signer": "anna",
+   "greedy": "FPISZZZA",
+   "beam": "FPIZZZA",
+   "beam_lm": "PIAZZA"
+  },
+  {
+   "path": "./data_seq/PIZZA/anna_2.npz",
+   "word": "PIZZA",
+   "signer": "anna",
+   "greedy": "PIZZA",
+   "beam": "PIZZA",
+   "beam_lm": "PIZZA"
+  },
+  {
+   "path": "./data_seq/PLEASE/anna_0.npz",
+   "word": "PLEASE",
+   "signer": "anna",
+   "greedy": "FPPLEASE",
+   "beam": "FPPLEASE",
+   "beam_lm": "PLEASE"
+  },
+  {
+   "path": "./data_seq/PLEASE/anna_1.npz",
+   "word": "PLEASE",
+   "signer": "anna",
+   "greedy": "PLEASE",
+   "beam": "PLEASE",
+   "beam_lm": "PLEASE"
+  },
+  {
+   "path": "./data_seq/PLEASE/anna_2.npz",
+   "word": "PLEASE",
+   "signer": "anna",
+   "greedy": "FPPLEASE",
+   "beam": "FPPLEASE",
+   "beam_lm": "PLEASE"
+  },
+  {
+   "path": "./data_seq/QUEEN/anna_0.npz",
+   "word": "QUEEN",
+   "signer": "anna",
+   "greedy": "CQUEEN",
+   "beam": "CQUEEN",
+   "beam_lm": "QUEEN"
+  },
+  {
+   "path": "./data_seq/QUEEN/anna_1.npz",
+   "word": "QUEEN",
+   "signer": "anna",
+   "greedy": "FQUEEN",
+   "beam": "FQUEEN",
+   "beam_lm": "QUEEN"
+  },
+  {
+   "path": "./data_seq/QUEEN/anna_2.npz",
+   "word": "QUEEN",
+   "signer": "anna",
+   "greedy": "FQUEEN",
+   "beam": "FQUEEN",
+   "beam_lm": "QUEEN"
+  },
+  {
+   "path": "./data_seq/QUICK/anna_0.npz",
+   "word": "QUICK",
+   "signer": "anna",
+   "greedy": "FQUICK",
+   "beam": "FQUICK",
+   "beam_lm": "QUICK"
+  },
+  {
+   "path": "./data_seq/QUICK/anna_1.npz",
+   "word": "QUICK",
+   "signer": "anna",
+   "greedy": "FQUICK",
+   "beam": "FQUICK",
+   "beam_lm": "QUICK"
+  },
+  {
+   "path": "./data_seq/QUICK/anna_2.npz",
+   "word": "QUICK",
+   "signer": "anna",
+   "greedy": "FQUICK",
+   "beam": "FQUICK",
+   "beam_lm": "QUICK"
+  },
+  {
+   "path": "./data_seq/QUIET/anna_0.npz",
+   "word": "QUIET",
+   "signer": "anna",
+   "greedy": "FQUIET",
+   "beam": "FQUIET",
+   "beam_lm": "QUIET"
+  },
+  {
+   "path": "./data_seq/QUIET/anna_1.npz",
+   "word": "QUIET",
+   "signer": "anna",
+   "greedy": "FQUIET",
+   "beam": "FQUIET",
+   "beam_lm": "QUIET"
+  },
+  {
+   "path": "./data_seq/QUIET/anna_2.npz",
+   "word": "QUIET",
+   "signer": "anna",
+   "greedy": "FQUIET",
+   "beam": "FQUIET",
+   "beam_lm": "QUIET"
+  },
+  {
+   "path": "./data_seq/QUIZ/anna_0.npz",
+   "word": "QUIZ",
+   "signer": "anna",
+   "greedy": "FQUIZ",
+   "beam": "FQUIZ",
+   "beam_lm": "QUIZ"
+  },
+  {
+   "path": "./data_seq/QUIZ/anna_1.npz",
+   "word": "QUIZ",
+   "signer": "anna",
+   "greedy": "FQUIZO",
+   "beam": "FQUIZO",
+   "beam_lm": "QUIZ"
+  },
+  {
+   "path": "./data_seq/QUIZ/anna_2.npz",
+   "word": "QUIZ",
+   "signer": "anna",
+   "greedy": "FQUIZ",
+   "beam": "FQUIZ",
+   "beam_lm": "QUIZ"
+  },
+  {
+   "path": "./data_seq/SCHOOL/anna_0.npz",
+   "word": "SCHOOL",
+   "signer": "anna",
+   "greedy": "SCHOOL",
+   "beam": "SCHOOL",
+   "beam_lm": "SCHOOL"
+  },
+  {
+   "path": "./data_seq/SCHOOL/anna_1.npz",
+   "word": "SCHOOL",
+   "signer": "anna",
+   "greedy": "SCHOOL",
+   "beam": "SCHOOL",
+   "beam_lm": "SCHOOL"
+  },
+  {
+   "path": "./data_seq/SCHOOL/anna_2.npz",
+   "word": "SCHOOL",
+   "signer": "anna",
+   "greedy": "FSCHOOL",
+   "beam": "FSCHOOL",
+   "beam_lm": "SCHOOL"
+  },
+  {
+   "path": "./data_seq/SIX/anna_0.npz",
+   "word": "SIX",
+   "signer": "anna",
+   "greedy": "FSIX",
+   "beam": "FSIX",
+   "beam_lm": "SIX"
+  },
+  {
+   "path": "./data_seq/SIX/anna_1.npz",
+   "word": "SIX",
+   "signer": "anna",
+   "greedy": "FSIX",
+   "beam": "FSIX",
+   "beam_lm": "SIX"
+  },
+  {
+   "path": "./data_seq/SIX/anna_2.npz",
+   "word": "SIX",
+   "signer": "anna",
+   "greedy": "FSIX",
+   "beam": "FSIX",
+   "beam_lm": "SIX"
+  },
+  {
+   "path": "./data_seq/SORRY/anna_0.npz",
+   "word": "SORRY",
+   "signer": "anna",
+   "greedy": "FSORRY",
+   "beam": "FSORRY",
+   "beam_lm": "SORRY"
+  },
+  {
+   "path": "./data_seq/SORRY/anna_1.npz",
+   "word": "SORRY",
+   "signer": "anna",
+   "greedy": "FSORRY",
+   "beam": "FSORRY",
+   "beam_lm": "SORRY"
+  },
+  {
+   "path": "./data_seq/SORRY/anna_2.npz",
+   "word": "SORRY",
+   "signer": "anna",
+   "greedy": "FSORRY",
+   "beam": "FSORRY",
+   "beam_lm": "SORRY"
+  },
+  {
+   "path": "./data_seq/SQUARE/anna_0.npz",
+   "word": "SQUARE",
+   "signer": "anna",
+   "greedy": "SPARE",
+   "beam": "SPARE",
+   "beam_lm": "SPARE"
+  },
+  {
+   "path": "./data_seq/SQUARE/anna_1.npz",
+   "word": "SQUARE",
+   "signer": "anna",
+   "greedy": "FSQUARE",
+   "beam": "FSQUARE",
+   "beam_lm": "SQUARE"
+  },
+  {
+   "path": "./data_seq/SQUARE/anna_2.npz",
+   "word": "SQUARE",
+   "signer": "anna",
+   "greedy": "FSQUARE",
+   "beam": "FSQUARE",
+   "beam_lm": "SQUARE"
+  },
+  {
+   "path": "./data_seq/TAXI/anna_0.npz",
+   "word": "TAXI",
+   "signer": "anna",
+   "greedy": "FTAXI",
+   "beam": "FTAXI",
+   "beam_lm": "TAXI"
+  },
+  {
+   "path": "./data_seq/TAXI/anna_1.npz",
+   "word": "TAXI",
+   "signer": "anna",
+   "greedy": "FTAXI",
+   "beam": "FTAXI",
+   "beam_lm": "TAXI"
+  },
+  {
+   "path": "./data_seq/TAXI/anna_2.npz",
+   "word": "TAXI",
+   "signer": "anna",
+   "greedy": "FTAXI",
+   "beam": "FTAXI",
+   "beam_lm": "TAXI"
+  },
+  {
+   "path": "./data_seq/THANKS/anna_0.npz",
+   "word": "THANKS",
+   "signer": "anna",
+   "greedy": "FHANKS",
+   "beam": "FHANKS",
+   "beam_lm": "HANKS"
+  },
+  {
+   "path": "./data_seq/THANKS/anna_1.npz",
+   "word": "THANKS",
+   "signer": "anna",
+   "greedy": "FTHANKS",
+   "beam": "FTHANKS",
+   "beam_lm": "THANKS"
+  },
+  {
+   "path": "./data_seq/THANKS/anna_2.npz",
+   "word": "THANKS",
+   "signer": "anna",
+   "greedy": "FHANKS",
+   "beam": "FTHANKS",
+   "beam_lm": "THANKS"
+  },
+  {
+   "path": "./data_seq/VAN/anna_0.npz",
+   "word": "VAN",
+   "signer": "anna",
+   "greedy": "FAN",
+   "beam": "FAN",
+   "beam_lm": "CAN"
+  },
+  {
+   "path": "./data_seq/VAN/anna_1.npz",
+   "word": "VAN",
+   "signer": "anna",
+   "greedy": "AN",
+   "beam": "AN",
+   "beam_lm": "CAN"
+  },
+  {
+   "path": "./data_seq/VAN/anna_2.npz",
+   "word": "VAN",
+   "signer": "anna",
+   "greedy": "VAN",
+   "beam": "VAN",
+   "beam_lm": "VAN"
+  },
+  {
+   "path": "./data_seq/VIDEO/anna_0.npz",
+   "word": "VIDEO",
+   "signer": "anna",
+   "greedy": "FICDEO",
+   "beam": "FICDEO",
+   "beam_lm": "IDEO"
+  },
+  {
+   "path": "./data_seq/VIDEO/anna_1.npz",
+   "word": "VIDEO",
+   "signer": "anna",
+   "greedy": "FICEO",
+   "beam": "FICDEO",
+   "beam_lm": "ICEO"
+  },
+  {
+   "path": "./data_seq/VIDEO/anna_2.npz",
+   "word": "VIDEO",
+   "signer": "anna",
+   "greedy": "FICDEO",
+   "beam": "FICDEO",
+   "beam_lm": "FIDEO"
+  },
+  {
+   "path": "./data_seq/VOW/anna_0.npz",
+   "word": "VOW",
+   "signer": "anna",
+   "greedy": "FOW",
+   "beam": "FOW",
+   "beam_lm": "FOW"
+  },
+  {
+   "path": "./data_seq/VOW/anna_1.npz",
+   "word": "VOW",
+   "signer": "anna",
+   "greedy": "VOW",
+   "beam": "VOW",
+   "beam_lm": "VOW"
+  },
+  {
+   "path": "./data_seq/VOW/anna_2.npz",
+   "word": "VOW",
+   "signer": "anna",
+   "greedy": "FOW",
+   "beam": "FOW",
+   "beam_lm": "FOW"
+  },
+  {
+   "path": "./data_seq/WALK/anna_0.npz",
+   "word": "WALK",
+   "signer": "anna",
+   "greedy": "FALK",
+   "beam": "FALK",
+   "beam_lm": "FALK"
+  },
+  {
+   "path": "./data_seq/WALK/anna_1.npz",
+   "word": "WALK",
+   "signer": "anna",
+   "greedy": "WAL",
+   "beam": "WALK",
+   "beam_lm": "WALK"
+  },
+  {
+   "path": "./data_seq/WALK/anna_2.npz",
+   "word": "WALK",
+   "signer": "anna",
+   "greedy": "WALK",
+   "beam": "WALK",
+   "beam_lm": "WALK"
+  },
+  {
+   "path": "./data_seq/WATER/anna_0.npz",
+   "word": "WATER",
+   "signer": "anna",
+   "greedy": "FAER",
+   "beam": "FAER",
+   "beam_lm": "WATER"
+  },
+  {
+   "path": "./data_seq/WATER/anna_1.npz",
+   "word": "WATER",
+   "signer": "anna",
+   "greedy": "FWAER",
+   "beam": "FWAER",
+   "beam_lm": "WATER"
+  },
+  {
+   "path": "./data_seq/WATER/anna_2.npz",
+   "word": "WATER",
+   "signer": "anna",
+   "greedy": "FWAER",
+   "beam": "FWAER",
+   "beam_lm": "WATER"
+  },
+  {
+   "path": "./data_seq/WAVE/anna_0.npz",
+   "word": "WAVE",
+   "signer": "anna",
+   "greedy": "WAVE",
+   "beam": "WAVE",
+   "beam_lm": "WAVE"
+  },
+  {
+   "path": "./data_seq/WAVE/anna_1.npz",
+   "word": "WAVE",
+   "signer": "anna",
+   "greedy": "FBAVE",
+   "beam": "FBAVE",
+   "beam_lm": "BAVE"
+  },
+  {
+   "path": "./data_seq/WAVE/anna_2.npz",
+   "word": "WAVE",
+   "signer": "anna",
+   "greedy": "WAVE",
+   "beam": "WAVE",
+   "beam_lm": "WAVE"
+  },
+  {
+   "path": "./data_seq/WEB/anna_0.npz",
+   "word": "WEB",
+   "signer": "anna",
+   "greedy": "WEB",
+   "beam": "WEB",
+   "beam_lm": "WEB"
+  },
+  {
+   "path": "./data_seq/WEB/anna_1.npz",
+   "word": "WEB",
+   "signer": "anna",
+   "greedy": "FEB",
+   "beam": "FEB",
+   "beam_lm": "FER"
+  },
+  {
+   "path": "./data_seq/WEB/anna_2.npz",
+   "word": "WEB",
+   "signer": "anna",
+   "greedy": "WEB",
+   "beam": "WEB",
+   "beam_lm": "WEB"
+  },
+  {
+   "path": "./data_seq/WEEKEND/anna_0.npz",
+   "word": "WEEKEND",
+   "signer": "anna",
+   "greedy": "WEEKEND",
+   "beam": "WEEKEND",
+   "beam_lm": "WEEKEND"
+  },
+  {
+   "path": "./data_seq/WEEKEND/anna_1.npz",
+   "word": "WEEKEND",
+   "signer": "anna",
+   "greedy": "WEEKEN",
+   "beam": "WEEKEN",
+   "beam_lm": "WEEKEN"
+  },
+  {
+   "path": "./data_seq/WEEKEND/anna_2.npz",
+   "word": "WEEKEND",
+   "signer": "anna",
+   "greedy": "FEEKEND",
+   "beam": "FEEKEND",
+   "beam_lm": "FEEKEND"
+  },
+  {
+   "path": "./data_seq/YES/anna_0.npz",
+   "word": "YES",
+   "signer": "anna",
+   "greedy": "BYES",
+   "beam": "BYES",
+   "beam_lm": "BYE"
+  },
+  {
+   "path": "./data_seq/YES/anna_1.npz",
+   "word": "YES",
+   "signer": "anna",
+   "greedy": "FBYES",
+   "beam": "FYES",
+   "beam_lm": "BYES"
+  },
+  {
+   "path": "./data_seq/YES/anna_2.npz",
+   "word": "YES",
+   "signer": "anna",
+   "greedy": "FYES",
+   "beam": "FYES",
+   "beam_lm": "CRYES"
+  },
+  {
+   "path": "./data_seq/ZERO/anna_0.npz",
+   "word": "ZERO",
+   "signer": "anna",
+   "greedy": "CAZZERO",
+   "beam": "CAZZERO",
+   "beam_lm": "LAZZERO"
+  },
+  {
+   "path": "./data_seq/ZERO/anna_1.npz",
+   "word": "ZERO",
+   "signer": "anna",
+   "greedy": "CAZAZZERO",
+   "beam": "CAZZERO",
+   "beam_lm": "LAZZERO"
+  },
+  {
+   "path": "./data_seq/ZERO/anna_2.npz",
+   "word": "ZERO",
+   "signer": "anna",
+   "greedy": "CAZZEERO",
+   "beam": "CAZZEERO",
+   "beam_lm": "LAZZERO"
+  },
+  {
+   "path": "./data_seq/ZOO/anna_0.npz",
+   "word": "ZOO",
+   "signer": "anna",
+   "greedy": "ZO",
+   "beam": "ZO",
+   "beam_lm": "ZO"
+  },
+  {
+   "path": "./data_seq/ZOO/anna_1.npz",
+   "word": "ZOO",
+   "signer": "anna",
+   "greedy": "CAZZZZO",
+   "beam": "CAZZZZOO",
+   "beam_lm": "LAZZO"
+  },
+  {
+   "path": "./data_seq/ZOO/anna_2.npz",
+   "word": "ZOO",
+   "signer": "anna",
+   "greedy": "LZZO",
+   "beam": "LZZO",
+   "beam_lm": "LO"
+  },
+  {
+   "path": "./data_seq/APPLE/saaya_0.npz",
+   "word": "APPLE",
+   "signer": "saaya",
+   "greedy": "APPLE",
+   "beam": "APPPPLE",
+   "beam_lm": "APPLE"
+  },
+  {
+   "path": "./data_seq/APPLE/saaya_1.npz",
+   "word": "APPLE",
+   "signer": "saaya",
+   "greedy": "APPLE",
+   "beam": "APPPLE",
+   "beam_lm": "APPLE"
+  },
+  {
+   "path": "./data_seq/APPLE/saaya_2.npz",
+   "word": "APPLE",
+   "signer": "saaya",
+   "greedy": "APPLE",
+   "beam": "APPLE",
+   "beam_lm": "APPLE"
+  },
+  {
+   "path": "./data_seq/BALL/saaya_0.npz",
+   "word": "BALL",
+   "signer": "saaya",
+   "greedy": "BALL",
+   "beam": "BALL",
+   "beam_lm": "BALL"
+  },
+  {
+   "path": "./data_seq/BALL/saaya_1.npz",
+   "word": "BALL",
+   "signer": "saaya",
+   "greedy": "BALL",
+   "beam": "BALL",
+   "beam_lm": "BALL"
+  },
+  {
+   "path": "./data_seq/BALL/saaya_2.npz",
+   "word": "BALL",
+   "signer": "saaya",
+   "greedy": "BALL",
+   "beam": "BALL",
+   "beam_lm": "BALL"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/saaya_0.npz",
+   "word": "BIRTHDAY",
+   "signer": "saaya",
+   "greedy": "BIDRTHDAY",
+   "beam": "BIDRTHDAY",
+   "beam_lm": "BIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/saaya_1.npz",
+   "word": "BIRTHDAY",
+   "signer": "saaya",
+   "greedy": "BIDTHDAY",
+   "beam": "BIDTHDAY",
+   "beam_lm": "BIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/saaya_2.npz",
+   "word": "BIRTHDAY",
+   "signer": "saaya",
+   "greedy": "BIDTHDAY",
+   "beam": "BIDTHDAY",
+   "beam_lm": "BIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BOOK/saaya_0.npz",
+   "word": "BOOK",
+   "signer": "saaya",
+   "greedy": "BOK",
+   "beam": "BEOK",
+   "beam_lm": "BOK"
+  },
+  {
+   "path": "./data_seq/BOOK/saaya_1.npz",
+   "word": "BOOK",
+   "signer": "saaya",
+   "greedy": "BOK",
+   "beam": "BOK",
+   "beam_lm": "BOK"
+  },
+  {
+   "path": "./data_seq/BOOK/saaya_2.npz",
+   "word": "BOOK",
+   "signer": "saaya",
+   "greedy": "BOK",
+   "beam": "BOK",
+   "beam_lm": "BOOK"
+  },
+  {
+   "path": "./data_seq/BOX/saaya_0.npz",
+   "word": "BOX",
+   "signer": "saaya",
+   "greedy": "BOX",
+   "beam": "BOX",
+   "beam_lm": "BOX"
+  },
+  {
+   "path": "./data_seq/BOX/saaya_1.npz",
+   "word": "BOX",
+   "signer": "saaya",
+   "greedy": "OX",
+   "beam": "OX",
+   "beam_lm": "BOX"
+  },
+  {
+   "path": "./data_seq/BOX/saaya_2.npz",
+   "word": "BOX",
+   "signer": "saaya",
+   "greedy": "BOX",
+   "beam": "BOX",
+   "beam_lm": "BOX"
+  },
+  {
+   "path": "./data_seq/CAT/saaya_0.npz",
+   "word": "CAT",
+   "signer": "saaya",
+   "greedy": "CAT",
+   "beam": "CAT",
+   "beam_lm": "CHAT"
+  },
+  {
+   "path": "./data_seq/CAT/saaya_1.npz",
+   "word": "CAT",
+   "signer": "saaya",
+   "greedy": "CAT",
+   "beam": "CAT",
+   "beam_lm": "CHAT"
+  },
+  {
+   "path": "./data_seq/CAT/saaya_2.npz",
+   "word": "CAT",
+   "signer": "saaya",
+   "greedy": "CAT",
+   "beam": "CATT",
+   "beam_lm": "CAT"
+  },
+  {
+   "path": "./data_seq/COFFEE/saaya_0.npz",
+   "word": "COFFEE",
+   "signer": "saaya",
+   "greedy": "COFFO",
+   "beam": "COFFO",
+   "beam_lm": "COFO"
+  },
+  {
+   "path": "./data_seq/COFFEE/saaya_1.npz",
+   "word": "COFFEE",
+   "signer": "saaya",
+   "greedy": "COFFEE",
+   "beam": "COFFEE",
+   "beam_lm": "COFFEE"
+  },
+  {
+   "path": "./data_seq/COFFEE/saaya_2.npz",
+   "word": "COFFEE",
+   "signer": "saaya",
+   "greedy": "COFFE",
+   "beam": "COOFFE",
+   "beam_lm": "COFFEE"
+  },
+  {
+   "path": "./data_seq/DAD/saaya_0.npz",
+   "word": "DAD",
+   "signer": "saaya",
+   "greedy": "DA",
+   "beam": "DA",
+   "beam_lm": "DA"
+  },
+  {
+   "path": "./data_seq/DAD/saaya_1.npz",
+   "word": "DAD",
+   "signer": "saaya",
+   "greedy": "DAD",
+   "beam": "DAD",
+   "beam_lm": "DAD"
+  },
+  {
+   "path": "./data_seq/DAD/saaya_2.npz",
+   "word": "DAD",
+   "signer": "saaya",
+   "greedy": "DA",
+   "beam": "DAD",
+   "beam_lm": "DAD"
+  },
+  {
+   "path": "./data_seq/DOG/saaya_0.npz",
+   "word": "DOG",
+   "signer": "saaya",
+   "greedy": "DOOGG",
+   "beam": "DOOOGG",
+   "beam_lm": "DOGG"
+  },
+  {
+   "path": "./data_seq/DOG/saaya_1.npz",
+   "word": "DOG",
+   "signer": "saaya",
+   "greedy": "DOGG",
+   "beam": "DOGG",
+   "beam_lm": "DOGG"
+  },
+  {
+   "path": "./data_seq/DOG/saaya_2.npz",
+   "word": "DOG",
+   "signer": "saaya",
+   "greedy": "DOGG",
+   "beam": "DOGG",
+   "beam_lm": "DOGG"
+  },
+  {
+   "path": "./data_seq/EGG/saaya_0.npz",
+   "word": "EGG",
+   "signer": "saaya",
+   "greedy": "EG",
+   "beam": "EG",
+   "beam_lm": "EGG"
+  },
+  {
+   "path": "./data_seq/EGG/saaya_1.npz",
+   "word": "EGG",
+   "signer": "saaya",
+   "greedy": "EGG",
+   "beam": "EGG",
+   "beam_lm": "EGG"
+  },
+  {
+   "path": "./data_seq/EGG/saaya_2.npz",
+   "word": "EGG",
+   "signer": "saaya",
+   "greedy": "EGG",
+   "beam": "EGG",
+   "beam_lm": "EGG"
+  },
+  {
+   "path": "./data_seq/ENJOY/saaya_0.npz",
+   "word": "ENJOY",
+   "signer": "saaya",
+   "greedy": "ENJOY",
+   "beam": "ENJOY",
+   "beam_lm": "ENJOY"
+  },
+  {
+   "path": "./data_seq/ENJOY/saaya_1.npz",
+   "word": "ENJOY",
+   "signer": "saaya",
+   "greedy": "ENJOY",
+   "beam": "ENJOY",
+   "beam_lm": "ENJOY"
+  },
+  {
+   "path": "./data_seq/ENJOY/saaya_2.npz",
+   "word": "ENJOY",
+   "signer": "saaya",
+   "greedy": "ENJOY",
+   "beam": "ENJOY",
+   "beam_lm": "ENJOY"
+  },
+  {
+   "path": "./data_seq/EXTRA/saaya_0.npz",
+   "word": "EXTRA",
+   "signer": "saaya",
+   "greedy": "EDTARRA",
+   "beam": "EDTARRA",
+   "beam_lm": "EARRA"
+  },
+  {
+   "path": "./data_seq/EXTRA/saaya_1.npz",
+   "word": "EXTRA",
+   "signer": "saaya",
+   "greedy": "EEXTRA",
+   "beam": "EEXTRA",
+   "beam_lm": "EXTRA"
+  },
+  {
+   "path": "./data_seq/EXTRA/saaya_2.npz",
+   "word": "EXTRA",
+   "signer": "saaya",
+   "greedy": "EXTARA",
+   "beam": "EXTARRA",
+   "beam_lm": "EXTARA"
+  },
+  {
+   "path": "./data_seq/FAMILY/saaya_0.npz",
+   "word": "FAMILY",
+   "signer": "saaya",
+   "greedy": "FAMILY",
+   "beam": "FAMILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FAMILY/saaya_1.npz",
+   "word": "FAMILY",
+   "signer": "saaya",
+   "greedy": "FAMDILY",
+   "beam": "FAMDILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FAMILY/saaya_2.npz",
+   "word": "FAMILY",
+   "signer": "saaya",
+   "greedy": "FAMILY",
+   "beam": "FAMILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FOX/saaya_0.npz",
+   "word": "FOX",
+   "signer": "saaya",
+   "greedy": "FOX",
+   "beam": "FOX",
+   "beam_lm": "FOX"
+  },
+  {
+   "path": "./data_seq/FOX/saaya_1.npz",
+   "word": "FOX",
+   "signer": "saaya",
+   "greedy": "FOX",
+   "beam": "FOX",
+   "beam_lm": "FOX"
+  },
+  {
+   "path": "./data_seq/FOX/saaya_2.npz",
+   "word": "FOX",
+   "signer": "saaya",
+   "greedy": "FO",
+   "beam": "FO",
+   "beam_lm": "FO"
+  },
+  {
+   "path": "./data_seq/FRIEND/saaya_0.npz",
+   "word": "FRIEND",
+   "signer": "saaya",
+   "greedy": "FURIEND",
+   "beam": "FURIEND",
+   "beam_lm": "FURIEND"
+  },
+  {
+   "path": "./data_seq/FRIEND/saaya_1.npz",
+   "word": "FRIEND",
+   "signer": "saaya",
+   "greedy": "FRIEND",
+   "beam": "FRIEND",
+   "beam_lm": "FRIEND"
+  },
+  {
+   "path": "./data_seq/FRIEND/saaya_2.npz",
+   "word": "FRIEND",
+   "signer": "saaya",
+   "greedy": "FURIEND",
+   "beam": "FURIEND",
+   "beam_lm": "FURIEND"
+  },
+  {
+   "path": "./data_seq/FUZZY/saaya_0.npz",
+   "word": "FUZZY",
+   "signer": "saaya",
+   "greedy": "FUZZY",
+   "beam": "FUZZY",
+   "beam_lm": "FUZZY"
+  },
+  {
+   "path": "./data_seq/FUZZY/saaya_1.npz",
+   "word": "FUZZY",
+   "signer": "saaya",
+   "greedy": "FUZZY",
+   "beam": "FUZZY",
+   "beam_lm": "FUZZY"
+  },
+  {
+   "path": "./data_seq/FUZZY/saaya_2.npz",
+   "word": "FUZZY",
+   "signer": "saaya",
+   "greedy": "FUZZZY",
+   "beam": "FUZZZZY",
+   "beam_lm": "FUZZY"
+  },
+  {
+   "path": "./data_seq/GIFT/saaya_0.npz",
+   "word": "GIFT",
+   "signer": "saaya",
+   "greedy": "GIFT",
+   "beam": "GIFT",
+   "beam_lm": "GIFT"
+  },
+  {
+   "path": "./data_seq/GIFT/saaya_1.npz",
+   "word": "GIFT",
+   "signer": "saaya",
+   "greedy": "GIFT",
+   "beam": "GIFT",
+   "beam_lm": "GIFT"
+  },
+  {
+   "path": "./data_seq/GIFT/saaya_2.npz",
+   "word": "GIFT",
+   "signer": "saaya",
+   "greedy": "GIFT",
+   "beam": "GIFT",
+   "beam_lm": "GIFT"
+  },
+  {
+   "path": "./data_seq/GOOD/saaya_0.npz",
+   "word": "GOOD",
+   "signer": "saaya",
+   "greedy": "GO",
+   "beam": "GO",
+   "beam_lm": "GO"
+  },
+  {
+   "path": "./data_seq/GOOD/saaya_1.npz",
+   "word": "GOOD",
+   "signer": "saaya",
+   "greedy": "GOD",
+   "beam": "GOD",
+   "beam_lm": "GOD"
+  },
+  {
+   "path": "./data_seq/GOOD/saaya_2.npz",
+   "word": "GOOD",
+   "signer": "saaya",
+   "greedy": "GOD",
+   "beam": "GGOD",
+   "beam_lm": "GOD"
+  },
+  {
+   "path": "./data_seq/GYM/saaya_0.npz",
+   "word": "GYM",
+   "signer": "saaya",
+   "greedy": "GYM",
+   "beam": "GYM",
+   "beam_lm": "GYM"
+  },
+  {
+   "path": "./data_seq/GYM/saaya_1.npz",
+   "word": "GYM",
+   "signer": "saaya",
+   "greedy": "GYM",
+   "beam": "GYM",
+   "beam_lm": "GYM"
+  },
+  {
+   "path": "./data_seq/GYM/saaya_2.npz",
+   "word": "GYM",
+   "signer": "saaya",
+   "greedy": "GYM",
+   "beam": "GYM",
+   "beam_lm": "GYM"
+  },
+  {
+   "path": "./data_seq/HELLO/saaya_0.npz",
+   "word": "HELLO",
+   "signer": "saaya",
+   "greedy": "HELO",
+   "beam": "HELO",
+   "beam_lm": "HELO"
+  },
+  {
+   "path": "./data_seq/HELLO/saaya_1.npz",
+   "word": "HELLO",
+   "signer": "saaya",
+   "greedy": "HELLO",
+   "beam": "HELLO",
+   "beam_lm": "HELLO"
+  },
+  {
+   "path": "./data_seq/HELLO/saaya_2.npz",
+   "word": "HELLO",
+   "signer": "saaya",
+   "greedy": "HELLO",
+   "beam": "HELLO",
+   "beam_lm": "HELLO"
+  },
+  {
+   "path": "./data_seq/HI/saaya_0.npz",
+   "word": "HI",
+   "signer": "saaya",
+   "greedy": "HI",
+   "beam": "HI",
+   "beam_lm": "HI"
+  },
+  {
+   "path": "./data_seq/HI/saaya_1.npz",
+   "word": "HI",
+   "signer": "saaya",
+   "greedy": "HI",
+   "beam": "HI",
+   "beam_lm": "HI"
+  },
+  {
+   "path": "./data_seq/HI/saaya_2.npz",
+   "word": "HI",
+   "signer": "saaya",
+   "greedy": "HI",
+   "beam": "HI",
+   "beam_lm": "HI"
+  },
+  {
+   "path": "./data_seq/JAZZ/saaya_0.npz",
+   "word": "JAZZ",
+   "signer": "saaya",
+   "greedy": "JZZ",
+   "beam": "JZZ",
+   "beam_lm": "JAZZ"
+  },
+  {
+   "path": "./data_seq/JAZZ/saaya_1.npz",
+   "word": "JAZZ",
+   "signer": "saaya",
+   "greedy": "JAZZ",
+   "beam": "JAZZ",
+   "beam_lm": "JAZZ"
+  },
+  {
+   "path": "./data_seq/JAZZ/saaya_2.npz",
+   "word": "JAZZ",
+   "signer": "saaya",
+   "greedy": "JAZZ",
+   "beam": "JAZZ",
+   "beam_lm": "JAZZ"
+  },
+  {
+   "path": "./data_seq/JOB/saaya_0.npz",
+   "word": "JOB",
+   "signer": "saaya",
+   "greedy": "JOB",
+   "beam": "JOB",
+   "beam_lm": "JOB"
+  },
+  {
+   "path": "./data_seq/JOB/saaya_1.npz",
+   "word": "JOB",
+   "signer": "saaya",
+   "greedy": "JOB",
+   "beam": "JOB",
+   "beam_lm": "JOB"
+  },
+  {
+   "path": "./data_seq/JOB/saaya_2.npz",
+   "word": "JOB",
+   "signer": "saaya",
+   "greedy": "OB",
+   "beam": "OB",
+   "beam_lm": "JOB"
+  },
+  {
+   "path": "./data_seq/JUICE/saaya_0.npz",
+   "word": "JUICE",
+   "signer": "saaya",
+   "greedy": "JUIOCE",
+   "beam": "JUIOCE",
+   "beam_lm": "JUICE"
+  },
+  {
+   "path": "./data_seq/JUICE/saaya_1.npz",
+   "word": "JUICE",
+   "signer": "saaya",
+   "greedy": "JUICE",
+   "beam": "JUICE",
+   "beam_lm": "JUICE"
+  },
+  {
+   "path": "./data_seq/JUICE/saaya_2.npz",
+   "word": "JUICE",
+   "signer": "saaya",
+   "greedy": "JUICE",
+   "beam": "JUICE",
+   "beam_lm": "JUICE"
+  },
+  {
+   "path": "./data_seq/JUMP/saaya_0.npz",
+   "word": "JUMP",
+   "signer": "saaya",
+   "greedy": "JMP",
+   "beam": "JMP",
+   "beam_lm": "JUMP"
+  },
+  {
+   "path": "./data_seq/JUMP/saaya_1.npz",
+   "word": "JUMP",
+   "signer": "saaya",
+   "greedy": "JUMP",
+   "beam": "JUMP",
+   "beam_lm": "JUMP"
+  },
+  {
+   "path": "./data_seq/JUMP/saaya_2.npz",
+   "word": "JUMP",
+   "signer": "saaya",
+   "greedy": "JUMP",
+   "beam": "JUMP",
+   "beam_lm": "JUMP"
+  },
+  {
+   "path": "./data_seq/KEY/saaya_0.npz",
+   "word": "KEY",
+   "signer": "saaya",
+   "greedy": "KEY",
+   "beam": "KEY",
+   "beam_lm": "KEY"
+  },
+  {
+   "path": "./data_seq/KEY/saaya_1.npz",
+   "word": "KEY",
+   "signer": "saaya",
+   "greedy": "KEY",
+   "beam": "KEY",
+   "beam_lm": "KEY"
+  },
+  {
+   "path": "./data_seq/KEY/saaya_2.npz",
+   "word": "KEY",
+   "signer": "saaya",
+   "greedy": "KEY",
+   "beam": "KEY",
+   "beam_lm": "KEY"
+  },
+  {
+   "path": "./data_seq/LETTER/saaya_0.npz",
+   "word": "LETTER",
+   "signer": "saaya",
+   "greedy": "LETERV",
+   "beam": "LETERVRV",
+   "beam_lm": "LETTER"
+  },
+  {
+   "path": "./data_seq/LETTER/saaya_1.npz",
+   "word": "LETTER",
+   "signer": "saaya",
+   "greedy": "LETER",
+   "beam": "LETER",
+   "beam_lm": "LETTER"
+  },
+  {
+   "path": "./data_seq/LETTER/saaya_2.npz",
+   "word": "LETTER",
+   "signer": "saaya",
+   "greedy": "LETER",
+   "beam": "LETER",
+   "beam_lm": "LETTER"
+  },
+  {
+   "path": "./data_seq/LOVE/saaya_0.npz",
+   "word": "LOVE",
+   "signer": "saaya",
+   "greedy": "LOVE",
+   "beam": "LLOVE",
+   "beam_lm": "LOVE"
+  },
+  {
+   "path": "./data_seq/LOVE/saaya_1.npz",
+   "word": "LOVE",
+   "signer": "saaya",
+   "greedy": "LOVE",
+   "beam": "LOVE",
+   "beam_lm": "LOVE"
+  },
+  {
+   "path": "./data_seq/LOVE/saaya_2.npz",
+   "word": "LOVE",
+   "signer": "saaya",
+   "greedy": "LOVE",
+   "beam": "LOVE",
+   "beam_lm": "LOVE"
+  },
+  {
+   "path": "./data_seq/MILK/saaya_0.npz",
+   "word": "MILK",
+   "signer": "saaya",
+   "greedy": "MILK",
+   "beam": "MILK",
+   "beam_lm": "MILK"
+  },
+  {
+   "path": "./data_seq/MILK/saaya_1.npz",
+   "word": "MILK",
+   "signer": "saaya",
+   "greedy": "MILK",
+   "beam": "MILK",
+   "beam_lm": "MILK"
+  },
+  {
+   "path": "./data_seq/MILK/saaya_2.npz",
+   "word": "MILK",
+   "signer": "saaya",
+   "greedy": "MILK",
+   "beam": "MILK",
+   "beam_lm": "MILK"
+  },
+  {
+   "path": "./data_seq/MY/saaya_0.npz",
+   "word": "MY",
+   "signer": "saaya",
+   "greedy": "MY",
+   "beam": "MY",
+   "beam_lm": "MY"
+  },
+  {
+   "path": "./data_seq/MY/saaya_1.npz",
+   "word": "MY",
+   "signer": "saaya",
+   "greedy": "MY",
+   "beam": "MY",
+   "beam_lm": "MY"
+  },
+  {
+   "path": "./data_seq/MY/saaya_2.npz",
+   "word": "MY",
+   "signer": "saaya",
+   "greedy": "MY",
+   "beam": "MY",
+   "beam_lm": "MY"
+  },
+  {
+   "path": "./data_seq/NAME/saaya_0.npz",
+   "word": "NAME",
+   "signer": "saaya",
+   "greedy": "NAME",
+   "beam": "NAME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NAME/saaya_1.npz",
+   "word": "NAME",
+   "signer": "saaya",
+   "greedy": "NAME",
+   "beam": "NAME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NAME/saaya_2.npz",
+   "word": "NAME",
+   "signer": "saaya",
+   "greedy": "NAME",
+   "beam": "NAME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NO/saaya_0.npz",
+   "word": "NO",
+   "signer": "saaya",
+   "greedy": "NO",
+   "beam": "NO",
+   "beam_lm": "NO"
+  },
+  {
+   "path": "./data_seq/NO/saaya_1.npz",
+   "word": "NO",
+   "signer": "saaya",
+   "greedy": "NO",
+   "beam": "NO",
+   "beam_lm": "ANO"
+  },
+  {
+   "path": "./data_seq/NO/saaya_2.npz",
+   "word": "NO",
+   "signer": "saaya",
+   "greedy": "NO",
+   "beam": "NO",
+   "beam_lm": "NO"
+  },
+  {
+   "path": "./data_seq/PIZZA/saaya_0.npz",
+   "word": "PIZZA",
+   "signer": "saaya",
+   "greedy": "PGIZZZA",
+   "beam": "PGIZZZA",
+   "beam_lm": "GIZZA"
+  },
+  {
+   "path": "./data_seq/PIZZA/saaya_1.npz",
+   "word": "PIZZA",
+   "signer": "saaya",
+   "greedy": "PIZZZA",
+   "beam": "PIZZZA",
+   "beam_lm": "PIZZA"
+  },
+  {
+   "path": "./data_seq/PIZZA/saaya_2.npz",
+   "word": "PIZZA",
+   "signer": "saaya",
+   "greedy": "PIZZA",
+   "beam": "PIZZZA",
+   "beam_lm": "PIZZA"
+  },
+  {
+   "path": "./data_seq/PLEASE/saaya_0.npz",
+   "word": "PLEASE",
+   "signer": "saaya",
+   "greedy": "LECASE",
+   "beam": "GLECASE",
+   "beam_lm": "PLEASE"
+  },
+  {
+   "path": "./data_seq/PLEASE/saaya_1.npz",
+   "word": "PLEASE",
+   "signer": "saaya",
+   "greedy": "QLEASE",
+   "beam": "QLEASE",
+   "beam_lm": "LEASE"
+  },
+  {
+   "path": "./data_seq/PLEASE/saaya_2.npz",
+   "word": "PLEASE",
+   "signer": "saaya",
+   "greedy": "QLEASE",
+   "beam": "QLEASE",
+   "beam_lm": "PLEASE"
+  },
+  {
+   "path": "./data_seq/QUEEN/saaya_0.npz",
+   "word": "QUEEN",
+   "signer": "saaya",
+   "greedy": "QUEN",
+   "beam": "QUEN",
+   "beam_lm": "QUEEN"
+  },
+  {
+   "path": "./data_seq/QUEEN/saaya_1.npz",
+   "word": "QUEEN",
+   "signer": "saaya",
+   "greedy": "QUEN",
+   "beam": "QQUEN",
+   "beam_lm": "QUEEN"
+  },
+  {
+   "path": "./data_seq/QUEEN/saaya_2.npz",
+   "word": "QUEEN",
+   "signer": "saaya",
+   "greedy": "QUEN",
+   "beam": "QUEN",
+   "beam_lm": "QUEN"
+  },
+  {
+   "path": "./data_seq/QUICK/saaya_0.npz",
+   "word": "QUICK",
+   "signer": "saaya",
+   "greedy": "QUICK",
+   "beam": "QQUICK",
+   "beam_lm": "QUICK"
+  },
+  {
+   "path": "./data_seq/QUICK/saaya_1.npz",
+   "word": "QUICK",
+   "signer": "saaya",
+   "greedy": "QUICK",
+   "beam": "QUICK",
+   "beam_lm": "QUICK"
+  },
+  {
+   "path": "./data_seq/QUICK/saaya_2.npz",
+   "word": "QUICK",
+   "signer": "saaya",
+   "greedy": "QUICK",
+   "beam": "QUICK",
+   "beam_lm": "QUICK"
+  },
+  {
+   "path": "./data_seq/QUIET/saaya_0.npz",
+   "word": "QUIET",
+   "signer": "saaya",
+   "greedy": "QUIET",
+   "beam": "QUIET",
+   "beam_lm": "QUIET"
+  },
+  {
+   "path": "./data_seq/QUIET/saaya_1.npz",
+   "word": "QUIET",
+   "signer": "saaya",
+   "greedy": "QUIET",
+   "beam": "QUIET",
+   "beam_lm": "QUIET"
+  },
+  {
+   "path": "./data_seq/QUIET/saaya_2.npz",
+   "word": "QUIET",
+   "signer": "saaya",
+   "greedy": "QUIET",
+   "beam": "QQUIET",
+   "beam_lm": "QUIET"
+  },
+  {
+   "path": "./data_seq/QUIZ/saaya_0.npz",
+   "word": "QUIZ",
+   "signer": "saaya",
+   "greedy": "QUIZ",
+   "beam": "QUIZZ",
+   "beam_lm": "QUIZ"
+  },
+  {
+   "path": "./data_seq/QUIZ/saaya_1.npz",
+   "word": "QUIZ",
+   "signer": "saaya",
+   "greedy": "QUIZ",
+   "beam": "QUIZ",
+   "beam_lm": "QUIZ"
+  },
+  {
+   "path": "./data_seq/QUIZ/saaya_2.npz",
+   "word": "QUIZ",
+   "signer": "saaya",
+   "greedy": "QUIZZ",
+   "beam": "QUIZZ",
+   "beam_lm": "QUIZ"
+  },
+  {
+   "path": "./data_seq/SCHOOL/saaya_0.npz",
+   "word": "SCHOOL",
+   "signer": "saaya",
+   "greedy": "SCHOL",
+   "beam": "SCHOL",
+   "beam_lm": "SCHOL"
+  },
+  {
+   "path": "./data_seq/SCHOOL/saaya_1.npz",
+   "word": "SCHOOL",
+   "signer": "saaya",
+   "greedy": "SCHOL",
+   "beam": "SCHOL",
+   "beam_lm": "SCHOL"
+  },
+  {
+   "path": "./data_seq/SCHOOL/saaya_2.npz",
+   "word": "SCHOOL",
+   "signer": "saaya",
+   "greedy": "SCHOL",
+   "beam": "SCHOL",
+   "beam_lm": "SCHOL"
+  },
+  {
+   "path": "./data_seq/SIX/saaya_0.npz",
+   "word": "SIX",
+   "signer": "saaya",
+   "greedy": "SIX",
+   "beam": "SIX",
+   "beam_lm": "SIX"
+  },
+  {
+   "path": "./data_seq/SIX/saaya_1.npz",
+   "word": "SIX",
+   "signer": "saaya",
+   "greedy": "SIX",
+   "beam": "SIX",
+   "beam_lm": "SIX"
+  },
+  {
+   "path": "./data_seq/SIX/saaya_2.npz",
+   "word": "SIX",
+   "signer": "saaya",
+   "greedy": "SIX",
+   "beam": "SIX",
+   "beam_lm": "SIX"
+  },
+  {
+   "path": "./data_seq/SORRY/saaya_0.npz",
+   "word": "SORRY",
+   "signer": "saaya",
+   "greedy": "SORRY",
+   "beam": "SORRY",
+   "beam_lm": "SORRY"
+  },
+  {
+   "path": "./data_seq/SORRY/saaya_1.npz",
+   "word": "SORRY",
+   "signer": "saaya",
+   "greedy": "SORRY",
+   "beam": "SORRY",
+   "beam_lm": "SORRY"
+  },
+  {
+   "path": "./data_seq/SORRY/saaya_2.npz",
+   "word": "SORRY",
+   "signer": "saaya",
+   "greedy": "SORRY",
+   "beam": "SORRY",
+   "beam_lm": "SORRY"
+  },
+  {
+   "path": "./data_seq/SQUARE/saaya_0.npz",
+   "word": "SQUARE",
+   "signer": "saaya",
+   "greedy": "SQUARE",
+   "beam": "SGQUARE",
+   "beam_lm": "SQUARE"
+  },
+  {
+   "path": "./data_seq/SQUARE/saaya_1.npz",
+   "word": "SQUARE",
+   "signer": "saaya",
+   "greedy": "SQUARE",
+   "beam": "SQUARE",
+   "beam_lm": "SQUARE"
+  },
+  {
+   "path": "./data_seq/SQUARE/saaya_2.npz",
+   "word": "SQUARE",
+   "signer": "saaya",
+   "greedy": "SQUARE",
+   "beam": "SQUARE",
+   "beam_lm": "SQUARE"
+  },
+  {
+   "path": "./data_seq/TAXI/saaya_0.npz",
+   "word": "TAXI",
+   "signer": "saaya",
+   "greedy": "TAXI",
+   "beam": "TAXI",
+   "beam_lm": "TAXI"
+  },
+  {
+   "path": "./data_seq/TAXI/saaya_1.npz",
+   "word": "TAXI",
+   "signer": "saaya",
+   "greedy": "TAXI",
+   "beam": "TAXI",
+   "beam_lm": "TAXI"
+  },
+  {
+   "path": "./data_seq/TAXI/saaya_2.npz",
+   "word": "TAXI",
+   "signer": "saaya",
+   "greedy": "TAXI",
+   "beam": "TAXI",
+   "beam_lm": "TAXI"
+  },
+  {
+   "path": "./data_seq/THANKS/saaya_0.npz",
+   "word": "THANKS",
+   "signer": "saaya",
+   "greedy": "THAYANKS",
+   "beam": "THAYANKS",
+   "beam_lm": "THAYANKS"
+  },
+  {
+   "path": "./data_seq/THANKS/saaya_1.npz",
+   "word": "THANKS",
+   "signer": "saaya",
+   "greedy": "THANKS",
+   "beam": "THANKS",
+   "beam_lm": "THANKS"
+  },
+  {
+   "path": "./data_seq/THANKS/saaya_2.npz",
+   "word": "THANKS",
+   "signer": "saaya",
+   "greedy": "THANKS",
+   "beam": "THANKS",
+   "beam_lm": "THANKS"
+  },
+  {
+   "path": "./data_seq/VAN/saaya_0.npz",
+   "word": "VAN",
+   "signer": "saaya",
+   "greedy": "VAN",
+   "beam": "VAN",
+   "beam_lm": "VAN"
+  },
+  {
+   "path": "./data_seq/VAN/saaya_1.npz",
+   "word": "VAN",
+   "signer": "saaya",
+   "greedy": "VAN",
+   "beam": "VAN",
+   "beam_lm": "VAN"
+  },
+  {
+   "path": "./data_seq/VAN/saaya_2.npz",
+   "word": "VAN",
+   "signer": "saaya",
+   "greedy": "VAN",
+   "beam": "VAN",
+   "beam_lm": "VAN"
+  },
+  {
+   "path": "./data_seq/VIDEO/saaya_0.npz",
+   "word": "VIDEO",
+   "signer": "saaya",
+   "greedy": "VIDEO",
+   "beam": "VIDEO",
+   "beam_lm": "VIDEO"
+  },
+  {
+   "path": "./data_seq/VIDEO/saaya_1.npz",
+   "word": "VIDEO",
+   "signer": "saaya",
+   "greedy": "VIDEOO",
+   "beam": "VIDEOO",
+   "beam_lm": "VIDEO"
+  },
+  {
+   "path": "./data_seq/VIDEO/saaya_2.npz",
+   "word": "VIDEO",
+   "signer": "saaya",
+   "greedy": "VIDEO",
+   "beam": "VIDEO",
+   "beam_lm": "VIDEO"
+  },
+  {
+   "path": "./data_seq/VOW/saaya_0.npz",
+   "word": "VOW",
+   "signer": "saaya",
+   "greedy": "VOW",
+   "beam": "VOW",
+   "beam_lm": "VOW"
+  },
+  {
+   "path": "./data_seq/VOW/saaya_1.npz",
+   "word": "VOW",
+   "signer": "saaya",
+   "greedy": "VOW",
+   "beam": "VOW",
+   "beam_lm": "VOW"
+  },
+  {
+   "path": "./data_seq/VOW/saaya_2.npz",
+   "word": "VOW",
+   "signer": "saaya",
+   "greedy": "VOW",
+   "beam": "VOW",
+   "beam_lm": "VOW"
+  },
+  {
+   "path": "./data_seq/WALK/saaya_0.npz",
+   "word": "WALK",
+   "signer": "saaya",
+   "greedy": "WALK",
+   "beam": "WALK",
+   "beam_lm": "WALK"
+  },
+  {
+   "path": "./data_seq/WALK/saaya_1.npz",
+   "word": "WALK",
+   "signer": "saaya",
+   "greedy": "WALK",
+   "beam": "WALK",
+   "beam_lm": "WALK"
+  },
+  {
+   "path": "./data_seq/WALK/saaya_2.npz",
+   "word": "WALK",
+   "signer": "saaya",
+   "greedy": "WALK",
+   "beam": "WALK",
+   "beam_lm": "WALK"
+  },
+  {
+   "path": "./data_seq/WATER/saaya_0.npz",
+   "word": "WATER",
+   "signer": "saaya",
+   "greedy": "WATER",
+   "beam": "WATERRR",
+   "beam_lm": "WATER"
+  },
+  {
+   "path": "./data_seq/WATER/saaya_1.npz",
+   "word": "WATER",
+   "signer": "saaya",
+   "greedy": "WATERR",
+   "beam": "WATTERR",
+   "beam_lm": "WATER"
+  },
+  {
+   "path": "./data_seq/WATER/saaya_2.npz",
+   "word": "WATER",
+   "signer": "saaya",
+   "greedy": "WATEK",
+   "beam": "WATTEK",
+   "beam_lm": "WATERK"
+  },
+  {
+   "path": "./data_seq/WAVE/saaya_0.npz",
+   "word": "WAVE",
+   "signer": "saaya",
+   "greedy": "WAVE",
+   "beam": "WAVE",
+   "beam_lm": "WAVE"
+  },
+  {
+   "path": "./data_seq/WAVE/saaya_1.npz",
+   "word": "WAVE",
+   "signer": "saaya",
+   "greedy": "WAVE",
+   "beam": "WAVE",
+   "beam_lm": "WAVE"
+  },
+  {
+   "path": "./data_seq/WAVE/saaya_2.npz",
+   "word": "WAVE",
+   "signer": "saaya",
+   "greedy": "WAVE",
+   "beam": "WAVE",
+   "beam_lm": "WAVE"
+  },
+  {
+   "path": "./data_seq/WEB/saaya_0.npz",
+   "word": "WEB",
+   "signer": "saaya",
+   "greedy": "WEB",
+   "beam": "WEB",
+   "beam_lm": "WEB"
+  },
+  {
+   "path": "./data_seq/WEB/saaya_1.npz",
+   "word": "WEB",
+   "signer": "saaya",
+   "greedy": "WEB",
+   "beam": "WEB",
+   "beam_lm": "WEB"
+  },
+  {
+   "path": "./data_seq/WEB/saaya_2.npz",
+   "word": "WEB",
+   "signer": "saaya",
+   "greedy": "WEB",
+   "beam": "WEB",
+   "beam_lm": "WEB"
+  },
+  {
+   "path": "./data_seq/WEEKEND/saaya_0.npz",
+   "word": "WEEKEND",
+   "signer": "saaya",
+   "greedy": "WEKEND",
+   "beam": "WEKEND",
+   "beam_lm": "WEKEND"
+  },
+  {
+   "path": "./data_seq/WEEKEND/saaya_1.npz",
+   "word": "WEEKEND",
+   "signer": "saaya",
+   "greedy": "WEKEND",
+   "beam": "WEKEND",
+   "beam_lm": "WEKEND"
+  },
+  {
+   "path": "./data_seq/WEEKEND/saaya_2.npz",
+   "word": "WEEKEND",
+   "signer": "saaya",
+   "greedy": "WEKEND",
+   "beam": "WEEKEND",
+   "beam_lm": "WEEKEND"
+  },
+  {
+   "path": "./data_seq/YES/saaya_0.npz",
+   "word": "YES",
+   "signer": "saaya",
+   "greedy": "YES",
+   "beam": "YES",
+   "beam_lm": "YES"
+  },
+  {
+   "path": "./data_seq/YES/saaya_1.npz",
+   "word": "YES",
+   "signer": "saaya",
+   "greedy": "YES",
+   "beam": "YES",
+   "beam_lm": "YES"
+  },
+  {
+   "path": "./data_seq/YES/saaya_2.npz",
+   "word": "YES",
+   "signer": "saaya",
+   "greedy": "YES",
+   "beam": "YES",
+   "beam_lm": "YES"
+  },
+  {
+   "path": "./data_seq/ZERO/saaya_0.npz",
+   "word": "ZERO",
+   "signer": "saaya",
+   "greedy": "ZERO",
+   "beam": "ZERO",
+   "beam_lm": "ZERO"
+  },
+  {
+   "path": "./data_seq/ZERO/saaya_1.npz",
+   "word": "ZERO",
+   "signer": "saaya",
+   "greedy": "DZERO",
+   "beam": "DZERO",
+   "beam_lm": "ZERO"
+  },
+  {
+   "path": "./data_seq/ZERO/saaya_2.npz",
+   "word": "ZERO",
+   "signer": "saaya",
+   "greedy": "DZERRO",
+   "beam": "DZERRO",
+   "beam_lm": "ZERO"
+  },
+  {
+   "path": "./data_seq/ZOO/saaya_0.npz",
+   "word": "ZOO",
+   "signer": "saaya",
+   "greedy": "ZZO",
+   "beam": "ZZO",
+   "beam_lm": "ZO"
+  },
+  {
+   "path": "./data_seq/ZOO/saaya_1.npz",
+   "word": "ZOO",
+   "signer": "saaya",
+   "greedy": "ZO",
+   "beam": "ZO",
+   "beam_lm": "ZO"
+  },
+  {
+   "path": "./data_seq/ZOO/saaya_2.npz",
+   "word": "ZOO",
+   "signer": "saaya",
+   "greedy": "ZO",
+   "beam": "ZO",
+   "beam_lm": "ZO"
+  },
+  {
+   "path": "./data_seq/APPLE/thurushi_0.npz",
+   "word": "APPLE",
+   "signer": "thurushi",
+   "greedy": "APLE",
+   "beam": "AAPLE",
+   "beam_lm": "APPLE"
+  },
+  {
+   "path": "./data_seq/APPLE/thurushi_1.npz",
+   "word": "APPLE",
+   "signer": "thurushi",
+   "greedy": "APLE",
+   "beam": "APLE",
+   "beam_lm": "APPLE"
+  },
+  {
+   "path": "./data_seq/APPLE/thurushi_2.npz",
+   "word": "APPLE",
+   "signer": "thurushi",
+   "greedy": "ATAPLE",
+   "beam": "ATAPLE",
+   "beam_lm": "TAPLE"
+  },
+  {
+   "path": "./data_seq/BALL/thurushi_0.npz",
+   "word": "BALL",
+   "signer": "thurushi",
+   "greedy": "BALL",
+   "beam": "BALL",
+   "beam_lm": "BALL"
+  },
+  {
+   "path": "./data_seq/BALL/thurushi_1.npz",
+   "word": "BALL",
+   "signer": "thurushi",
+   "greedy": "BALL",
+   "beam": "BALL",
+   "beam_lm": "BALL"
+  },
+  {
+   "path": "./data_seq/BALL/thurushi_2.npz",
+   "word": "BALL",
+   "signer": "thurushi",
+   "greedy": "BALL",
+   "beam": "BALL",
+   "beam_lm": "BALL"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/thurushi_0.npz",
+   "word": "BIRTHDAY",
+   "signer": "thurushi",
+   "greedy": "BIERTHDAY",
+   "beam": "BIERTHDAY",
+   "beam_lm": "BIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/thurushi_1.npz",
+   "word": "BIRTHDAY",
+   "signer": "thurushi",
+   "greedy": "BIRTHDA",
+   "beam": "BIRTHDA",
+   "beam_lm": "BIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BIRTHDAY/thurushi_2.npz",
+   "word": "BIRTHDAY",
+   "signer": "thurushi",
+   "greedy": "BIRTHDA",
+   "beam": "BIRTHDA",
+   "beam_lm": "BIRTHDAY"
+  },
+  {
+   "path": "./data_seq/BOOK/thurushi_0.npz",
+   "word": "BOOK",
+   "signer": "thurushi",
+   "greedy": "BEOE",
+   "beam": "BEOE",
+   "beam_lm": "BOER"
+  },
+  {
+   "path": "./data_seq/BOOK/thurushi_1.npz",
+   "word": "BOOK",
+   "signer": "thurushi",
+   "greedy": "BOO",
+   "beam": "BOO",
+   "beam_lm": "BOO"
+  },
+  {
+   "path": "./data_seq/BOOK/thurushi_2.npz",
+   "word": "BOOK",
+   "signer": "thurushi",
+   "greedy": "BOOR",
+   "beam": "BOOR",
+   "beam_lm": "BOOK"
+  },
+  {
+   "path": "./data_seq/BOX/thurushi_0.npz",
+   "word": "BOX",
+   "signer": "thurushi",
+   "greedy": "BEX",
+   "beam": "BEX",
+   "beam_lm": "BE"
+  },
+  {
+   "path": "./data_seq/BOX/thurushi_1.npz",
+   "word": "BOX",
+   "signer": "thurushi",
+   "greedy": "BFE",
+   "beam": "BFE",
+   "beam_lm": "BED"
+  },
+  {
+   "path": "./data_seq/BOX/thurushi_2.npz",
+   "word": "BOX",
+   "signer": "thurushi",
+   "greedy": "BE",
+   "beam": "BE",
+   "beam_lm": "BE"
+  },
+  {
+   "path": "./data_seq/CAT/thurushi_0.npz",
+   "word": "CAT",
+   "signer": "thurushi",
+   "greedy": "CT",
+   "beam": "CT",
+   "beam_lm": "CET"
+  },
+  {
+   "path": "./data_seq/CAT/thurushi_1.npz",
+   "word": "CAT",
+   "signer": "thurushi",
+   "greedy": "CT",
+   "beam": "CT",
+   "beam_lm": "CT"
+  },
+  {
+   "path": "./data_seq/CAT/thurushi_2.npz",
+   "word": "CAT",
+   "signer": "thurushi",
+   "greedy": "CET",
+   "beam": "CET",
+   "beam_lm": "CET"
+  },
+  {
+   "path": "./data_seq/COFFEE/thurushi_0.npz",
+   "word": "COFFEE",
+   "signer": "thurushi",
+   "greedy": "COFFEE",
+   "beam": "COFFEE",
+   "beam_lm": "COFFEE"
+  },
+  {
+   "path": "./data_seq/COFFEE/thurushi_1.npz",
+   "word": "COFFEE",
+   "signer": "thurushi",
+   "greedy": "COFEE",
+   "beam": "COFEE",
+   "beam_lm": "COFFEE"
+  },
+  {
+   "path": "./data_seq/COFFEE/thurushi_2.npz",
+   "word": "COFFEE",
+   "signer": "thurushi",
+   "greedy": "COFFEE",
+   "beam": "COFFEE",
+   "beam_lm": "COFFEE"
+  },
+  {
+   "path": "./data_seq/DAD/thurushi_0.npz",
+   "word": "DAD",
+   "signer": "thurushi",
+   "greedy": "D",
+   "beam": "DD",
+   "beam_lm": "DAD"
+  },
+  {
+   "path": "./data_seq/DAD/thurushi_1.npz",
+   "word": "DAD",
+   "signer": "thurushi",
+   "greedy": "DAD",
+   "beam": "DAD",
+   "beam_lm": "DAD"
+  },
+  {
+   "path": "./data_seq/DAD/thurushi_2.npz",
+   "word": "DAD",
+   "signer": "thurushi",
+   "greedy": "DAD",
+   "beam": "DAD",
+   "beam_lm": "DAD"
+  },
+  {
+   "path": "./data_seq/DOG/thurushi_0.npz",
+   "word": "DOG",
+   "signer": "thurushi",
+   "greedy": "EXG",
+   "beam": "EXG",
+   "beam_lm": "DEG"
+  },
+  {
+   "path": "./data_seq/DOG/thurushi_1.npz",
+   "word": "DOG",
+   "signer": "thurushi",
+   "greedy": "DOHG",
+   "beam": "DOHG",
+   "beam_lm": "DOG"
+  },
+  {
+   "path": "./data_seq/DOG/thurushi_2.npz",
+   "word": "DOG",
+   "signer": "thurushi",
+   "greedy": "DOG",
+   "beam": "DOG",
+   "beam_lm": "DOG"
+  },
+  {
+   "path": "./data_seq/EGG/thurushi_0.npz",
+   "word": "EGG",
+   "signer": "thurushi",
+   "greedy": "EGG",
+   "beam": "EGG",
+   "beam_lm": "EGG"
+  },
+  {
+   "path": "./data_seq/EGG/thurushi_1.npz",
+   "word": "EGG",
+   "signer": "thurushi",
+   "greedy": "EGG",
+   "beam": "EGG",
+   "beam_lm": "EGG"
+  },
+  {
+   "path": "./data_seq/EGG/thurushi_2.npz",
+   "word": "EGG",
+   "signer": "thurushi",
+   "greedy": "EGG",
+   "beam": "EGG",
+   "beam_lm": "EGG"
+  },
+  {
+   "path": "./data_seq/ENJOY/thurushi_0.npz",
+   "word": "ENJOY",
+   "signer": "thurushi",
+   "greedy": "ENJEY",
+   "beam": "ENJEY",
+   "beam_lm": "ENEY"
+  },
+  {
+   "path": "./data_seq/ENJOY/thurushi_1.npz",
+   "word": "ENJOY",
+   "signer": "thurushi",
+   "greedy": "ENJEY",
+   "beam": "ENJEY",
+   "beam_lm": "ENEY"
+  },
+  {
+   "path": "./data_seq/ENJOY/thurushi_2.npz",
+   "word": "ENJOY",
+   "signer": "thurushi",
+   "greedy": "ENJOY",
+   "beam": "ENJOY",
+   "beam_lm": "ENJOY"
+  },
+  {
+   "path": "./data_seq/EXTRA/thurushi_0.npz",
+   "word": "EXTRA",
+   "signer": "thurushi",
+   "greedy": "ETRA",
+   "beam": "ETRA",
+   "beam_lm": "EXTRA"
+  },
+  {
+   "path": "./data_seq/EXTRA/thurushi_1.npz",
+   "word": "EXTRA",
+   "signer": "thurushi",
+   "greedy": "ETRA",
+   "beam": "ETRA",
+   "beam_lm": "ETRA"
+  },
+  {
+   "path": "./data_seq/EXTRA/thurushi_2.npz",
+   "word": "EXTRA",
+   "signer": "thurushi",
+   "greedy": "ETRA",
+   "beam": "ETRA",
+   "beam_lm": "EXTRA"
+  },
+  {
+   "path": "./data_seq/FAMILY/thurushi_0.npz",
+   "word": "FAMILY",
+   "signer": "thurushi",
+   "greedy": "FMILY",
+   "beam": "FMILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FAMILY/thurushi_1.npz",
+   "word": "FAMILY",
+   "signer": "thurushi",
+   "greedy": "FAMILY",
+   "beam": "FAMILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FAMILY/thurushi_2.npz",
+   "word": "FAMILY",
+   "signer": "thurushi",
+   "greedy": "FAMILY",
+   "beam": "FAMILY",
+   "beam_lm": "FAMILY"
+  },
+  {
+   "path": "./data_seq/FOX/thurushi_0.npz",
+   "word": "FOX",
+   "signer": "thurushi",
+   "greedy": "FEX",
+   "beam": "FEX",
+   "beam_lm": "FE"
+  },
+  {
+   "path": "./data_seq/FOX/thurushi_1.npz",
+   "word": "FOX",
+   "signer": "thurushi",
+   "greedy": "FEX",
+   "beam": "FEX",
+   "beam_lm": "FED"
+  },
+  {
+   "path": "./data_seq/FOX/thurushi_2.npz",
+   "word": "FOX",
+   "signer": "thurushi",
+   "greedy": "FE",
+   "beam": "FE",
+   "beam_lm": "FE"
+  },
+  {
+   "path": "./data_seq/FRIEND/thurushi_0.npz",
+   "word": "FRIEND",
+   "signer": "thurushi",
+   "greedy": "FRIEND",
+   "beam": "FRIEND",
+   "beam_lm": "FRIEND"
+  },
+  {
+   "path": "./data_seq/FRIEND/thurushi_1.npz",
+   "word": "FRIEND",
+   "signer": "thurushi",
+   "greedy": "FRIEND",
+   "beam": "FRIEND",
+   "beam_lm": "FRIEND"
+  },
+  {
+   "path": "./data_seq/FRIEND/thurushi_2.npz",
+   "word": "FRIEND",
+   "signer": "thurushi",
+   "greedy": "FRIEND",
+   "beam": "FRIEND",
+   "beam_lm": "FRIEND"
+  },
+  {
+   "path": "./data_seq/FUZZY/thurushi_0.npz",
+   "word": "FUZZY",
+   "signer": "thurushi",
+   "greedy": "FUZAY",
+   "beam": "FUZAY",
+   "beam_lm": "FUZA"
+  },
+  {
+   "path": "./data_seq/FUZZY/thurushi_1.npz",
+   "word": "FUZZY",
+   "signer": "thurushi",
+   "greedy": "FUZY",
+   "beam": "FUZY",
+   "beam_lm": "FUZY"
+  },
+  {
+   "path": "./data_seq/FUZZY/thurushi_2.npz",
+   "word": "FUZZY",
+   "signer": "thurushi",
+   "greedy": "FUZY",
+   "beam": "FUZY",
+   "beam_lm": "FUZY"
+  },
+  {
+   "path": "./data_seq/GIFT/thurushi_0.npz",
+   "word": "GIFT",
+   "signer": "thurushi",
+   "greedy": "GIFT",
+   "beam": "GIFT",
+   "beam_lm": "GIFT"
+  },
+  {
+   "path": "./data_seq/GIFT/thurushi_1.npz",
+   "word": "GIFT",
+   "signer": "thurushi",
+   "greedy": "GIFT",
+   "beam": "GIFT",
+   "beam_lm": "GIFT"
+  },
+  {
+   "path": "./data_seq/GIFT/thurushi_2.npz",
+   "word": "GIFT",
+   "signer": "thurushi",
+   "greedy": "GIFT",
+   "beam": "GIFT",
+   "beam_lm": "GIFT"
+  },
+  {
+   "path": "./data_seq/GOOD/thurushi_0.npz",
+   "word": "GOOD",
+   "signer": "thurushi",
+   "greedy": "GOX",
+   "beam": "GOX",
+   "beam_lm": "GOD"
+  },
+  {
+   "path": "./data_seq/GOOD/thurushi_1.npz",
+   "word": "GOOD",
+   "signer": "thurushi",
+   "greedy": "GOD",
+   "beam": "GOD",
+   "beam_lm": "GOD"
+  },
+  {
+   "path": "./data_seq/GOOD/thurushi_2.npz",
+   "word": "GOOD",
+   "signer": "thurushi",
+   "greedy": "GDX",
+   "beam": "GDX",
+   "beam_lm": "GOD"
+  },
+  {
+   "path": "./data_seq/GYM/thurushi_0.npz",
+   "word": "GYM",
+   "signer": "thurushi",
+   "greedy": "GYM",
+   "beam": "GYM",
+   "beam_lm": "YM"
+  },
+  {
+   "path": "./data_seq/GYM/thurushi_1.npz",
+   "word": "GYM",
+   "signer": "thurushi",
+   "greedy": "GYOM",
+   "beam": "GYOM",
+   "beam_lm": "GYM"
+  },
+  {
+   "path": "./data_seq/GYM/thurushi_2.npz",
+   "word": "GYM",
+   "signer": "thurushi",
+   "greedy": "YAM",
+   "beam": "GYAM",
+   "beam_lm": "YAM"
+  },
+  {
+   "path": "./data_seq/HELLO/thurushi_0.npz",
+   "word": "HELLO",
+   "signer": "thurushi",
+   "greedy": "HELO",
+   "beam": "HELO",
+   "beam_lm": "HELO"
+  },
+  {
+   "path": "./data_seq/HELLO/thurushi_1.npz",
+   "word": "HELLO",
+   "signer": "thurushi",
+   "greedy": "HELLO",
+   "beam": "HELLO",
+   "beam_lm": "HELLO"
+  },
+  {
+   "path": "./data_seq/HELLO/thurushi_2.npz",
+   "word": "HELLO",
+   "signer": "thurushi",
+   "greedy": "HELX",
+   "beam": "HELOX",
+   "beam_lm": "HEL"
+  },
+  {
+   "path": "./data_seq/HI/thurushi_0.npz",
+   "word": "HI",
+   "signer": "thurushi",
+   "greedy": "HIY",
+   "beam": "HIY",
+   "beam_lm": "HIY"
+  },
+  {
+   "path": "./data_seq/HI/thurushi_1.npz",
+   "word": "HI",
+   "signer": "thurushi",
+   "greedy": "HI",
+   "beam": "HI",
+   "beam_lm": "I"
+  },
+  {
+   "path": "./data_seq/HI/thurushi_2.npz",
+   "word": "HI",
+   "signer": "thurushi",
+   "greedy": "HI",
+   "beam": "HI",
+   "beam_lm": "HI"
+  },
+  {
+   "path": "./data_seq/JAZZ/thurushi_0.npz",
+   "word": "JAZZ",
+   "signer": "thurushi",
+   "greedy": "JAZ",
+   "beam": "JAZ",
+   "beam_lm": "JAZ"
+  },
+  {
+   "path": "./data_seq/JAZZ/thurushi_1.npz",
+   "word": "JAZZ",
+   "signer": "thurushi",
+   "greedy": "JAZ",
+   "beam": "JAZ",
+   "beam_lm": "JAZ"
+  },
+  {
+   "path": "./data_seq/JAZZ/thurushi_2.npz",
+   "word": "JAZZ",
+   "signer": "thurushi",
+   "greedy": "JA",
+   "beam": "JA",
+   "beam_lm": "JA"
+  },
+  {
+   "path": "./data_seq/JOB/thurushi_0.npz",
+   "word": "JOB",
+   "signer": "thurushi",
+   "greedy": "JOB",
+   "beam": "JOB",
+   "beam_lm": "JOB"
+  },
+  {
+   "path": "./data_seq/JOB/thurushi_1.npz",
+   "word": "JOB",
+   "signer": "thurushi",
+   "greedy": "JOB",
+   "beam": "JORB",
+   "beam_lm": "JOB"
+  },
+  {
+   "path": "./data_seq/JOB/thurushi_2.npz",
+   "word": "JOB",
+   "signer": "thurushi",
+   "greedy": "JOB",
+   "beam": "JOB",
+   "beam_lm": "JOB"
+  },
+  {
+   "path": "./data_seq/JUICE/thurushi_0.npz",
+   "word": "JUICE",
+   "signer": "thurushi",
+   "greedy": "JUIE",
+   "beam": "JUIE",
+   "beam_lm": "JUICE"
+  },
+  {
+   "path": "./data_seq/JUICE/thurushi_1.npz",
+   "word": "JUICE",
+   "signer": "thurushi",
+   "greedy": "JUIE",
+   "beam": "JUIE",
+   "beam_lm": "JUIE"
+  },
+  {
+   "path": "./data_seq/JUICE/thurushi_2.npz",
+   "word": "JUICE",
+   "signer": "thurushi",
+   "greedy": "JUIE",
+   "beam": "JUIE",
+   "beam_lm": "JUICE"
+  },
+  {
+   "path": "./data_seq/JUMP/thurushi_0.npz",
+   "word": "JUMP",
+   "signer": "thurushi",
+   "greedy": "JUMP",
+   "beam": "JUMP",
+   "beam_lm": "JUMP"
+  },
+  {
+   "path": "./data_seq/JUMP/thurushi_1.npz",
+   "word": "JUMP",
+   "signer": "thurushi",
+   "greedy": "JUMP",
+   "beam": "JUMP",
+   "beam_lm": "JUMP"
+  },
+  {
+   "path": "./data_seq/JUMP/thurushi_2.npz",
+   "word": "JUMP",
+   "signer": "thurushi",
+   "greedy": "JUMP",
+   "beam": "JUMP",
+   "beam_lm": "JUMP"
+  },
+  {
+   "path": "./data_seq/KEY/thurushi_0.npz",
+   "word": "KEY",
+   "signer": "thurushi",
+   "greedy": "DEY",
+   "beam": "DEY",
+   "beam_lm": "DEY"
+  },
+  {
+   "path": "./data_seq/KEY/thurushi_1.npz",
+   "word": "KEY",
+   "signer": "thurushi",
+   "greedy": "DEY",
+   "beam": "DEY",
+   "beam_lm": "DEY"
+  },
+  {
+   "path": "./data_seq/KEY/thurushi_2.npz",
+   "word": "KEY",
+   "signer": "thurushi",
+   "greedy": "GDIEY",
+   "beam": "GDIEY",
+   "beam_lm": "GEY"
+  },
+  {
+   "path": "./data_seq/LETTER/thurushi_0.npz",
+   "word": "LETTER",
+   "signer": "thurushi",
+   "greedy": "LETER",
+   "beam": "LENTER",
+   "beam_lm": "LETTER"
+  },
+  {
+   "path": "./data_seq/LETTER/thurushi_1.npz",
+   "word": "LETTER",
+   "signer": "thurushi",
+   "greedy": "LETER",
+   "beam": "LETER",
+   "beam_lm": "LETER"
+  },
+  {
+   "path": "./data_seq/LETTER/thurushi_2.npz",
+   "word": "LETTER",
+   "signer": "thurushi",
+   "greedy": "LETOR",
+   "beam": "LETOR",
+   "beam_lm": "LETOR"
+  },
+  {
+   "path": "./data_seq/LOVE/thurushi_0.npz",
+   "word": "LOVE",
+   "signer": "thurushi",
+   "greedy": "LRE",
+   "beam": "LRE",
+   "beam_lm": "LORE"
+  },
+  {
+   "path": "./data_seq/LOVE/thurushi_1.npz",
+   "word": "LOVE",
+   "signer": "thurushi",
+   "greedy": "LORV",
+   "beam": "LORV",
+   "beam_lm": "LOR"
+  },
+  {
+   "path": "./data_seq/LOVE/thurushi_2.npz",
+   "word": "LOVE",
+   "signer": "thurushi",
+   "greedy": "LORE",
+   "beam": "LORE",
+   "beam_lm": "LORE"
+  },
+  {
+   "path": "./data_seq/MILK/thurushi_0.npz",
+   "word": "MILK",
+   "signer": "thurushi",
+   "greedy": "MIL",
+   "beam": "MIL",
+   "beam_lm": "MIL"
+  },
+  {
+   "path": "./data_seq/MILK/thurushi_1.npz",
+   "word": "MILK",
+   "signer": "thurushi",
+   "greedy": "MID",
+   "beam": "MID",
+   "beam_lm": "MID"
+  },
+  {
+   "path": "./data_seq/MILK/thurushi_2.npz",
+   "word": "MILK",
+   "signer": "thurushi",
+   "greedy": "MID",
+   "beam": "MID",
+   "beam_lm": "MID"
+  },
+  {
+   "path": "./data_seq/MY/thurushi_0.npz",
+   "word": "MY",
+   "signer": "thurushi",
+   "greedy": "MA",
+   "beam": "MA",
+   "beam_lm": "MA"
+  },
+  {
+   "path": "./data_seq/MY/thurushi_1.npz",
+   "word": "MY",
+   "signer": "thurushi",
+   "greedy": "MA",
+   "beam": "MA",
+   "beam_lm": "MA"
+  },
+  {
+   "path": "./data_seq/MY/thurushi_2.npz",
+   "word": "MY",
+   "signer": "thurushi",
+   "greedy": "MYA",
+   "beam": "MYA",
+   "beam_lm": "MYA"
+  },
+  {
+   "path": "./data_seq/NAME/thurushi_0.npz",
+   "word": "NAME",
+   "signer": "thurushi",
+   "greedy": "NANME",
+   "beam": "MNANMNME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NAME/thurushi_1.npz",
+   "word": "NAME",
+   "signer": "thurushi",
+   "greedy": "NME",
+   "beam": "MNNME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NAME/thurushi_2.npz",
+   "word": "NAME",
+   "signer": "thurushi",
+   "greedy": "NME",
+   "beam": "NME",
+   "beam_lm": "NAME"
+  },
+  {
+   "path": "./data_seq/NO/thurushi_0.npz",
+   "word": "NO",
+   "signer": "thurushi",
+   "greedy": "MNOE",
+   "beam": "MNOE",
+   "beam_lm": "NONE"
+  },
+  {
+   "path": "./data_seq/NO/thurushi_1.npz",
+   "word": "NO",
+   "signer": "thurushi",
+   "greedy": "MO",
+   "beam": "MO",
+   "beam_lm": "MO"
+  },
+  {
+   "path": "./data_seq/NO/thurushi_2.npz",
+   "word": "NO",
+   "signer": "thurushi",
+   "greedy": "MNME",
+   "beam": "MNMNME",
+   "beam_lm": "NE"
+  },
+  {
+   "path": "./data_seq/PIZZA/thurushi_0.npz",
+   "word": "PIZZA",
+   "signer": "thurushi",
+   "greedy": "PIZA",
+   "beam": "PIZA",
+   "beam_lm": "PIZA"
+  },
+  {
+   "path": "./data_seq/PIZZA/thurushi_1.npz",
+   "word": "PIZZA",
+   "signer": "thurushi",
+   "greedy": "IA",
+   "beam": "IA",
+   "beam_lm": "PIA"
+  },
+  {
+   "path": "./data_seq/PIZZA/thurushi_2.npz",
+   "word": "PIZZA",
+   "signer": "thurushi",
+   "greedy": "PIZA",
+   "beam": "PIZA",
+   "beam_lm": "PIA"
+  },
+  {
+   "path": "./data_seq/PLEASE/thurushi_0.npz",
+   "word": "PLEASE",
+   "signer": "thurushi",
+   "greedy": "PLESME",
+   "beam": "PLESME",
+   "beam_lm": "LESE"
+  },
+  {
+   "path": "./data_seq/PLEASE/thurushi_1.npz",
+   "word": "PLEASE",
+   "signer": "thurushi",
+   "greedy": "PLESE",
+   "beam": "PLESE",
+   "beam_lm": "PLESE"
+  },
+  {
+   "path": "./data_seq/PLEASE/thurushi_2.npz",
+   "word": "PLEASE",
+   "signer": "thurushi",
+   "greedy": "PLESE",
+   "beam": "PLESE",
+   "beam_lm": "LESE"
+  },
+  {
+   "path": "./data_seq/QUEEN/thurushi_0.npz",
+   "word": "QUEEN",
+   "signer": "thurushi",
+   "greedy": "QUEN",
+   "beam": "QUEN",
+   "beam_lm": "QUEEN"
+  },
+  {
+   "path": "./data_seq/QUEEN/thurushi_1.npz",
+   "word": "QUEEN",
+   "signer": "thurushi",
+   "greedy": "UEN",
+   "beam": "UEN",
+   "beam_lm": "QUEEN"
+  },
+  {
+   "path": "./data_seq/QUEEN/thurushi_2.npz",
+   "word": "QUEEN",
+   "signer": "thurushi",
+   "greedy": "QUENN",
+   "beam": "QUENN",
+   "beam_lm": "QUEEN"
+  },
+  {
+   "path": "./data_seq/QUICK/thurushi_0.npz",
+   "word": "QUICK",
+   "signer": "thurushi",
+   "greedy": "UIE",
+   "beam": "UIE",
+   "beam_lm": "QUIE"
+  },
+  {
+   "path": "./data_seq/QUICK/thurushi_1.npz",
+   "word": "QUICK",
+   "signer": "thurushi",
+   "greedy": "QUICN",
+   "beam": "QUICN",
+   "beam_lm": "QUICON"
+  },
+  {
+   "path": "./data_seq/QUICK/thurushi_2.npz",
+   "word": "QUICK",
+   "signer": "thurushi",
+   "greedy": "QUICE",
+   "beam": "QUICE",
+   "beam_lm": "QUICE"
+  },
+  {
+   "path": "./data_seq/QUIET/thurushi_0.npz",
+   "word": "QUIET",
+   "signer": "thurushi",
+   "greedy": "QUIET",
+   "beam": "QUIET",
+   "beam_lm": "QUIET"
+  },
+  {
+   "path": "./data_seq/QUIET/thurushi_1.npz",
+   "word": "QUIET",
+   "signer": "thurushi",
+   "greedy": "QUIET",
+   "beam": "QUIET",
+   "beam_lm": "QUIET"
+  },
+  {
+   "path": "./data_seq/QUIET/thurushi_2.npz",
+   "word": "QUIET",
+   "signer": "thurushi",
+   "greedy": "UIET",
+   "beam": "UIET",
+   "beam_lm": "UIET"
+  },
+  {
+   "path": "./data_seq/QUIZ/thurushi_0.npz",
+   "word": "QUIZ",
+   "signer": "thurushi",
+   "greedy": "UI",
+   "beam": "UI",
+   "beam_lm": "UI"
+  },
+  {
+   "path": "./data_seq/QUIZ/thurushi_1.npz",
+   "word": "QUIZ",
+   "signer": "thurushi",
+   "greedy": "UI",
+   "beam": "UI",
+   "beam_lm": "UI"
+  },
+  {
+   "path": "./data_seq/QUIZ/thurushi_2.npz",
+   "word": "QUIZ",
+   "signer": "thurushi",
+   "greedy": "QUI",
+   "beam": "QUI",
+   "beam_lm": "QUIZ"
+  },
+  {
+   "path": "./data_seq/SCHOOL/thurushi_0.npz",
+   "word": "SCHOOL",
+   "signer": "thurushi",
+   "greedy": "SOHOL",
+   "beam": "SOHOL",
+   "beam_lm": "SOHOL"
+  },
+  {
+   "path": "./data_seq/SCHOOL/thurushi_1.npz",
+   "word": "SCHOOL",
+   "signer": "thurushi",
+   "greedy": "TNHOL",
+   "beam": "TNHOL",
+   "beam_lm": "THOL"
+  },
+  {
+   "path": "./data_seq/SCHOOL/thurushi_2.npz",
+   "word": "SCHOOL",
+   "signer": "thurushi",
+   "greedy": "TCHOL",
+   "beam": "TCHOL",
+   "beam_lm": "CHOL"
+  },
+  {
+   "path": "./data_seq/SIX/thurushi_0.npz",
+   "word": "SIX",
+   "signer": "thurushi",
+   "greedy": "SI",
+   "beam": "SI",
+   "beam_lm": "SI"
+  },
+  {
+   "path": "./data_seq/SIX/thurushi_1.npz",
+   "word": "SIX",
+   "signer": "thurushi",
+   "greedy": "SI",
+   "beam": "SI",
+   "beam_lm": "SI"
+  },
+  {
+   "path": "./data_seq/SIX/thurushi_2.npz",
+   "word": "SIX",
+   "signer": "thurushi",
+   "greedy": "SI",
+   "beam": "SI",
+   "beam_lm": "SI"
+  },
+  {
+   "path": "./data_seq/SORRY/thurushi_0.npz",
+   "word": "SORRY",
+   "signer": "thurushi",
+   "greedy": "SNORY",
+   "beam": "SNORY",
+   "beam_lm": "SORY"
+  },
+  {
+   "path": "./data_seq/SORRY/thurushi_1.npz",
+   "word": "SORRY",
+   "signer": "thurushi",
+   "greedy": "SORY",
+   "beam": "SORY",
+   "beam_lm": "SORY"
+  },
+  {
+   "path": "./data_seq/SORRY/thurushi_2.npz",
+   "word": "SORRY",
+   "signer": "thurushi",
+   "greedy": "SNORY",
+   "beam": "SNORY",
+   "beam_lm": "SNORY"
+  },
+  {
+   "path": "./data_seq/SQUARE/thurushi_0.npz",
+   "word": "SQUARE",
+   "signer": "thurushi",
+   "greedy": "SQUARE",
+   "beam": "SQUARE",
+   "beam_lm": "SQUARE"
+  },
+  {
+   "path": "./data_seq/SQUARE/thurushi_1.npz",
+   "word": "SQUARE",
+   "signer": "thurushi",
+   "greedy": "SQUARE",
+   "beam": "SQUARE",
+   "beam_lm": "SQUARE"
+  },
+  {
+   "path": "./data_seq/SQUARE/thurushi_2.npz",
+   "word": "SQUARE",
+   "signer": "thurushi",
+   "greedy": "SUARE",
+   "beam": "SUARE",
+   "beam_lm": "SQUARE"
+  },
+  {
+   "path": "./data_seq/TAXI/thurushi_0.npz",
+   "word": "TAXI",
+   "signer": "thurushi",
+   "greedy": "TAI",
+   "beam": "TAI",
+   "beam_lm": "TAI"
+  },
+  {
+   "path": "./data_seq/TAXI/thurushi_1.npz",
+   "word": "TAXI",
+   "signer": "thurushi",
+   "greedy": "I",
+   "beam": "I",
+   "beam_lm": "I"
+  },
+  {
+   "path": "./data_seq/TAXI/thurushi_2.npz",
+   "word": "TAXI",
+   "signer": "thurushi",
+   "greedy": "AI",
+   "beam": "AI",
+   "beam_lm": "AI"
+  },
+  {
+   "path": "./data_seq/THANKS/thurushi_0.npz",
+   "word": "THANKS",
+   "signer": "thurushi",
+   "greedy": "THNS",
+   "beam": "THNS",
+   "beam_lm": "THAN"
+  },
+  {
+   "path": "./data_seq/THANKS/thurushi_1.npz",
+   "word": "THANKS",
+   "signer": "thurushi",
+   "greedy": "THNT",
+   "beam": "THNT",
+   "beam_lm": "THANT"
+  },
+  {
+   "path": "./data_seq/THANKS/thurushi_2.npz",
+   "word": "THANKS",
+   "signer": "thurushi",
+   "greedy": "AANA",
+   "beam": "AANA",
+   "beam_lm": "AANA"
+  },
+  {
+   "path": "./data_seq/VAN/thurushi_0.npz",
+   "word": "VAN",
+   "signer": "thurushi",
+   "greedy": "VAN",
+   "beam": "VAN",
+   "beam_lm": "VAN"
+  },
+  {
+   "path": "./data_seq/VAN/thurushi_1.npz",
+   "word": "VAN",
+   "signer": "thurushi",
+   "greedy": "VAN",
+   "beam": "VAN",
+   "beam_lm": "VAN"
+  },
+  {
+   "path": "./data_seq/VAN/thurushi_2.npz",
+   "word": "VAN",
+   "signer": "thurushi",
+   "greedy": "VAN",
+   "beam": "VAN",
+   "beam_lm": "VAN"
+  },
+  {
+   "path": "./data_seq/VIDEO/thurushi_0.npz",
+   "word": "VIDEO",
+   "signer": "thurushi",
+   "greedy": "VIE",
+   "beam": "VIE",
+   "beam_lm": "VIE"
+  },
+  {
+   "path": "./data_seq/VIDEO/thurushi_1.npz",
+   "word": "VIDEO",
+   "signer": "thurushi",
+   "greedy": "VIFEOE",
+   "beam": "VIFEOE",
+   "beam_lm": "VIFE"
+  },
+  {
+   "path": "./data_seq/VIDEO/thurushi_2.npz",
+   "word": "VIDEO",
+   "signer": "thurushi",
+   "greedy": "VIDEO",
+   "beam": "VIDEO",
+   "beam_lm": "VIDEO"
+  },
+  {
+   "path": "./data_seq/VOW/thurushi_0.npz",
+   "word": "VOW",
+   "signer": "thurushi",
+   "greedy": "VOW",
+   "beam": "VOW",
+   "beam_lm": "VOW"
+  },
+  {
+   "path": "./data_seq/VOW/thurushi_1.npz",
+   "word": "VOW",
+   "signer": "thurushi",
+   "greedy": "VOW",
+   "beam": "VOW",
+   "beam_lm": "VOW"
+  },
+  {
+   "path": "./data_seq/VOW/thurushi_2.npz",
+   "word": "VOW",
+   "signer": "thurushi",
+   "greedy": "VOW",
+   "beam": "VOW",
+   "beam_lm": "VOW"
+  },
+  {
+   "path": "./data_seq/WALK/thurushi_0.npz",
+   "word": "WALK",
+   "signer": "thurushi",
+   "greedy": "WALD",
+   "beam": "WALD",
+   "beam_lm": "WALD"
+  },
+  {
+   "path": "./data_seq/WALK/thurushi_1.npz",
+   "word": "WALK",
+   "signer": "thurushi",
+   "greedy": "WALD",
+   "beam": "WALD",
+   "beam_lm": "WALD"
+  },
+  {
+   "path": "./data_seq/WALK/thurushi_2.npz",
+   "word": "WALK",
+   "signer": "thurushi",
+   "greedy": "WAL",
+   "beam": "WAL",
+   "beam_lm": "WAL"
+  },
+  {
+   "path": "./data_seq/WATER/thurushi_0.npz",
+   "word": "WATER",
+   "signer": "thurushi",
+   "greedy": "WTER",
+   "beam": "WTER",
+   "beam_lm": "WATER"
+  },
+  {
+   "path": "./data_seq/WATER/thurushi_1.npz",
+   "word": "WATER",
+   "signer": "thurushi",
+   "greedy": "WTER",
+   "beam": "WTER",
+   "beam_lm": "TER"
+  },
+  {
+   "path": "./data_seq/WATER/thurushi_2.npz",
+   "word": "WATER",
+   "signer": "thurushi",
+   "greedy": "WTER",
+   "beam": "WTER",
+   "beam_lm": "TER"
+  },
+  {
+   "path": "./data_seq/WAVE/thurushi_0.npz",
+   "word": "WAVE",
+   "signer": "thurushi",
+   "greedy": "WAE",
+   "beam": "WAE",
+   "beam_lm": "WAE"
+  },
+  {
+   "path": "./data_seq/WAVE/thurushi_1.npz",
+   "word": "WAVE",
+   "signer": "thurushi",
+   "greedy": "WAVE",
+   "beam": "WAVE",
+   "beam_lm": "WAVE"
+  },
+  {
+   "path": "./data_seq/WAVE/thurushi_2.npz",
+   "word": "WAVE",
+   "signer": "thurushi",
+   "greedy": "WEVRE",
+   "beam": "WEVRE",
+   "beam_lm": "WEVE"
+  },
+  {
+   "path": "./data_seq/WEB/thurushi_0.npz",
+   "word": "WEB",
+   "signer": "thurushi",
+   "greedy": "WEB",
+   "beam": "WEB",
+   "beam_lm": "WEB"
+  },
+  {
+   "path": "./data_seq/WEB/thurushi_1.npz",
+   "word": "WEB",
+   "signer": "thurushi",
+   "greedy": "WEB",
+   "beam": "WEB",
+   "beam_lm": "WEB"
+  },
+  {
+   "path": "./data_seq/WEB/thurushi_2.npz",
+   "word": "WEB",
+   "signer": "thurushi",
+   "greedy": "WEB",
+   "beam": "WEB",
+   "beam_lm": "WEB"
+  },
+  {
+   "path": "./data_seq/WEEKEND/thurushi_0.npz",
+   "word": "WEEKEND",
+   "signer": "thurushi",
+   "greedy": "WEEND",
+   "beam": "WEEND",
+   "beam_lm": "WEEND"
+  },
+  {
+   "path": "./data_seq/WEEKEND/thurushi_1.npz",
+   "word": "WEEKEND",
+   "signer": "thurushi",
+   "greedy": "WEEND",
+   "beam": "WEEND",
+   "beam_lm": "WEEND"
+  },
+  {
+   "path": "./data_seq/WEEKEND/thurushi_2.npz",
+   "word": "WEEKEND",
+   "signer": "thurushi",
+   "greedy": "WEGEND",
+   "beam": "WEGEND",
+   "beam_lm": "WEGEND"
+  },
+  {
+   "path": "./data_seq/YES/thurushi_0.npz",
+   "word": "YES",
+   "signer": "thurushi",
+   "greedy": "YES",
+   "beam": "YES",
+   "beam_lm": "YES"
+  },
+  {
+   "path": "./data_seq/YES/thurushi_1.npz",
+   "word": "YES",
+   "signer": "thurushi",
+   "greedy": "AES",
+   "beam": "AES",
+   "beam_lm": "AES"
+  },
+  {
+   "path": "./data_seq/YES/thurushi_2.npz",
+   "word": "YES",
+   "signer": "thurushi",
+   "greedy": "YES",
+   "beam": "YES",
+   "beam_lm": "YES"
+  },
+  {
+   "path": "./data_seq/ZERO/thurushi_0.npz",
+   "word": "ZERO",
+   "signer": "thurushi",
+   "greedy": "ERO",
+   "beam": "ERO",
+   "beam_lm": "ZERO"
+  },
+  {
+   "path": "./data_seq/ZERO/thurushi_1.npz",
+   "word": "ZERO",
+   "signer": "thurushi",
+   "greedy": "ZERO",
+   "beam": "ZERO",
+   "beam_lm": "ZERO"
+  },
+  {
+   "path": "./data_seq/ZERO/thurushi_2.npz",
+   "word": "ZERO",
+   "signer": "thurushi",
+   "greedy": "ERO",
+   "beam": "ERO",
+   "beam_lm": "ERO"
+  },
+  {
+   "path": "./data_seq/ZOO/thurushi_0.npz",
+   "word": "ZOO",
+   "signer": "thurushi",
+   "greedy": "ZO",
+   "beam": "ZOO",
+   "beam_lm": "ZO"
+  },
+  {
+   "path": "./data_seq/ZOO/thurushi_1.npz",
+   "word": "ZOO",
+   "signer": "thurushi",
+   "greedy": "ZO",
+   "beam": "ZO",
+   "beam_lm": "ZO"
+  },
+  {
+   "path": "./data_seq/ZOO/thurushi_2.npz",
+   "word": "ZOO",
+   "signer": "thurushi",
+   "greedy": "O",
+   "beam": "O",
+   "beam_lm": "O"
+  }
+ ]
+}

@@ -1,0 +1,3691 @@
+{
+ "date": "2026-11-30",
+ "model": "step9_kaggle_seed2",
+ "lm_results": "step9_lm_kaggle_seed2",
+ "lm_chosen": {
+  "anna": [
+   1.5,
+   3.0
+  ],
+  "saaya": [
+   1.5,
+   0.0
+  ],
+  "thurushi": [
+   1.5,
+   0.0
+  ]
+ },
+ "weights": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "top_k": 10,
+ "variants": {
+  "all English words": {
+   "chosen_weight": {
+    "anna": 2.0,
+    "saaya": 3.0,
+    "thurushi": 3.0
+   }
+  },
+  "without our 55 words": {
+   "chosen_weight": {
+    "anna": 0.0,
+    "saaya": 0.0,
+    "thurushi": 0.0
+   }
+  }
+ },
+ "scores": {
+  "Beam search + language model": {
+   "anna": {
+    "cer": 0.3262411347517731,
+    "word_acc": 0.34545454545454546,
+    "n": 165
+   },
+   "saaya": {
+    "cer": 0.059574468085106386,
+    "word_acc": 0.806060606060606,
+    "n": 165
+   },
+   "thurushi": {
+    "cer": 0.18865248226950354,
+    "word_acc": 0.5151515151515151,
+    "n": 165
+   },
+   "all": {
+    "cer": 0.19148936170212766,
+    "word_acc": 0.5555555555555556,
+    "n": 495
+   },
+   "2-3 letters": {
+    "cer": 0.29411764705882354,
+    "word_acc": 0.5617283950617284,
+    "n": 162
+   },
+   "4-5 letters": {
+    "cer": 0.18181818181818182,
+    "word_acc": 0.5267489711934157,
+    "n": 243
+   },
+   "6+ letters": {
+    "cer": 0.12698412698412698,
+    "word_acc": 0.6222222222222222,
+    "n": 90
+   }
+  },
+  "+ word step (all English words)": {
+   "anna": {
+    "cer": 0.31631205673758866,
+    "word_acc": 0.37575757575757573,
+    "n": 165
+   },
+   "saaya": {
+    "cer": 0.04113475177304964,
+    "word_acc": 0.896969696969697,
+    "n": 165
+   },
+   "thurushi": {
+    "cer": 0.17872340425531916,
+    "word_acc": 0.6121212121212121,
+    "n": 165
+   },
+   "all": {
+    "cer": 0.17872340425531916,
+    "word_acc": 0.6282828282828283,
+    "n": 495
+   },
+   "2-3 letters": {
+    "cer": 0.27450980392156865,
+    "word_acc": 0.5864197530864198,
+    "n": 162
+   },
+   "4-5 letters": {
+    "cer": 0.17079889807162535,
+    "word_acc": 0.6296296296296297,
+    "n": 243
+   },
+   "6+ letters": {
+    "cer": 0.1164021164021164,
+    "word_acc": 0.7,
+    "n": 90
+   }
+  },
+  "+ word step (without our 55 words)": {
+   "anna": {
+    "cer": 0.3262411347517731,
+    "word_acc": 0.34545454545454546,
+    "n": 165
+   },
+   "saaya": {
+    "cer": 0.059574468085106386,
+    "word_acc": 0.806060606060606,
+    "n": 165
+   },
+   "thurushi": {
+    "cer": 0.18865248226950354,
+    "word_acc": 0.5151515151515151,
+    "n": 165
+   },
+   "all": {
+    "cer": 0.19148936170212766,
+    "word_acc": 0.5555555555555556,
+    "n": 495
+   },
+   "2-3 letters": {
+    "cer": 0.29411764705882354,
+    "word_acc": 0.5617283950617284,
+    "n": 162
+   },
+   "4-5 letters": {
+    "cer": 0.18181818181818182,
+    "word_acc": 0.5267489711934157,
+    "n": 243
+   },
+   "6+ letters": {
+    "cer": 0.12698412698412698,
+    "word_acc": 0.6222222222222222,
+    "n": 90
+   }
+  }
+ },
+ "letter_model_broke": [
+  {
+   "word": "SORRY",
+   "signer": "saaya",
+   "beam_lm": "SORY",
+   "+ word step (all English words)": "SORRY",
+   "+ word step (without our 55 words)": "SORY"
+  },
+  {
+   "word": "TAXI",
+   "signer": "saaya",
+   "beam_lm": "TAI",
+   "+ word step (all English words)": "TAXI",
+   "+ word step (without our 55 words)": "TAI"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "saaya",
+   "beam_lm": "IDEO",
+   "+ word step (all English words)": "VIDEO",
+   "+ word step (without our 55 words)": "IDEO"
+  },
+  {
+   "word": "CAT",
+   "signer": "thurushi",
+   "beam_lm": "COAT",
+   "+ word step (all English words)": "CAT",
+   "+ word step (without our 55 words)": "COAT"
+  },
+  {
+   "word": "GYM",
+   "signer": "thurushi",
+   "beam_lm": "GAM",
+   "+ word step (all English words)": "GAM",
+   "+ word step (without our 55 words)": "GAM"
+  },
+  {
+   "word": "HI",
+   "signer": "thurushi",
+   "beam_lm": "PHI",
+   "+ word step (all English words)": "HI",
+   "+ word step (without our 55 words)": "PHI"
+  },
+  {
+   "word": "HI",
+   "signer": "thurushi",
+   "beam_lm": "H",
+   "+ word step (all English words)": "H",
+   "+ word step (without our 55 words)": "H"
+  },
+  {
+   "word": "MY",
+   "signer": "thurushi",
+   "beam_lm": "MYA",
+   "+ word step (all English words)": "MY",
+   "+ word step (without our 55 words)": "MYA"
+  },
+  {
+   "word": "ZOO",
+   "signer": "thurushi",
+   "beam_lm": "ZO",
+   "+ word step (all English words)": "ZOO",
+   "+ word step (without our 55 words)": "ZO"
+  }
+ ],
+ "predictions": [
+  {
+   "word": "APPLE",
+   "signer": "anna",
+   "Beam search + language model": "BAPPLE",
+   "+ word step (all English words)": "BAPPLE",
+   "+ word step (without our 55 words)": "BAPPLE"
+  },
+  {
+   "word": "APPLE",
+   "signer": "anna",
+   "Beam search + language model": "CAPPLE",
+   "+ word step (all English words)": "CAPPLE",
+   "+ word step (without our 55 words)": "CAPPLE"
+  },
+  {
+   "word": "APPLE",
+   "signer": "anna",
+   "Beam search + language model": "APPLE",
+   "+ word step (all English words)": "APPLE",
+   "+ word step (without our 55 words)": "APPLE"
+  },
+  {
+   "word": "BALL",
+   "signer": "anna",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BALL",
+   "signer": "anna",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BALL",
+   "signer": "anna",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "anna",
+   "Beam search + language model": "BIRTHDAY",
+   "+ word step (all English words)": "BIRTHDAY",
+   "+ word step (without our 55 words)": "BIRTHDAY"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "anna",
+   "Beam search + language model": "BIRTHDAY",
+   "+ word step (all English words)": "BIRTHDAY",
+   "+ word step (without our 55 words)": "BIRTHDAY"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "anna",
+   "Beam search + language model": "BIRTHDAY",
+   "+ word step (all English words)": "BIRTHDAY",
+   "+ word step (without our 55 words)": "BIRTHDAY"
+  },
+  {
+   "word": "BOOK",
+   "signer": "anna",
+   "Beam search + language model": "BOOK",
+   "+ word step (all English words)": "BOOK",
+   "+ word step (without our 55 words)": "BOOK"
+  },
+  {
+   "word": "BOOK",
+   "signer": "anna",
+   "Beam search + language model": "BOOK",
+   "+ word step (all English words)": "BOOK",
+   "+ word step (without our 55 words)": "BOOK"
+  },
+  {
+   "word": "BOOK",
+   "signer": "anna",
+   "Beam search + language model": "BOOK",
+   "+ word step (all English words)": "BOOK",
+   "+ word step (without our 55 words)": "BOOK"
+  },
+  {
+   "word": "BOX",
+   "signer": "anna",
+   "Beam search + language model": "BOX",
+   "+ word step (all English words)": "BOX",
+   "+ word step (without our 55 words)": "BOX"
+  },
+  {
+   "word": "BOX",
+   "signer": "anna",
+   "Beam search + language model": "BOX",
+   "+ word step (all English words)": "BOX",
+   "+ word step (without our 55 words)": "BOX"
+  },
+  {
+   "word": "BOX",
+   "signer": "anna",
+   "Beam search + language model": "BOX",
+   "+ word step (all English words)": "BOX",
+   "+ word step (without our 55 words)": "BOX"
+  },
+  {
+   "word": "CAT",
+   "signer": "anna",
+   "Beam search + language model": "CAT",
+   "+ word step (all English words)": "CAT",
+   "+ word step (without our 55 words)": "CAT"
+  },
+  {
+   "word": "CAT",
+   "signer": "anna",
+   "Beam search + language model": "CAT",
+   "+ word step (all English words)": "CAT",
+   "+ word step (without our 55 words)": "CAT"
+  },
+  {
+   "word": "CAT",
+   "signer": "anna",
+   "Beam search + language model": "CAT",
+   "+ word step (all English words)": "CAT",
+   "+ word step (without our 55 words)": "CAT"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "anna",
+   "Beam search + language model": "COFFEE",
+   "+ word step (all English words)": "COFFEE",
+   "+ word step (without our 55 words)": "COFFEE"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "anna",
+   "Beam search + language model": "COFFEE",
+   "+ word step (all English words)": "COFFEE",
+   "+ word step (without our 55 words)": "COFFEE"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "anna",
+   "Beam search + language model": "COFFEE",
+   "+ word step (all English words)": "COFFEE",
+   "+ word step (without our 55 words)": "COFFEE"
+  },
+  {
+   "word": "DAD",
+   "signer": "anna",
+   "Beam search + language model": "BRAD",
+   "+ word step (all English words)": "BRAD",
+   "+ word step (without our 55 words)": "BRAD"
+  },
+  {
+   "word": "DAD",
+   "signer": "anna",
+   "Beam search + language model": "DAD",
+   "+ word step (all English words)": "DAD",
+   "+ word step (without our 55 words)": "DAD"
+  },
+  {
+   "word": "DAD",
+   "signer": "anna",
+   "Beam search + language model": "CRADLD",
+   "+ word step (all English words)": "CRACK",
+   "+ word step (without our 55 words)": "CRADLD"
+  },
+  {
+   "word": "DOG",
+   "signer": "anna",
+   "Beam search + language model": "BOG",
+   "+ word step (all English words)": "BOG",
+   "+ word step (without our 55 words)": "BOG"
+  },
+  {
+   "word": "DOG",
+   "signer": "anna",
+   "Beam search + language model": "FIBROP",
+   "+ word step (all English words)": "FIBRO",
+   "+ word step (without our 55 words)": "FIBROP"
+  },
+  {
+   "word": "DOG",
+   "signer": "anna",
+   "Beam search + language model": "DIDO",
+   "+ word step (all English words)": "DO",
+   "+ word step (without our 55 words)": "DIDO"
+  },
+  {
+   "word": "EGG",
+   "signer": "anna",
+   "Beam search + language model": "BEE",
+   "+ word step (all English words)": "BE",
+   "+ word step (without our 55 words)": "BEE"
+  },
+  {
+   "word": "EGG",
+   "signer": "anna",
+   "Beam search + language model": "CEL",
+   "+ word step (all English words)": "CEL",
+   "+ word step (without our 55 words)": "CEL"
+  },
+  {
+   "word": "EGG",
+   "signer": "anna",
+   "Beam search + language model": "BEZ",
+   "+ word step (all English words)": "BE",
+   "+ word step (without our 55 words)": "BEZ"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "anna",
+   "Beam search + language model": "BENJOY",
+   "+ word step (all English words)": "ENJOY",
+   "+ word step (without our 55 words)": "BENJOY"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "anna",
+   "Beam search + language model": "ENJOY",
+   "+ word step (all English words)": "ENJOY",
+   "+ word step (without our 55 words)": "ENJOY"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "anna",
+   "Beam search + language model": "BENJOY",
+   "+ word step (all English words)": "BENJOY",
+   "+ word step (without our 55 words)": "BENJOY"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "anna",
+   "Beam search + language model": "BETRA",
+   "+ word step (all English words)": "BETA",
+   "+ word step (without our 55 words)": "BETRA"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "anna",
+   "Beam search + language model": "BETRA",
+   "+ word step (all English words)": "BETRA",
+   "+ word step (without our 55 words)": "BETRA"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "anna",
+   "Beam search + language model": "EXTRA",
+   "+ word step (all English words)": "EXTRA",
+   "+ word step (without our 55 words)": "EXTRA"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "anna",
+   "Beam search + language model": "FAMILY",
+   "+ word step (all English words)": "FAMILY",
+   "+ word step (without our 55 words)": "FAMILY"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "anna",
+   "Beam search + language model": "FAMILY",
+   "+ word step (all English words)": "FAMILY",
+   "+ word step (without our 55 words)": "FAMILY"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "anna",
+   "Beam search + language model": "FAMILY",
+   "+ word step (all English words)": "FAMILY",
+   "+ word step (without our 55 words)": "FAMILY"
+  },
+  {
+   "word": "FOX",
+   "signer": "anna",
+   "Beam search + language model": "FOX",
+   "+ word step (all English words)": "FOX",
+   "+ word step (without our 55 words)": "FOX"
+  },
+  {
+   "word": "FOX",
+   "signer": "anna",
+   "Beam search + language model": "FOOD",
+   "+ word step (all English words)": "FOOD",
+   "+ word step (without our 55 words)": "FOOD"
+  },
+  {
+   "word": "FOX",
+   "signer": "anna",
+   "Beam search + language model": "FOX",
+   "+ word step (all English words)": "FOX",
+   "+ word step (without our 55 words)": "FOX"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "anna",
+   "Beam search + language model": "FRIEND",
+   "+ word step (all English words)": "FRIEND",
+   "+ word step (without our 55 words)": "FRIEND"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "anna",
+   "Beam search + language model": "FRIEND",
+   "+ word step (all English words)": "FRIEND",
+   "+ word step (without our 55 words)": "FRIEND"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "anna",
+   "Beam search + language model": "FRIEND",
+   "+ word step (all English words)": "FRIEND",
+   "+ word step (without our 55 words)": "FRIEND"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "anna",
+   "Beam search + language model": "FUZZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FUZZY"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "anna",
+   "Beam search + language model": "FUZZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FUZZY"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "anna",
+   "Beam search + language model": "FUZZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FUZZY"
+  },
+  {
+   "word": "GIFT",
+   "signer": "anna",
+   "Beam search + language model": "CLIFT",
+   "+ word step (all English words)": "CLIFT",
+   "+ word step (without our 55 words)": "CLIFT"
+  },
+  {
+   "word": "GIFT",
+   "signer": "anna",
+   "Beam search + language model": "FIFT",
+   "+ word step (all English words)": "FIFT",
+   "+ word step (without our 55 words)": "FIFT"
+  },
+  {
+   "word": "GIFT",
+   "signer": "anna",
+   "Beam search + language model": "FIFT",
+   "+ word step (all English words)": "FIFT",
+   "+ word step (without our 55 words)": "FIFT"
+  },
+  {
+   "word": "GOOD",
+   "signer": "anna",
+   "Beam search + language model": "COCK",
+   "+ word step (all English words)": "COCK",
+   "+ word step (without our 55 words)": "COCK"
+  },
+  {
+   "word": "GOOD",
+   "signer": "anna",
+   "Beam search + language model": "COCK",
+   "+ word step (all English words)": "COCK",
+   "+ word step (without our 55 words)": "COCK"
+  },
+  {
+   "word": "GOOD",
+   "signer": "anna",
+   "Beam search + language model": "BLOCK",
+   "+ word step (all English words)": "BLOCK",
+   "+ word step (without our 55 words)": "BLOCK"
+  },
+  {
+   "word": "GYM",
+   "signer": "anna",
+   "Beam search + language model": "CYM",
+   "+ word step (all English words)": "CYM",
+   "+ word step (without our 55 words)": "CYM"
+  },
+  {
+   "word": "GYM",
+   "signer": "anna",
+   "Beam search + language model": "CYM",
+   "+ word step (all English words)": "CYM",
+   "+ word step (without our 55 words)": "CYM"
+  },
+  {
+   "word": "GYM",
+   "signer": "anna",
+   "Beam search + language model": "CYM",
+   "+ word step (all English words)": "CYM",
+   "+ word step (without our 55 words)": "CYM"
+  },
+  {
+   "word": "HELLO",
+   "signer": "anna",
+   "Beam search + language model": "TELLO",
+   "+ word step (all English words)": "TELLO",
+   "+ word step (without our 55 words)": "TELLO"
+  },
+  {
+   "word": "HELLO",
+   "signer": "anna",
+   "Beam search + language model": "TELLO",
+   "+ word step (all English words)": "TELLO",
+   "+ word step (without our 55 words)": "TELLO"
+  },
+  {
+   "word": "HELLO",
+   "signer": "anna",
+   "Beam search + language model": "TELLO",
+   "+ word step (all English words)": "TELLO",
+   "+ word step (without our 55 words)": "TELLO"
+  },
+  {
+   "word": "HI",
+   "signer": "anna",
+   "Beam search + language model": "BOCKIA",
+   "+ word step (all English words)": "BOCKIA",
+   "+ word step (without our 55 words)": "BOCKIA"
+  },
+  {
+   "word": "HI",
+   "signer": "anna",
+   "Beam search + language model": "TICK",
+   "+ word step (all English words)": "TICK",
+   "+ word step (without our 55 words)": "TICK"
+  },
+  {
+   "word": "HI",
+   "signer": "anna",
+   "Beam search + language model": "THIC",
+   "+ word step (all English words)": "THIC",
+   "+ word step (without our 55 words)": "THIC"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "anna",
+   "Beam search + language model": "CAZZER",
+   "+ word step (all English words)": "CAZZER",
+   "+ word step (without our 55 words)": "CAZZER"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "anna",
+   "Beam search + language model": "CAZZER",
+   "+ word step (all English words)": "CAZZER",
+   "+ word step (without our 55 words)": "CAZZER"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "anna",
+   "Beam search + language model": "CAZZZO",
+   "+ word step (all English words)": "CAZZZO",
+   "+ word step (without our 55 words)": "CAZZZO"
+  },
+  {
+   "word": "JOB",
+   "signer": "anna",
+   "Beam search + language model": "BOB",
+   "+ word step (all English words)": "BOB",
+   "+ word step (without our 55 words)": "BOB"
+  },
+  {
+   "word": "JOB",
+   "signer": "anna",
+   "Beam search + language model": "BOB",
+   "+ word step (all English words)": "BOB",
+   "+ word step (without our 55 words)": "BOB"
+  },
+  {
+   "word": "JOB",
+   "signer": "anna",
+   "Beam search + language model": "BOB",
+   "+ word step (all English words)": "BOB",
+   "+ word step (without our 55 words)": "BOB"
+  },
+  {
+   "word": "JUICE",
+   "signer": "anna",
+   "Beam search + language model": "BUICE",
+   "+ word step (all English words)": "BUICE",
+   "+ word step (without our 55 words)": "BUICE"
+  },
+  {
+   "word": "JUICE",
+   "signer": "anna",
+   "Beam search + language model": "FUICE",
+   "+ word step (all English words)": "FUICE",
+   "+ word step (without our 55 words)": "FUICE"
+  },
+  {
+   "word": "JUICE",
+   "signer": "anna",
+   "Beam search + language model": "FUICE",
+   "+ word step (all English words)": "FUICE",
+   "+ word step (without our 55 words)": "FUICE"
+  },
+  {
+   "word": "JUMP",
+   "signer": "anna",
+   "Beam search + language model": "FRUMP",
+   "+ word step (all English words)": "FORM",
+   "+ word step (without our 55 words)": "FRUMP"
+  },
+  {
+   "word": "JUMP",
+   "signer": "anna",
+   "Beam search + language model": "BUMP",
+   "+ word step (all English words)": "BUMP",
+   "+ word step (without our 55 words)": "BUMP"
+  },
+  {
+   "word": "JUMP",
+   "signer": "anna",
+   "Beam search + language model": "BUMP",
+   "+ word step (all English words)": "BUMP",
+   "+ word step (without our 55 words)": "BUMP"
+  },
+  {
+   "word": "KEY",
+   "signer": "anna",
+   "Beam search + language model": "BUKEY",
+   "+ word step (all English words)": "BEY",
+   "+ word step (without our 55 words)": "BUKEY"
+  },
+  {
+   "word": "KEY",
+   "signer": "anna",
+   "Beam search + language model": "COCKEY",
+   "+ word step (all English words)": "COCKNEY",
+   "+ word step (without our 55 words)": "COCKEY"
+  },
+  {
+   "word": "KEY",
+   "signer": "anna",
+   "Beam search + language model": "COCKEY",
+   "+ word step (all English words)": "COCKEY",
+   "+ word step (without our 55 words)": "COCKEY"
+  },
+  {
+   "word": "LETTER",
+   "signer": "anna",
+   "Beam search + language model": "COLLETTER",
+   "+ word step (all English words)": "COLLETTER",
+   "+ word step (without our 55 words)": "COLLETTER"
+  },
+  {
+   "word": "LETTER",
+   "signer": "anna",
+   "Beam search + language model": "COLLETTER",
+   "+ word step (all English words)": "COLLETTER",
+   "+ word step (without our 55 words)": "COLLETTER"
+  },
+  {
+   "word": "LETTER",
+   "signer": "anna",
+   "Beam search + language model": "BOLETTER",
+   "+ word step (all English words)": "BOLETTER",
+   "+ word step (without our 55 words)": "BOLETTER"
+  },
+  {
+   "word": "LOVE",
+   "signer": "anna",
+   "Beam search + language model": "LOVE",
+   "+ word step (all English words)": "LOVE",
+   "+ word step (without our 55 words)": "LOVE"
+  },
+  {
+   "word": "LOVE",
+   "signer": "anna",
+   "Beam search + language model": "CLOVE",
+   "+ word step (all English words)": "CLOVE",
+   "+ word step (without our 55 words)": "CLOVE"
+  },
+  {
+   "word": "LOVE",
+   "signer": "anna",
+   "Beam search + language model": "LOVE",
+   "+ word step (all English words)": "LOVE",
+   "+ word step (without our 55 words)": "LOVE"
+  },
+  {
+   "word": "MILK",
+   "signer": "anna",
+   "Beam search + language model": "OBMILK",
+   "+ word step (all English words)": "OBMILK",
+   "+ word step (without our 55 words)": "OBMILK"
+  },
+  {
+   "word": "MILK",
+   "signer": "anna",
+   "Beam search + language model": "BILK",
+   "+ word step (all English words)": "BILK",
+   "+ word step (without our 55 words)": "BILK"
+  },
+  {
+   "word": "MILK",
+   "signer": "anna",
+   "Beam search + language model": "BMILK",
+   "+ word step (all English words)": "BILK",
+   "+ word step (without our 55 words)": "BMILK"
+  },
+  {
+   "word": "MY",
+   "signer": "anna",
+   "Beam search + language model": "BUMMY",
+   "+ word step (all English words)": "BUMMY",
+   "+ word step (without our 55 words)": "BUMMY"
+  },
+  {
+   "word": "MY",
+   "signer": "anna",
+   "Beam search + language model": "BUMMY",
+   "+ word step (all English words)": "BUMMY",
+   "+ word step (without our 55 words)": "BUMMY"
+  },
+  {
+   "word": "MY",
+   "signer": "anna",
+   "Beam search + language model": "BOMY",
+   "+ word step (all English words)": "BOMY",
+   "+ word step (without our 55 words)": "BOMY"
+  },
+  {
+   "word": "NAME",
+   "signer": "anna",
+   "Beam search + language model": "BRAME",
+   "+ word step (all English words)": "BRAME",
+   "+ word step (without our 55 words)": "BRAME"
+  },
+  {
+   "word": "NAME",
+   "signer": "anna",
+   "Beam search + language model": "BENAME",
+   "+ word step (all English words)": "BENAME",
+   "+ word step (without our 55 words)": "BENAME"
+  },
+  {
+   "word": "NAME",
+   "signer": "anna",
+   "Beam search + language model": "BRAME",
+   "+ word step (all English words)": "BRAME",
+   "+ word step (without our 55 words)": "BRAME"
+  },
+  {
+   "word": "NO",
+   "signer": "anna",
+   "Beam search + language model": "BEE",
+   "+ word step (all English words)": "BE",
+   "+ word step (without our 55 words)": "BEE"
+  },
+  {
+   "word": "NO",
+   "signer": "anna",
+   "Beam search + language model": "BRECCO",
+   "+ word step (all English words)": "BUCCO",
+   "+ word step (without our 55 words)": "BRECCO"
+  },
+  {
+   "word": "NO",
+   "signer": "anna",
+   "Beam search + language model": "BRUNE",
+   "+ word step (all English words)": "BE",
+   "+ word step (without our 55 words)": "BRUNE"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "anna",
+   "Beam search + language model": "COPIZZZA",
+   "+ word step (all English words)": "COPIZZZA",
+   "+ word step (without our 55 words)": "COPIZZZA"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "anna",
+   "Beam search + language model": "BIZZA",
+   "+ word step (all English words)": "BIZZA",
+   "+ word step (without our 55 words)": "BIZZA"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "anna",
+   "Beam search + language model": "COPIZZINZA",
+   "+ word step (all English words)": "COPIZZINZA",
+   "+ word step (without our 55 words)": "COPIZZINZA"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "anna",
+   "Beam search + language model": "BLEASE",
+   "+ word step (all English words)": "BLEASE",
+   "+ word step (without our 55 words)": "BLEASE"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "anna",
+   "Beam search + language model": "BLEASE",
+   "+ word step (all English words)": "BLEASE",
+   "+ word step (without our 55 words)": "BLEASE"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "anna",
+   "Beam search + language model": "FLEASE",
+   "+ word step (all English words)": "BLEASE",
+   "+ word step (without our 55 words)": "FLEASE"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "anna",
+   "Beam search + language model": "QUEEN",
+   "+ word step (all English words)": "QUEEN",
+   "+ word step (without our 55 words)": "QUEEN"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "anna",
+   "Beam search + language model": "CUEEN",
+   "+ word step (all English words)": "CUEEN",
+   "+ word step (without our 55 words)": "CUEEN"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "anna",
+   "Beam search + language model": "CUEEN",
+   "+ word step (all English words)": "CUEEN",
+   "+ word step (without our 55 words)": "CUEEN"
+  },
+  {
+   "word": "QUICK",
+   "signer": "anna",
+   "Beam search + language model": "CUICK",
+   "+ word step (all English words)": "CUICK",
+   "+ word step (without our 55 words)": "CUICK"
+  },
+  {
+   "word": "QUICK",
+   "signer": "anna",
+   "Beam search + language model": "CUICK",
+   "+ word step (all English words)": "CUICK",
+   "+ word step (without our 55 words)": "CUICK"
+  },
+  {
+   "word": "QUICK",
+   "signer": "anna",
+   "Beam search + language model": "CUICK",
+   "+ word step (all English words)": "CUICK",
+   "+ word step (without our 55 words)": "CUICK"
+  },
+  {
+   "word": "QUIET",
+   "signer": "anna",
+   "Beam search + language model": "CUIET",
+   "+ word step (all English words)": "QUIET",
+   "+ word step (without our 55 words)": "CUIET"
+  },
+  {
+   "word": "QUIET",
+   "signer": "anna",
+   "Beam search + language model": "CUIET",
+   "+ word step (all English words)": "CUIET",
+   "+ word step (without our 55 words)": "CUIET"
+  },
+  {
+   "word": "QUIET",
+   "signer": "anna",
+   "Beam search + language model": "CUIET",
+   "+ word step (all English words)": "QUIET",
+   "+ word step (without our 55 words)": "CUIET"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "anna",
+   "Beam search + language model": "COCUIZ",
+   "+ word step (all English words)": "COCUIZ",
+   "+ word step (without our 55 words)": "COCUIZ"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "anna",
+   "Beam search + language model": "CUIZE",
+   "+ word step (all English words)": "CUIZE",
+   "+ word step (without our 55 words)": "CUIZE"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "anna",
+   "Beam search + language model": "CUIZ",
+   "+ word step (all English words)": "CUIT",
+   "+ word step (without our 55 words)": "CUIZ"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "anna",
+   "Beam search + language model": "SCHOOL",
+   "+ word step (all English words)": "SCHOOL",
+   "+ word step (without our 55 words)": "SCHOOL"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "anna",
+   "Beam search + language model": "SCHOOL",
+   "+ word step (all English words)": "SCHOOL",
+   "+ word step (without our 55 words)": "SCHOOL"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "anna",
+   "Beam search + language model": "SCHOOL",
+   "+ word step (all English words)": "SCHOOL",
+   "+ word step (without our 55 words)": "SCHOOL"
+  },
+  {
+   "word": "SIX",
+   "signer": "anna",
+   "Beam search + language model": "BESTIX",
+   "+ word step (all English words)": "BESTIX",
+   "+ word step (without our 55 words)": "BESTIX"
+  },
+  {
+   "word": "SIX",
+   "signer": "anna",
+   "Beam search + language model": "SIX",
+   "+ word step (all English words)": "SIX",
+   "+ word step (without our 55 words)": "SIX"
+  },
+  {
+   "word": "SIX",
+   "signer": "anna",
+   "Beam search + language model": "BESTIX",
+   "+ word step (all English words)": "BESTIX",
+   "+ word step (without our 55 words)": "BESTIX"
+  },
+  {
+   "word": "SORRY",
+   "signer": "anna",
+   "Beam search + language model": "BESODY",
+   "+ word step (all English words)": "BESODY",
+   "+ word step (without our 55 words)": "BESODY"
+  },
+  {
+   "word": "SORRY",
+   "signer": "anna",
+   "Beam search + language model": "CESSORY",
+   "+ word step (all English words)": "CESSORY",
+   "+ word step (without our 55 words)": "CESSORY"
+  },
+  {
+   "word": "SORRY",
+   "signer": "anna",
+   "Beam search + language model": "BESTORY",
+   "+ word step (all English words)": "BESTORY",
+   "+ word step (without our 55 words)": "BESTORY"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "anna",
+   "Beam search + language model": "SPARE",
+   "+ word step (all English words)": "SPARE",
+   "+ word step (without our 55 words)": "SPARE"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "anna",
+   "Beam search + language model": "SQUARE",
+   "+ word step (all English words)": "SQUARE",
+   "+ word step (without our 55 words)": "SQUARE"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "anna",
+   "Beam search + language model": "SQUARE",
+   "+ word step (all English words)": "SQUARE",
+   "+ word step (without our 55 words)": "SQUARE"
+  },
+  {
+   "word": "TAXI",
+   "signer": "anna",
+   "Beam search + language model": "OCTAXI",
+   "+ word step (all English words)": "OCTAXI",
+   "+ word step (without our 55 words)": "OCTAXI"
+  },
+  {
+   "word": "TAXI",
+   "signer": "anna",
+   "Beam search + language model": "TAXI",
+   "+ word step (all English words)": "TAXI",
+   "+ word step (without our 55 words)": "TAXI"
+  },
+  {
+   "word": "TAXI",
+   "signer": "anna",
+   "Beam search + language model": "TAXI",
+   "+ word step (all English words)": "TAXI",
+   "+ word step (without our 55 words)": "TAXI"
+  },
+  {
+   "word": "THANKS",
+   "signer": "anna",
+   "Beam search + language model": "FRANKS",
+   "+ word step (all English words)": "FRANKS",
+   "+ word step (without our 55 words)": "FRANKS"
+  },
+  {
+   "word": "THANKS",
+   "signer": "anna",
+   "Beam search + language model": "BUTANKS",
+   "+ word step (all English words)": "BUTANKS",
+   "+ word step (without our 55 words)": "BUTANKS"
+  },
+  {
+   "word": "THANKS",
+   "signer": "anna",
+   "Beam search + language model": "FOGHANKS",
+   "+ word step (all English words)": "FAST",
+   "+ word step (without our 55 words)": "FOGHANKS"
+  },
+  {
+   "word": "VAN",
+   "signer": "anna",
+   "Beam search + language model": "WAN",
+   "+ word step (all English words)": "VAN",
+   "+ word step (without our 55 words)": "WAN"
+  },
+  {
+   "word": "VAN",
+   "signer": "anna",
+   "Beam search + language model": "WAVAN",
+   "+ word step (all English words)": "WAN",
+   "+ word step (without our 55 words)": "WAVAN"
+  },
+  {
+   "word": "VAN",
+   "signer": "anna",
+   "Beam search + language model": "VAN",
+   "+ word step (all English words)": "VAN",
+   "+ word step (without our 55 words)": "VAN"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "anna",
+   "Beam search + language model": "BIDEO",
+   "+ word step (all English words)": "BIDE",
+   "+ word step (without our 55 words)": "BIDEO"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "anna",
+   "Beam search + language model": "WAVICE",
+   "+ word step (all English words)": "WAVICE",
+   "+ word step (without our 55 words)": "WAVICE"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "anna",
+   "Beam search + language model": "WIDEO",
+   "+ word step (all English words)": "WIDE",
+   "+ word step (without our 55 words)": "WIDEO"
+  },
+  {
+   "word": "VOW",
+   "signer": "anna",
+   "Beam search + language model": "WOW",
+   "+ word step (all English words)": "WOW",
+   "+ word step (without our 55 words)": "WOW"
+  },
+  {
+   "word": "VOW",
+   "signer": "anna",
+   "Beam search + language model": "VOW",
+   "+ word step (all English words)": "VOW",
+   "+ word step (without our 55 words)": "VOW"
+  },
+  {
+   "word": "VOW",
+   "signer": "anna",
+   "Beam search + language model": "BROW",
+   "+ word step (all English words)": "BROW",
+   "+ word step (without our 55 words)": "BROW"
+  },
+  {
+   "word": "WALK",
+   "signer": "anna",
+   "Beam search + language model": "FOWALK",
+   "+ word step (all English words)": "FOWALK",
+   "+ word step (without our 55 words)": "FOWALK"
+  },
+  {
+   "word": "WALK",
+   "signer": "anna",
+   "Beam search + language model": "WALK",
+   "+ word step (all English words)": "WALK",
+   "+ word step (without our 55 words)": "WALK"
+  },
+  {
+   "word": "WALK",
+   "signer": "anna",
+   "Beam search + language model": "WALK",
+   "+ word step (all English words)": "WALK",
+   "+ word step (without our 55 words)": "WALK"
+  },
+  {
+   "word": "WATER",
+   "signer": "anna",
+   "Beam search + language model": "WATER",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATER"
+  },
+  {
+   "word": "WATER",
+   "signer": "anna",
+   "Beam search + language model": "WATER",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATER"
+  },
+  {
+   "word": "WATER",
+   "signer": "anna",
+   "Beam search + language model": "WATER",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATER"
+  },
+  {
+   "word": "WAVE",
+   "signer": "anna",
+   "Beam search + language model": "WAVE",
+   "+ word step (all English words)": "WAVE",
+   "+ word step (without our 55 words)": "WAVE"
+  },
+  {
+   "word": "WAVE",
+   "signer": "anna",
+   "Beam search + language model": "WAVE",
+   "+ word step (all English words)": "WAVE",
+   "+ word step (without our 55 words)": "WAVE"
+  },
+  {
+   "word": "WAVE",
+   "signer": "anna",
+   "Beam search + language model": "WAVE",
+   "+ word step (all English words)": "WAVE",
+   "+ word step (without our 55 words)": "WAVE"
+  },
+  {
+   "word": "WEB",
+   "signer": "anna",
+   "Beam search + language model": "WEB",
+   "+ word step (all English words)": "WEB",
+   "+ word step (without our 55 words)": "WEB"
+  },
+  {
+   "word": "WEB",
+   "signer": "anna",
+   "Beam search + language model": "FLOWEB",
+   "+ word step (all English words)": "FLOWEB",
+   "+ word step (without our 55 words)": "FLOWEB"
+  },
+  {
+   "word": "WEB",
+   "signer": "anna",
+   "Beam search + language model": "WEB",
+   "+ word step (all English words)": "WEB",
+   "+ word step (without our 55 words)": "WEB"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "anna",
+   "Beam search + language model": "WEEKEND",
+   "+ word step (all English words)": "WEEKEND",
+   "+ word step (without our 55 words)": "WEEKEND"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "anna",
+   "Beam search + language model": "WEEND",
+   "+ word step (all English words)": "WEEND",
+   "+ word step (without our 55 words)": "WEEND"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "anna",
+   "Beam search + language model": "OFFWEEKEND",
+   "+ word step (all English words)": "OFFWEEKEND",
+   "+ word step (without our 55 words)": "OFFWEEKEND"
+  },
+  {
+   "word": "YES",
+   "signer": "anna",
+   "Beam search + language model": "BYE",
+   "+ word step (all English words)": "BYE",
+   "+ word step (without our 55 words)": "BYE"
+  },
+  {
+   "word": "YES",
+   "signer": "anna",
+   "Beam search + language model": "BYEST",
+   "+ word step (all English words)": "BYES",
+   "+ word step (without our 55 words)": "BYEST"
+  },
+  {
+   "word": "YES",
+   "signer": "anna",
+   "Beam search + language model": "BYES",
+   "+ word step (all English words)": "BYES",
+   "+ word step (without our 55 words)": "BYES"
+  },
+  {
+   "word": "ZERO",
+   "signer": "anna",
+   "Beam search + language model": "CETERO",
+   "+ word step (all English words)": "CETERO",
+   "+ word step (without our 55 words)": "CETERO"
+  },
+  {
+   "word": "ZERO",
+   "signer": "anna",
+   "Beam search + language model": "CAZZERO",
+   "+ word step (all English words)": "CAZZERO",
+   "+ word step (without our 55 words)": "CAZZERO"
+  },
+  {
+   "word": "ZERO",
+   "signer": "anna",
+   "Beam search + language model": "BEZZERO",
+   "+ word step (all English words)": "ZERO",
+   "+ word step (without our 55 words)": "BEZZERO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "anna",
+   "Beam search + language model": "BEZZO",
+   "+ word step (all English words)": "BEZZO",
+   "+ word step (without our 55 words)": "BEZZO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "anna",
+   "Beam search + language model": "FEZZO",
+   "+ word step (all English words)": "FEZZO",
+   "+ word step (without our 55 words)": "FEZZO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "anna",
+   "Beam search + language model": "IO",
+   "+ word step (all English words)": "BIO",
+   "+ word step (without our 55 words)": "IO"
+  },
+  {
+   "word": "APPLE",
+   "signer": "saaya",
+   "Beam search + language model": "AGGLE",
+   "+ word step (all English words)": "ALE",
+   "+ word step (without our 55 words)": "AGGLE"
+  },
+  {
+   "word": "APPLE",
+   "signer": "saaya",
+   "Beam search + language model": "AGGLE",
+   "+ word step (all English words)": "APPLE",
+   "+ word step (without our 55 words)": "AGGLE"
+  },
+  {
+   "word": "APPLE",
+   "signer": "saaya",
+   "Beam search + language model": "APPLE",
+   "+ word step (all English words)": "APPLE",
+   "+ word step (without our 55 words)": "APPLE"
+  },
+  {
+   "word": "BALL",
+   "signer": "saaya",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BALL",
+   "signer": "saaya",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BALL",
+   "signer": "saaya",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "saaya",
+   "Beam search + language model": "BIRTHDAY",
+   "+ word step (all English words)": "BIRTHDAY",
+   "+ word step (without our 55 words)": "BIRTHDAY"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "saaya",
+   "Beam search + language model": "BIRTHDAY",
+   "+ word step (all English words)": "BIRTHDAY",
+   "+ word step (without our 55 words)": "BIRTHDAY"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "saaya",
+   "Beam search + language model": "BIRTHDAY",
+   "+ word step (all English words)": "BIRTHDAY",
+   "+ word step (without our 55 words)": "BIRTHDAY"
+  },
+  {
+   "word": "BOOK",
+   "signer": "saaya",
+   "Beam search + language model": "BOOK",
+   "+ word step (all English words)": "BOOK",
+   "+ word step (without our 55 words)": "BOOK"
+  },
+  {
+   "word": "BOOK",
+   "signer": "saaya",
+   "Beam search + language model": "BOOK",
+   "+ word step (all English words)": "BOOK",
+   "+ word step (without our 55 words)": "BOOK"
+  },
+  {
+   "word": "BOOK",
+   "signer": "saaya",
+   "Beam search + language model": "BOOK",
+   "+ word step (all English words)": "BOOK",
+   "+ word step (without our 55 words)": "BOOK"
+  },
+  {
+   "word": "BOX",
+   "signer": "saaya",
+   "Beam search + language model": "BOX",
+   "+ word step (all English words)": "BOX",
+   "+ word step (without our 55 words)": "BOX"
+  },
+  {
+   "word": "BOX",
+   "signer": "saaya",
+   "Beam search + language model": "BOX",
+   "+ word step (all English words)": "BOX",
+   "+ word step (without our 55 words)": "BOX"
+  },
+  {
+   "word": "BOX",
+   "signer": "saaya",
+   "Beam search + language model": "BOX",
+   "+ word step (all English words)": "BOX",
+   "+ word step (without our 55 words)": "BOX"
+  },
+  {
+   "word": "CAT",
+   "signer": "saaya",
+   "Beam search + language model": "CAT",
+   "+ word step (all English words)": "CAT",
+   "+ word step (without our 55 words)": "CAT"
+  },
+  {
+   "word": "CAT",
+   "signer": "saaya",
+   "Beam search + language model": "CAT",
+   "+ word step (all English words)": "CAT",
+   "+ word step (without our 55 words)": "CAT"
+  },
+  {
+   "word": "CAT",
+   "signer": "saaya",
+   "Beam search + language model": "CAT",
+   "+ word step (all English words)": "CAT",
+   "+ word step (without our 55 words)": "CAT"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "saaya",
+   "Beam search + language model": "COFFO",
+   "+ word step (all English words)": "COFO",
+   "+ word step (without our 55 words)": "COFFO"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "saaya",
+   "Beam search + language model": "COFFEE",
+   "+ word step (all English words)": "COFFEE",
+   "+ word step (without our 55 words)": "COFFEE"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "saaya",
+   "Beam search + language model": "COFFEE",
+   "+ word step (all English words)": "COFFEE",
+   "+ word step (without our 55 words)": "COFFEE"
+  },
+  {
+   "word": "DAD",
+   "signer": "saaya",
+   "Beam search + language model": "DAD",
+   "+ word step (all English words)": "DAD",
+   "+ word step (without our 55 words)": "DAD"
+  },
+  {
+   "word": "DAD",
+   "signer": "saaya",
+   "Beam search + language model": "DAD",
+   "+ word step (all English words)": "DAD",
+   "+ word step (without our 55 words)": "DAD"
+  },
+  {
+   "word": "DAD",
+   "signer": "saaya",
+   "Beam search + language model": "DAD",
+   "+ word step (all English words)": "DAD",
+   "+ word step (without our 55 words)": "DAD"
+  },
+  {
+   "word": "DOG",
+   "signer": "saaya",
+   "Beam search + language model": "DOG",
+   "+ word step (all English words)": "DOG",
+   "+ word step (without our 55 words)": "DOG"
+  },
+  {
+   "word": "DOG",
+   "signer": "saaya",
+   "Beam search + language model": "DOG",
+   "+ word step (all English words)": "DOG",
+   "+ word step (without our 55 words)": "DOG"
+  },
+  {
+   "word": "DOG",
+   "signer": "saaya",
+   "Beam search + language model": "DOG",
+   "+ word step (all English words)": "DOG",
+   "+ word step (without our 55 words)": "DOG"
+  },
+  {
+   "word": "EGG",
+   "signer": "saaya",
+   "Beam search + language model": "EGG",
+   "+ word step (all English words)": "EGG",
+   "+ word step (without our 55 words)": "EGG"
+  },
+  {
+   "word": "EGG",
+   "signer": "saaya",
+   "Beam search + language model": "EGG",
+   "+ word step (all English words)": "EGG",
+   "+ word step (without our 55 words)": "EGG"
+  },
+  {
+   "word": "EGG",
+   "signer": "saaya",
+   "Beam search + language model": "EGG",
+   "+ word step (all English words)": "EGG",
+   "+ word step (without our 55 words)": "EGG"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "saaya",
+   "Beam search + language model": "ENJOY",
+   "+ word step (all English words)": "ENJOY",
+   "+ word step (without our 55 words)": "ENJOY"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "saaya",
+   "Beam search + language model": "ENJOY",
+   "+ word step (all English words)": "ENJOY",
+   "+ word step (without our 55 words)": "ENJOY"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "saaya",
+   "Beam search + language model": "ENJOY",
+   "+ word step (all English words)": "ENJOY",
+   "+ word step (without our 55 words)": "ENJOY"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "saaya",
+   "Beam search + language model": "EDARA",
+   "+ word step (all English words)": "EDA",
+   "+ word step (without our 55 words)": "EDARA"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "saaya",
+   "Beam search + language model": "ERA",
+   "+ word step (all English words)": "ERA",
+   "+ word step (without our 55 words)": "ERA"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "saaya",
+   "Beam search + language model": "EARA",
+   "+ word step (all English words)": "EARA",
+   "+ word step (without our 55 words)": "EARA"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "saaya",
+   "Beam search + language model": "FAMILY",
+   "+ word step (all English words)": "FAMILY",
+   "+ word step (without our 55 words)": "FAMILY"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "saaya",
+   "Beam search + language model": "FAMILY",
+   "+ word step (all English words)": "FAMILY",
+   "+ word step (without our 55 words)": "FAMILY"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "saaya",
+   "Beam search + language model": "FAMILY",
+   "+ word step (all English words)": "FAMILY",
+   "+ word step (without our 55 words)": "FAMILY"
+  },
+  {
+   "word": "FOX",
+   "signer": "saaya",
+   "Beam search + language model": "FOX",
+   "+ word step (all English words)": "FOX",
+   "+ word step (without our 55 words)": "FOX"
+  },
+  {
+   "word": "FOX",
+   "signer": "saaya",
+   "Beam search + language model": "FOX",
+   "+ word step (all English words)": "FOX",
+   "+ word step (without our 55 words)": "FOX"
+  },
+  {
+   "word": "FOX",
+   "signer": "saaya",
+   "Beam search + language model": "FOOD",
+   "+ word step (all English words)": "FOOD",
+   "+ word step (without our 55 words)": "FOOD"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "saaya",
+   "Beam search + language model": "FRIEND",
+   "+ word step (all English words)": "FRIEND",
+   "+ word step (without our 55 words)": "FRIEND"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "saaya",
+   "Beam search + language model": "FRIED",
+   "+ word step (all English words)": "FRIED",
+   "+ word step (without our 55 words)": "FRIED"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "saaya",
+   "Beam search + language model": "FRIEND",
+   "+ word step (all English words)": "FRIEND",
+   "+ word step (without our 55 words)": "FRIEND"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "saaya",
+   "Beam search + language model": "FUZZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FUZZY"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "saaya",
+   "Beam search + language model": "FUZZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FUZZY"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "saaya",
+   "Beam search + language model": "FUZZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FUZZY"
+  },
+  {
+   "word": "GIFT",
+   "signer": "saaya",
+   "Beam search + language model": "GIFT",
+   "+ word step (all English words)": "GIFT",
+   "+ word step (without our 55 words)": "GIFT"
+  },
+  {
+   "word": "GIFT",
+   "signer": "saaya",
+   "Beam search + language model": "GIFT",
+   "+ word step (all English words)": "GIFT",
+   "+ word step (without our 55 words)": "GIFT"
+  },
+  {
+   "word": "GIFT",
+   "signer": "saaya",
+   "Beam search + language model": "GIFT",
+   "+ word step (all English words)": "GIFT",
+   "+ word step (without our 55 words)": "GIFT"
+  },
+  {
+   "word": "GOOD",
+   "signer": "saaya",
+   "Beam search + language model": "GOOD",
+   "+ word step (all English words)": "GOOD",
+   "+ word step (without our 55 words)": "GOOD"
+  },
+  {
+   "word": "GOOD",
+   "signer": "saaya",
+   "Beam search + language model": "GOOD",
+   "+ word step (all English words)": "GOOD",
+   "+ word step (without our 55 words)": "GOOD"
+  },
+  {
+   "word": "GOOD",
+   "signer": "saaya",
+   "Beam search + language model": "GOOD",
+   "+ word step (all English words)": "GOOD",
+   "+ word step (without our 55 words)": "GOOD"
+  },
+  {
+   "word": "GYM",
+   "signer": "saaya",
+   "Beam search + language model": "GYM",
+   "+ word step (all English words)": "GYM",
+   "+ word step (without our 55 words)": "GYM"
+  },
+  {
+   "word": "GYM",
+   "signer": "saaya",
+   "Beam search + language model": "GYM",
+   "+ word step (all English words)": "GYM",
+   "+ word step (without our 55 words)": "GYM"
+  },
+  {
+   "word": "GYM",
+   "signer": "saaya",
+   "Beam search + language model": "GYM",
+   "+ word step (all English words)": "GYM",
+   "+ word step (without our 55 words)": "GYM"
+  },
+  {
+   "word": "HELLO",
+   "signer": "saaya",
+   "Beam search + language model": "HELO",
+   "+ word step (all English words)": "HELLO",
+   "+ word step (without our 55 words)": "HELO"
+  },
+  {
+   "word": "HELLO",
+   "signer": "saaya",
+   "Beam search + language model": "HELLO",
+   "+ word step (all English words)": "HELLO",
+   "+ word step (without our 55 words)": "HELLO"
+  },
+  {
+   "word": "HELLO",
+   "signer": "saaya",
+   "Beam search + language model": "HELLO",
+   "+ word step (all English words)": "HELLO",
+   "+ word step (without our 55 words)": "HELLO"
+  },
+  {
+   "word": "HI",
+   "signer": "saaya",
+   "Beam search + language model": "HI",
+   "+ word step (all English words)": "HI",
+   "+ word step (without our 55 words)": "HI"
+  },
+  {
+   "word": "HI",
+   "signer": "saaya",
+   "Beam search + language model": "HI",
+   "+ word step (all English words)": "HI",
+   "+ word step (without our 55 words)": "HI"
+  },
+  {
+   "word": "HI",
+   "signer": "saaya",
+   "Beam search + language model": "HI",
+   "+ word step (all English words)": "HI",
+   "+ word step (without our 55 words)": "HI"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "saaya",
+   "Beam search + language model": "JAZZ",
+   "+ word step (all English words)": "JAZZ",
+   "+ word step (without our 55 words)": "JAZZ"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "saaya",
+   "Beam search + language model": "JAZZ",
+   "+ word step (all English words)": "JAZZ",
+   "+ word step (without our 55 words)": "JAZZ"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "saaya",
+   "Beam search + language model": "JAZZ",
+   "+ word step (all English words)": "JAZZ",
+   "+ word step (without our 55 words)": "JAZZ"
+  },
+  {
+   "word": "JOB",
+   "signer": "saaya",
+   "Beam search + language model": "JOB",
+   "+ word step (all English words)": "JOB",
+   "+ word step (without our 55 words)": "JOB"
+  },
+  {
+   "word": "JOB",
+   "signer": "saaya",
+   "Beam search + language model": "JOB",
+   "+ word step (all English words)": "JOB",
+   "+ word step (without our 55 words)": "JOB"
+  },
+  {
+   "word": "JOB",
+   "signer": "saaya",
+   "Beam search + language model": "JOB",
+   "+ word step (all English words)": "JOB",
+   "+ word step (without our 55 words)": "JOB"
+  },
+  {
+   "word": "JUICE",
+   "signer": "saaya",
+   "Beam search + language model": "JUICE",
+   "+ word step (all English words)": "JUICE",
+   "+ word step (without our 55 words)": "JUICE"
+  },
+  {
+   "word": "JUICE",
+   "signer": "saaya",
+   "Beam search + language model": "JUICE",
+   "+ word step (all English words)": "JUICE",
+   "+ word step (without our 55 words)": "JUICE"
+  },
+  {
+   "word": "JUICE",
+   "signer": "saaya",
+   "Beam search + language model": "JUICE",
+   "+ word step (all English words)": "JUICE",
+   "+ word step (without our 55 words)": "JUICE"
+  },
+  {
+   "word": "JUMP",
+   "signer": "saaya",
+   "Beam search + language model": "JUMP",
+   "+ word step (all English words)": "JUMP",
+   "+ word step (without our 55 words)": "JUMP"
+  },
+  {
+   "word": "JUMP",
+   "signer": "saaya",
+   "Beam search + language model": "JUMP",
+   "+ word step (all English words)": "JUMP",
+   "+ word step (without our 55 words)": "JUMP"
+  },
+  {
+   "word": "JUMP",
+   "signer": "saaya",
+   "Beam search + language model": "JUMP",
+   "+ word step (all English words)": "JUMP",
+   "+ word step (without our 55 words)": "JUMP"
+  },
+  {
+   "word": "KEY",
+   "signer": "saaya",
+   "Beam search + language model": "KEY",
+   "+ word step (all English words)": "KEY",
+   "+ word step (without our 55 words)": "KEY"
+  },
+  {
+   "word": "KEY",
+   "signer": "saaya",
+   "Beam search + language model": "KEY",
+   "+ word step (all English words)": "KEY",
+   "+ word step (without our 55 words)": "KEY"
+  },
+  {
+   "word": "KEY",
+   "signer": "saaya",
+   "Beam search + language model": "KEY",
+   "+ word step (all English words)": "KEY",
+   "+ word step (without our 55 words)": "KEY"
+  },
+  {
+   "word": "LETTER",
+   "signer": "saaya",
+   "Beam search + language model": "LETER",
+   "+ word step (all English words)": "LETTER",
+   "+ word step (without our 55 words)": "LETER"
+  },
+  {
+   "word": "LETTER",
+   "signer": "saaya",
+   "Beam search + language model": "LETER",
+   "+ word step (all English words)": "LETTER",
+   "+ word step (without our 55 words)": "LETER"
+  },
+  {
+   "word": "LETTER",
+   "signer": "saaya",
+   "Beam search + language model": "LETER",
+   "+ word step (all English words)": "LETTER",
+   "+ word step (without our 55 words)": "LETER"
+  },
+  {
+   "word": "LOVE",
+   "signer": "saaya",
+   "Beam search + language model": "LOVE",
+   "+ word step (all English words)": "LOVE",
+   "+ word step (without our 55 words)": "LOVE"
+  },
+  {
+   "word": "LOVE",
+   "signer": "saaya",
+   "Beam search + language model": "LOVE",
+   "+ word step (all English words)": "LOVE",
+   "+ word step (without our 55 words)": "LOVE"
+  },
+  {
+   "word": "LOVE",
+   "signer": "saaya",
+   "Beam search + language model": "LOVE",
+   "+ word step (all English words)": "LOVE",
+   "+ word step (without our 55 words)": "LOVE"
+  },
+  {
+   "word": "MILK",
+   "signer": "saaya",
+   "Beam search + language model": "MILK",
+   "+ word step (all English words)": "MILK",
+   "+ word step (without our 55 words)": "MILK"
+  },
+  {
+   "word": "MILK",
+   "signer": "saaya",
+   "Beam search + language model": "MILK",
+   "+ word step (all English words)": "MILK",
+   "+ word step (without our 55 words)": "MILK"
+  },
+  {
+   "word": "MILK",
+   "signer": "saaya",
+   "Beam search + language model": "MILK",
+   "+ word step (all English words)": "MILK",
+   "+ word step (without our 55 words)": "MILK"
+  },
+  {
+   "word": "MY",
+   "signer": "saaya",
+   "Beam search + language model": "MY",
+   "+ word step (all English words)": "MY",
+   "+ word step (without our 55 words)": "MY"
+  },
+  {
+   "word": "MY",
+   "signer": "saaya",
+   "Beam search + language model": "MY",
+   "+ word step (all English words)": "MY",
+   "+ word step (without our 55 words)": "MY"
+  },
+  {
+   "word": "MY",
+   "signer": "saaya",
+   "Beam search + language model": "MY",
+   "+ word step (all English words)": "MY",
+   "+ word step (without our 55 words)": "MY"
+  },
+  {
+   "word": "NAME",
+   "signer": "saaya",
+   "Beam search + language model": "NAME",
+   "+ word step (all English words)": "NAME",
+   "+ word step (without our 55 words)": "NAME"
+  },
+  {
+   "word": "NAME",
+   "signer": "saaya",
+   "Beam search + language model": "NAE",
+   "+ word step (all English words)": "NAME",
+   "+ word step (without our 55 words)": "NAE"
+  },
+  {
+   "word": "NAME",
+   "signer": "saaya",
+   "Beam search + language model": "NAME",
+   "+ word step (all English words)": "NAME",
+   "+ word step (without our 55 words)": "NAME"
+  },
+  {
+   "word": "NO",
+   "signer": "saaya",
+   "Beam search + language model": "O",
+   "+ word step (all English words)": "O",
+   "+ word step (without our 55 words)": "O"
+  },
+  {
+   "word": "NO",
+   "signer": "saaya",
+   "Beam search + language model": "O",
+   "+ word step (all English words)": "O",
+   "+ word step (without our 55 words)": "O"
+  },
+  {
+   "word": "NO",
+   "signer": "saaya",
+   "Beam search + language model": "O",
+   "+ word step (all English words)": "O",
+   "+ word step (without our 55 words)": "O"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "saaya",
+   "Beam search + language model": "PIZA",
+   "+ word step (all English words)": "GIA",
+   "+ word step (without our 55 words)": "PIZA"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "saaya",
+   "Beam search + language model": "PIZA",
+   "+ word step (all English words)": "PIZZA",
+   "+ word step (without our 55 words)": "PIZA"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "saaya",
+   "Beam search + language model": "PIA",
+   "+ word step (all English words)": "PIA",
+   "+ word step (without our 55 words)": "PIA"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "saaya",
+   "Beam search + language model": "PLEASE",
+   "+ word step (all English words)": "PLEASE",
+   "+ word step (without our 55 words)": "PLEASE"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "saaya",
+   "Beam search + language model": "PLEASE",
+   "+ word step (all English words)": "PLEASE",
+   "+ word step (without our 55 words)": "PLEASE"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "saaya",
+   "Beam search + language model": "PLEASE",
+   "+ word step (all English words)": "PLEASE",
+   "+ word step (without our 55 words)": "PLEASE"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "saaya",
+   "Beam search + language model": "QUEEN",
+   "+ word step (all English words)": "QUEEN",
+   "+ word step (without our 55 words)": "QUEEN"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "saaya",
+   "Beam search + language model": "QUEEN",
+   "+ word step (all English words)": "QUEEN",
+   "+ word step (without our 55 words)": "QUEEN"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "saaya",
+   "Beam search + language model": "QUE",
+   "+ word step (all English words)": "QUE",
+   "+ word step (without our 55 words)": "QUE"
+  },
+  {
+   "word": "QUICK",
+   "signer": "saaya",
+   "Beam search + language model": "QUICK",
+   "+ word step (all English words)": "QUICK",
+   "+ word step (without our 55 words)": "QUICK"
+  },
+  {
+   "word": "QUICK",
+   "signer": "saaya",
+   "Beam search + language model": "QUICK",
+   "+ word step (all English words)": "QUICK",
+   "+ word step (without our 55 words)": "QUICK"
+  },
+  {
+   "word": "QUICK",
+   "signer": "saaya",
+   "Beam search + language model": "QUICK",
+   "+ word step (all English words)": "QUICK",
+   "+ word step (without our 55 words)": "QUICK"
+  },
+  {
+   "word": "QUIET",
+   "signer": "saaya",
+   "Beam search + language model": "QUIET",
+   "+ word step (all English words)": "QUIET",
+   "+ word step (without our 55 words)": "QUIET"
+  },
+  {
+   "word": "QUIET",
+   "signer": "saaya",
+   "Beam search + language model": "QUIET",
+   "+ word step (all English words)": "QUIET",
+   "+ word step (without our 55 words)": "QUIET"
+  },
+  {
+   "word": "QUIET",
+   "signer": "saaya",
+   "Beam search + language model": "QUIET",
+   "+ word step (all English words)": "QUIET",
+   "+ word step (without our 55 words)": "QUIET"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "saaya",
+   "Beam search + language model": "QUIZ",
+   "+ word step (all English words)": "QUIZ",
+   "+ word step (without our 55 words)": "QUIZ"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "saaya",
+   "Beam search + language model": "QUIZ",
+   "+ word step (all English words)": "QUIZ",
+   "+ word step (without our 55 words)": "QUIZ"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "saaya",
+   "Beam search + language model": "QUIZ",
+   "+ word step (all English words)": "QUIZ",
+   "+ word step (without our 55 words)": "QUIZ"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "saaya",
+   "Beam search + language model": "SCHOOL",
+   "+ word step (all English words)": "SCHOOL",
+   "+ word step (without our 55 words)": "SCHOOL"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "saaya",
+   "Beam search + language model": "SCHOOL",
+   "+ word step (all English words)": "SCHOOL",
+   "+ word step (without our 55 words)": "SCHOOL"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "saaya",
+   "Beam search + language model": "SCHOOL",
+   "+ word step (all English words)": "SCHOOL",
+   "+ word step (without our 55 words)": "SCHOOL"
+  },
+  {
+   "word": "SIX",
+   "signer": "saaya",
+   "Beam search + language model": "SID",
+   "+ word step (all English words)": "SID",
+   "+ word step (without our 55 words)": "SID"
+  },
+  {
+   "word": "SIX",
+   "signer": "saaya",
+   "Beam search + language model": "SIX",
+   "+ word step (all English words)": "SIX",
+   "+ word step (without our 55 words)": "SIX"
+  },
+  {
+   "word": "SIX",
+   "signer": "saaya",
+   "Beam search + language model": "SIX",
+   "+ word step (all English words)": "SIX",
+   "+ word step (without our 55 words)": "SIX"
+  },
+  {
+   "word": "SORRY",
+   "signer": "saaya",
+   "Beam search + language model": "ORY",
+   "+ word step (all English words)": "SORRY",
+   "+ word step (without our 55 words)": "ORY"
+  },
+  {
+   "word": "SORRY",
+   "signer": "saaya",
+   "Beam search + language model": "SORY",
+   "+ word step (all English words)": "SORRY",
+   "+ word step (without our 55 words)": "SORY"
+  },
+  {
+   "word": "SORRY",
+   "signer": "saaya",
+   "Beam search + language model": "SORY",
+   "+ word step (all English words)": "SORRY",
+   "+ word step (without our 55 words)": "SORY"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "saaya",
+   "Beam search + language model": "SQUARE",
+   "+ word step (all English words)": "SQUARE",
+   "+ word step (without our 55 words)": "SQUARE"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "saaya",
+   "Beam search + language model": "SQUARE",
+   "+ word step (all English words)": "SQUARE",
+   "+ word step (without our 55 words)": "SQUARE"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "saaya",
+   "Beam search + language model": "SQUARE",
+   "+ word step (all English words)": "SQUARE",
+   "+ word step (without our 55 words)": "SQUARE"
+  },
+  {
+   "word": "TAXI",
+   "signer": "saaya",
+   "Beam search + language model": "TAXI",
+   "+ word step (all English words)": "TAXI",
+   "+ word step (without our 55 words)": "TAXI"
+  },
+  {
+   "word": "TAXI",
+   "signer": "saaya",
+   "Beam search + language model": "TAXI",
+   "+ word step (all English words)": "TAXI",
+   "+ word step (without our 55 words)": "TAXI"
+  },
+  {
+   "word": "TAXI",
+   "signer": "saaya",
+   "Beam search + language model": "TAI",
+   "+ word step (all English words)": "TAXI",
+   "+ word step (without our 55 words)": "TAI"
+  },
+  {
+   "word": "THANKS",
+   "signer": "saaya",
+   "Beam search + language model": "THANKS",
+   "+ word step (all English words)": "THANKS",
+   "+ word step (without our 55 words)": "THANKS"
+  },
+  {
+   "word": "THANKS",
+   "signer": "saaya",
+   "Beam search + language model": "THANKS",
+   "+ word step (all English words)": "THANKS",
+   "+ word step (without our 55 words)": "THANKS"
+  },
+  {
+   "word": "THANKS",
+   "signer": "saaya",
+   "Beam search + language model": "THANKS",
+   "+ word step (all English words)": "THANKS",
+   "+ word step (without our 55 words)": "THANKS"
+  },
+  {
+   "word": "VAN",
+   "signer": "saaya",
+   "Beam search + language model": "VAN",
+   "+ word step (all English words)": "VAN",
+   "+ word step (without our 55 words)": "VAN"
+  },
+  {
+   "word": "VAN",
+   "signer": "saaya",
+   "Beam search + language model": "KAN",
+   "+ word step (all English words)": "AN",
+   "+ word step (without our 55 words)": "KAN"
+  },
+  {
+   "word": "VAN",
+   "signer": "saaya",
+   "Beam search + language model": "VAN",
+   "+ word step (all English words)": "VAN",
+   "+ word step (without our 55 words)": "VAN"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "saaya",
+   "Beam search + language model": "IDEO",
+   "+ word step (all English words)": "VIDEO",
+   "+ word step (without our 55 words)": "IDEO"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "saaya",
+   "Beam search + language model": "IDEO",
+   "+ word step (all English words)": "VIDEO",
+   "+ word step (without our 55 words)": "IDEO"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "saaya",
+   "Beam search + language model": "IDEO",
+   "+ word step (all English words)": "VIDEO",
+   "+ word step (without our 55 words)": "IDEO"
+  },
+  {
+   "word": "VOW",
+   "signer": "saaya",
+   "Beam search + language model": "VOW",
+   "+ word step (all English words)": "VOW",
+   "+ word step (without our 55 words)": "VOW"
+  },
+  {
+   "word": "VOW",
+   "signer": "saaya",
+   "Beam search + language model": "VOW",
+   "+ word step (all English words)": "VOW",
+   "+ word step (without our 55 words)": "VOW"
+  },
+  {
+   "word": "VOW",
+   "signer": "saaya",
+   "Beam search + language model": "VOW",
+   "+ word step (all English words)": "VOW",
+   "+ word step (without our 55 words)": "VOW"
+  },
+  {
+   "word": "WALK",
+   "signer": "saaya",
+   "Beam search + language model": "WALK",
+   "+ word step (all English words)": "WALK",
+   "+ word step (without our 55 words)": "WALK"
+  },
+  {
+   "word": "WALK",
+   "signer": "saaya",
+   "Beam search + language model": "WALK",
+   "+ word step (all English words)": "WALK",
+   "+ word step (without our 55 words)": "WALK"
+  },
+  {
+   "word": "WALK",
+   "signer": "saaya",
+   "Beam search + language model": "WALK",
+   "+ word step (all English words)": "WALK",
+   "+ word step (without our 55 words)": "WALK"
+  },
+  {
+   "word": "WATER",
+   "signer": "saaya",
+   "Beam search + language model": "WATER",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATER"
+  },
+  {
+   "word": "WATER",
+   "signer": "saaya",
+   "Beam search + language model": "WATER",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATER"
+  },
+  {
+   "word": "WATER",
+   "signer": "saaya",
+   "Beam search + language model": "WATERK",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATERK"
+  },
+  {
+   "word": "WAVE",
+   "signer": "saaya",
+   "Beam search + language model": "WAVE",
+   "+ word step (all English words)": "WAVE",
+   "+ word step (without our 55 words)": "WAVE"
+  },
+  {
+   "word": "WAVE",
+   "signer": "saaya",
+   "Beam search + language model": "WAVE",
+   "+ word step (all English words)": "WAKE",
+   "+ word step (without our 55 words)": "WAVE"
+  },
+  {
+   "word": "WAVE",
+   "signer": "saaya",
+   "Beam search + language model": "WAKE",
+   "+ word step (all English words)": "WAKE",
+   "+ word step (without our 55 words)": "WAKE"
+  },
+  {
+   "word": "WEB",
+   "signer": "saaya",
+   "Beam search + language model": "WEB",
+   "+ word step (all English words)": "WEB",
+   "+ word step (without our 55 words)": "WEB"
+  },
+  {
+   "word": "WEB",
+   "signer": "saaya",
+   "Beam search + language model": "WEB",
+   "+ word step (all English words)": "WEB",
+   "+ word step (without our 55 words)": "WEB"
+  },
+  {
+   "word": "WEB",
+   "signer": "saaya",
+   "Beam search + language model": "WEB",
+   "+ word step (all English words)": "WEB",
+   "+ word step (without our 55 words)": "WEB"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "saaya",
+   "Beam search + language model": "WEEKEND",
+   "+ word step (all English words)": "WEEKEND",
+   "+ word step (without our 55 words)": "WEEKEND"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "saaya",
+   "Beam search + language model": "WEEKEND",
+   "+ word step (all English words)": "WEEKEND",
+   "+ word step (without our 55 words)": "WEEKEND"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "saaya",
+   "Beam search + language model": "WEEKEND",
+   "+ word step (all English words)": "WEEKEND",
+   "+ word step (without our 55 words)": "WEEKEND"
+  },
+  {
+   "word": "YES",
+   "signer": "saaya",
+   "Beam search + language model": "YESS",
+   "+ word step (all English words)": "YES",
+   "+ word step (without our 55 words)": "YESS"
+  },
+  {
+   "word": "YES",
+   "signer": "saaya",
+   "Beam search + language model": "YES",
+   "+ word step (all English words)": "YES",
+   "+ word step (without our 55 words)": "YES"
+  },
+  {
+   "word": "YES",
+   "signer": "saaya",
+   "Beam search + language model": "YES",
+   "+ word step (all English words)": "YES",
+   "+ word step (without our 55 words)": "YES"
+  },
+  {
+   "word": "ZERO",
+   "signer": "saaya",
+   "Beam search + language model": "ZERO",
+   "+ word step (all English words)": "ZERO",
+   "+ word step (without our 55 words)": "ZERO"
+  },
+  {
+   "word": "ZERO",
+   "signer": "saaya",
+   "Beam search + language model": "ZERO",
+   "+ word step (all English words)": "ZERO",
+   "+ word step (without our 55 words)": "ZERO"
+  },
+  {
+   "word": "ZERO",
+   "signer": "saaya",
+   "Beam search + language model": "ZERO",
+   "+ word step (all English words)": "ZERO",
+   "+ word step (without our 55 words)": "ZERO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "saaya",
+   "Beam search + language model": "ZOO",
+   "+ word step (all English words)": "ZOO",
+   "+ word step (without our 55 words)": "ZOO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "saaya",
+   "Beam search + language model": "ZOO",
+   "+ word step (all English words)": "ZOO",
+   "+ word step (without our 55 words)": "ZOO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "saaya",
+   "Beam search + language model": "ZOO",
+   "+ word step (all English words)": "ZOO",
+   "+ word step (without our 55 words)": "ZOO"
+  },
+  {
+   "word": "APPLE",
+   "signer": "thurushi",
+   "Beam search + language model": "PLE",
+   "+ word step (all English words)": "PILE",
+   "+ word step (without our 55 words)": "PLE"
+  },
+  {
+   "word": "APPLE",
+   "signer": "thurushi",
+   "Beam search + language model": "PLE",
+   "+ word step (all English words)": "PLE",
+   "+ word step (without our 55 words)": "PLE"
+  },
+  {
+   "word": "APPLE",
+   "signer": "thurushi",
+   "Beam search + language model": "PLE",
+   "+ word step (all English words)": "LEE",
+   "+ word step (without our 55 words)": "PLE"
+  },
+  {
+   "word": "BALL",
+   "signer": "thurushi",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BALL",
+   "signer": "thurushi",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BALL",
+   "signer": "thurushi",
+   "Beam search + language model": "BALL",
+   "+ word step (all English words)": "BALL",
+   "+ word step (without our 55 words)": "BALL"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "thurushi",
+   "Beam search + language model": "BERTHY",
+   "+ word step (all English words)": "BETHY",
+   "+ word step (without our 55 words)": "BERTHY"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "thurushi",
+   "Beam search + language model": "BIRTHY",
+   "+ word step (all English words)": "BIRTHDAY",
+   "+ word step (without our 55 words)": "BIRTHY"
+  },
+  {
+   "word": "BIRTHDAY",
+   "signer": "thurushi",
+   "Beam search + language model": "BIRTHDAY",
+   "+ word step (all English words)": "BIRTHDAY",
+   "+ word step (without our 55 words)": "BIRTHDAY"
+  },
+  {
+   "word": "BOOK",
+   "signer": "thurushi",
+   "Beam search + language model": "BO",
+   "+ word step (all English words)": "BOOK",
+   "+ word step (without our 55 words)": "BO"
+  },
+  {
+   "word": "BOOK",
+   "signer": "thurushi",
+   "Beam search + language model": "BOD",
+   "+ word step (all English words)": "BOD",
+   "+ word step (without our 55 words)": "BOD"
+  },
+  {
+   "word": "BOOK",
+   "signer": "thurushi",
+   "Beam search + language model": "BOD",
+   "+ word step (all English words)": "BOOK",
+   "+ word step (without our 55 words)": "BOD"
+  },
+  {
+   "word": "BOX",
+   "signer": "thurushi",
+   "Beam search + language model": "BE",
+   "+ word step (all English words)": "BE",
+   "+ word step (without our 55 words)": "BE"
+  },
+  {
+   "word": "BOX",
+   "signer": "thurushi",
+   "Beam search + language model": "BED",
+   "+ word step (all English words)": "BED",
+   "+ word step (without our 55 words)": "BED"
+  },
+  {
+   "word": "BOX",
+   "signer": "thurushi",
+   "Beam search + language model": "BE",
+   "+ word step (all English words)": "BE",
+   "+ word step (without our 55 words)": "BE"
+  },
+  {
+   "word": "CAT",
+   "signer": "thurushi",
+   "Beam search + language model": "CET",
+   "+ word step (all English words)": "CT",
+   "+ word step (without our 55 words)": "CET"
+  },
+  {
+   "word": "CAT",
+   "signer": "thurushi",
+   "Beam search + language model": "COAT",
+   "+ word step (all English words)": "CAT",
+   "+ word step (without our 55 words)": "COAT"
+  },
+  {
+   "word": "CAT",
+   "signer": "thurushi",
+   "Beam search + language model": "CET",
+   "+ word step (all English words)": "CET",
+   "+ word step (without our 55 words)": "CET"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "thurushi",
+   "Beam search + language model": "COFFEE",
+   "+ word step (all English words)": "COFFEE",
+   "+ word step (without our 55 words)": "COFFEE"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "thurushi",
+   "Beam search + language model": "COFFEE",
+   "+ word step (all English words)": "COFFEE",
+   "+ word step (without our 55 words)": "COFFEE"
+  },
+  {
+   "word": "COFFEE",
+   "signer": "thurushi",
+   "Beam search + language model": "COFFEE",
+   "+ word step (all English words)": "COFFEE",
+   "+ word step (without our 55 words)": "COFFEE"
+  },
+  {
+   "word": "DAD",
+   "signer": "thurushi",
+   "Beam search + language model": "DAD",
+   "+ word step (all English words)": "DAD",
+   "+ word step (without our 55 words)": "DAD"
+  },
+  {
+   "word": "DAD",
+   "signer": "thurushi",
+   "Beam search + language model": "ODAD",
+   "+ word step (all English words)": "ODAD",
+   "+ word step (without our 55 words)": "ODAD"
+  },
+  {
+   "word": "DAD",
+   "signer": "thurushi",
+   "Beam search + language model": "DAD",
+   "+ word step (all English words)": "DAD",
+   "+ word step (without our 55 words)": "DAD"
+  },
+  {
+   "word": "DOG",
+   "signer": "thurushi",
+   "Beam search + language model": "DEG",
+   "+ word step (all English words)": "DEG",
+   "+ word step (without our 55 words)": "DEG"
+  },
+  {
+   "word": "DOG",
+   "signer": "thurushi",
+   "Beam search + language model": "DOG",
+   "+ word step (all English words)": "DOG",
+   "+ word step (without our 55 words)": "DOG"
+  },
+  {
+   "word": "DOG",
+   "signer": "thurushi",
+   "Beam search + language model": "DOG",
+   "+ word step (all English words)": "DOG",
+   "+ word step (without our 55 words)": "DOG"
+  },
+  {
+   "word": "EGG",
+   "signer": "thurushi",
+   "Beam search + language model": "EGG",
+   "+ word step (all English words)": "EGG",
+   "+ word step (without our 55 words)": "EGG"
+  },
+  {
+   "word": "EGG",
+   "signer": "thurushi",
+   "Beam search + language model": "EGG",
+   "+ word step (all English words)": "EGG",
+   "+ word step (without our 55 words)": "EGG"
+  },
+  {
+   "word": "EGG",
+   "signer": "thurushi",
+   "Beam search + language model": "EGG",
+   "+ word step (all English words)": "EGG",
+   "+ word step (without our 55 words)": "EGG"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "thurushi",
+   "Beam search + language model": "ENJOY",
+   "+ word step (all English words)": "ENJOY",
+   "+ word step (without our 55 words)": "ENJOY"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "thurushi",
+   "Beam search + language model": "ENJOY",
+   "+ word step (all English words)": "ENJOY",
+   "+ word step (without our 55 words)": "ENJOY"
+  },
+  {
+   "word": "ENJOY",
+   "signer": "thurushi",
+   "Beam search + language model": "ENJOY",
+   "+ word step (all English words)": "ENJOY",
+   "+ word step (without our 55 words)": "ENJOY"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "thurushi",
+   "Beam search + language model": "EXTRA",
+   "+ word step (all English words)": "EXTRA",
+   "+ word step (without our 55 words)": "EXTRA"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "thurushi",
+   "Beam search + language model": "ETA",
+   "+ word step (all English words)": "ET",
+   "+ word step (without our 55 words)": "ETA"
+  },
+  {
+   "word": "EXTRA",
+   "signer": "thurushi",
+   "Beam search + language model": "EXTRA",
+   "+ word step (all English words)": "EXTRA",
+   "+ word step (without our 55 words)": "EXTRA"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "thurushi",
+   "Beam search + language model": "MILY",
+   "+ word step (all English words)": "MILY",
+   "+ word step (without our 55 words)": "MILY"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "thurushi",
+   "Beam search + language model": "FAMILY",
+   "+ word step (all English words)": "FAMILY",
+   "+ word step (without our 55 words)": "FAMILY"
+  },
+  {
+   "word": "FAMILY",
+   "signer": "thurushi",
+   "Beam search + language model": "FAMILY",
+   "+ word step (all English words)": "FAMILY",
+   "+ word step (without our 55 words)": "FAMILY"
+  },
+  {
+   "word": "FOX",
+   "signer": "thurushi",
+   "Beam search + language model": "FEX",
+   "+ word step (all English words)": "EX",
+   "+ word step (without our 55 words)": "FEX"
+  },
+  {
+   "word": "FOX",
+   "signer": "thurushi",
+   "Beam search + language model": "FE",
+   "+ word step (all English words)": "EX",
+   "+ word step (without our 55 words)": "FE"
+  },
+  {
+   "word": "FOX",
+   "signer": "thurushi",
+   "Beam search + language model": "EX",
+   "+ word step (all English words)": "EX",
+   "+ word step (without our 55 words)": "EX"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "thurushi",
+   "Beam search + language model": "FRIEND",
+   "+ word step (all English words)": "FRIEND",
+   "+ word step (without our 55 words)": "FRIEND"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "thurushi",
+   "Beam search + language model": "FRIEND",
+   "+ word step (all English words)": "FRIEND",
+   "+ word step (without our 55 words)": "FRIEND"
+  },
+  {
+   "word": "FRIEND",
+   "signer": "thurushi",
+   "Beam search + language model": "FRIEND",
+   "+ word step (all English words)": "FRIEND",
+   "+ word step (without our 55 words)": "FRIEND"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "thurushi",
+   "Beam search + language model": "FURZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FURZY"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "thurushi",
+   "Beam search + language model": "FURZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FURZY"
+  },
+  {
+   "word": "FUZZY",
+   "signer": "thurushi",
+   "Beam search + language model": "FURZY",
+   "+ word step (all English words)": "FUZZY",
+   "+ word step (without our 55 words)": "FURZY"
+  },
+  {
+   "word": "GIFT",
+   "signer": "thurushi",
+   "Beam search + language model": "GIFT",
+   "+ word step (all English words)": "GIFT",
+   "+ word step (without our 55 words)": "GIFT"
+  },
+  {
+   "word": "GIFT",
+   "signer": "thurushi",
+   "Beam search + language model": "GIFT",
+   "+ word step (all English words)": "GIFT",
+   "+ word step (without our 55 words)": "GIFT"
+  },
+  {
+   "word": "GIFT",
+   "signer": "thurushi",
+   "Beam search + language model": "GIFT",
+   "+ word step (all English words)": "GIFT",
+   "+ word step (without our 55 words)": "GIFT"
+  },
+  {
+   "word": "GOOD",
+   "signer": "thurushi",
+   "Beam search + language model": "GOOD",
+   "+ word step (all English words)": "GOOD",
+   "+ word step (without our 55 words)": "GOOD"
+  },
+  {
+   "word": "GOOD",
+   "signer": "thurushi",
+   "Beam search + language model": "GOOD",
+   "+ word step (all English words)": "GOOD",
+   "+ word step (without our 55 words)": "GOOD"
+  },
+  {
+   "word": "GOOD",
+   "signer": "thurushi",
+   "Beam search + language model": "GOOD",
+   "+ word step (all English words)": "GOOD",
+   "+ word step (without our 55 words)": "GOOD"
+  },
+  {
+   "word": "GYM",
+   "signer": "thurushi",
+   "Beam search + language model": "GAM",
+   "+ word step (all English words)": "GAM",
+   "+ word step (without our 55 words)": "GAM"
+  },
+  {
+   "word": "GYM",
+   "signer": "thurushi",
+   "Beam search + language model": "GAM",
+   "+ word step (all English words)": "GAM",
+   "+ word step (without our 55 words)": "GAM"
+  },
+  {
+   "word": "GYM",
+   "signer": "thurushi",
+   "Beam search + language model": "GAM",
+   "+ word step (all English words)": "GAM",
+   "+ word step (without our 55 words)": "GAM"
+  },
+  {
+   "word": "HELLO",
+   "signer": "thurushi",
+   "Beam search + language model": "GHELLO",
+   "+ word step (all English words)": "HELLO",
+   "+ word step (without our 55 words)": "GHELLO"
+  },
+  {
+   "word": "HELLO",
+   "signer": "thurushi",
+   "Beam search + language model": "HELO",
+   "+ word step (all English words)": "HELLO",
+   "+ word step (without our 55 words)": "HELO"
+  },
+  {
+   "word": "HELLO",
+   "signer": "thurushi",
+   "Beam search + language model": "HELLO",
+   "+ word step (all English words)": "HELLO",
+   "+ word step (without our 55 words)": "HELLO"
+  },
+  {
+   "word": "HI",
+   "signer": "thurushi",
+   "Beam search + language model": "HY",
+   "+ word step (all English words)": "H",
+   "+ word step (without our 55 words)": "HY"
+  },
+  {
+   "word": "HI",
+   "signer": "thurushi",
+   "Beam search + language model": "PHI",
+   "+ word step (all English words)": "HI",
+   "+ word step (without our 55 words)": "PHI"
+  },
+  {
+   "word": "HI",
+   "signer": "thurushi",
+   "Beam search + language model": "H",
+   "+ word step (all English words)": "H",
+   "+ word step (without our 55 words)": "H"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "thurushi",
+   "Beam search + language model": "JAZZ",
+   "+ word step (all English words)": "JAZZ",
+   "+ word step (without our 55 words)": "JAZZ"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "thurushi",
+   "Beam search + language model": "JAZZ",
+   "+ word step (all English words)": "JAZZ",
+   "+ word step (without our 55 words)": "JAZZ"
+  },
+  {
+   "word": "JAZZ",
+   "signer": "thurushi",
+   "Beam search + language model": "JAZZ",
+   "+ word step (all English words)": "JAZZ",
+   "+ word step (without our 55 words)": "JAZZ"
+  },
+  {
+   "word": "JOB",
+   "signer": "thurushi",
+   "Beam search + language model": "JOB",
+   "+ word step (all English words)": "JOB",
+   "+ word step (without our 55 words)": "JOB"
+  },
+  {
+   "word": "JOB",
+   "signer": "thurushi",
+   "Beam search + language model": "JOB",
+   "+ word step (all English words)": "JOB",
+   "+ word step (without our 55 words)": "JOB"
+  },
+  {
+   "word": "JOB",
+   "signer": "thurushi",
+   "Beam search + language model": "JOB",
+   "+ word step (all English words)": "JOB",
+   "+ word step (without our 55 words)": "JOB"
+  },
+  {
+   "word": "JUICE",
+   "signer": "thurushi",
+   "Beam search + language model": "JUICE",
+   "+ word step (all English words)": "JUICE",
+   "+ word step (without our 55 words)": "JUICE"
+  },
+  {
+   "word": "JUICE",
+   "signer": "thurushi",
+   "Beam search + language model": "JUIE",
+   "+ word step (all English words)": "JUIE",
+   "+ word step (without our 55 words)": "JUIE"
+  },
+  {
+   "word": "JUICE",
+   "signer": "thurushi",
+   "Beam search + language model": "JUICE",
+   "+ word step (all English words)": "JUICE",
+   "+ word step (without our 55 words)": "JUICE"
+  },
+  {
+   "word": "JUMP",
+   "signer": "thurushi",
+   "Beam search + language model": "JUMP",
+   "+ word step (all English words)": "JUMP",
+   "+ word step (without our 55 words)": "JUMP"
+  },
+  {
+   "word": "JUMP",
+   "signer": "thurushi",
+   "Beam search + language model": "JUMP",
+   "+ word step (all English words)": "JUMP",
+   "+ word step (without our 55 words)": "JUMP"
+  },
+  {
+   "word": "JUMP",
+   "signer": "thurushi",
+   "Beam search + language model": "JUMP",
+   "+ word step (all English words)": "JUMP",
+   "+ word step (without our 55 words)": "JUMP"
+  },
+  {
+   "word": "KEY",
+   "signer": "thurushi",
+   "Beam search + language model": "KEY",
+   "+ word step (all English words)": "KEY",
+   "+ word step (without our 55 words)": "KEY"
+  },
+  {
+   "word": "KEY",
+   "signer": "thurushi",
+   "Beam search + language model": "KEY",
+   "+ word step (all English words)": "KEY",
+   "+ word step (without our 55 words)": "KEY"
+  },
+  {
+   "word": "KEY",
+   "signer": "thurushi",
+   "Beam search + language model": "KEY",
+   "+ word step (all English words)": "KEY",
+   "+ word step (without our 55 words)": "KEY"
+  },
+  {
+   "word": "LETTER",
+   "signer": "thurushi",
+   "Beam search + language model": "LETTER",
+   "+ word step (all English words)": "LETTER",
+   "+ word step (without our 55 words)": "LETTER"
+  },
+  {
+   "word": "LETTER",
+   "signer": "thurushi",
+   "Beam search + language model": "LETTER",
+   "+ word step (all English words)": "LETTER",
+   "+ word step (without our 55 words)": "LETTER"
+  },
+  {
+   "word": "LETTER",
+   "signer": "thurushi",
+   "Beam search + language model": "LETTER",
+   "+ word step (all English words)": "LETTER",
+   "+ word step (without our 55 words)": "LETTER"
+  },
+  {
+   "word": "LOVE",
+   "signer": "thurushi",
+   "Beam search + language model": "LOVE",
+   "+ word step (all English words)": "LOVE",
+   "+ word step (without our 55 words)": "LOVE"
+  },
+  {
+   "word": "LOVE",
+   "signer": "thurushi",
+   "Beam search + language model": "LOV",
+   "+ word step (all English words)": "LORD",
+   "+ word step (without our 55 words)": "LOV"
+  },
+  {
+   "word": "LOVE",
+   "signer": "thurushi",
+   "Beam search + language model": "LOVE",
+   "+ word step (all English words)": "LOVE",
+   "+ word step (without our 55 words)": "LOVE"
+  },
+  {
+   "word": "MILK",
+   "signer": "thurushi",
+   "Beam search + language model": "MIL",
+   "+ word step (all English words)": "MIL",
+   "+ word step (without our 55 words)": "MIL"
+  },
+  {
+   "word": "MILK",
+   "signer": "thurushi",
+   "Beam search + language model": "MIL",
+   "+ word step (all English words)": "MIL",
+   "+ word step (without our 55 words)": "MIL"
+  },
+  {
+   "word": "MILK",
+   "signer": "thurushi",
+   "Beam search + language model": "MIL",
+   "+ word step (all English words)": "MIL",
+   "+ word step (without our 55 words)": "MIL"
+  },
+  {
+   "word": "MY",
+   "signer": "thurushi",
+   "Beam search + language model": "MYA",
+   "+ word step (all English words)": "MY",
+   "+ word step (without our 55 words)": "MYA"
+  },
+  {
+   "word": "MY",
+   "signer": "thurushi",
+   "Beam search + language model": "MY",
+   "+ word step (all English words)": "MY",
+   "+ word step (without our 55 words)": "MY"
+  },
+  {
+   "word": "MY",
+   "signer": "thurushi",
+   "Beam search + language model": "MY",
+   "+ word step (all English words)": "MY",
+   "+ word step (without our 55 words)": "MY"
+  },
+  {
+   "word": "NAME",
+   "signer": "thurushi",
+   "Beam search + language model": "NAME",
+   "+ word step (all English words)": "NAME",
+   "+ word step (without our 55 words)": "NAME"
+  },
+  {
+   "word": "NAME",
+   "signer": "thurushi",
+   "Beam search + language model": "NAME",
+   "+ word step (all English words)": "NAME",
+   "+ word step (without our 55 words)": "NAME"
+  },
+  {
+   "word": "NAME",
+   "signer": "thurushi",
+   "Beam search + language model": "NAME",
+   "+ word step (all English words)": "NAME",
+   "+ word step (without our 55 words)": "NAME"
+  },
+  {
+   "word": "NO",
+   "signer": "thurushi",
+   "Beam search + language model": "NE",
+   "+ word step (all English words)": "NE",
+   "+ word step (without our 55 words)": "NE"
+  },
+  {
+   "word": "NO",
+   "signer": "thurushi",
+   "Beam search + language model": "O",
+   "+ word step (all English words)": "TO",
+   "+ word step (without our 55 words)": "O"
+  },
+  {
+   "word": "NO",
+   "signer": "thurushi",
+   "Beam search + language model": "NE",
+   "+ word step (all English words)": "NE",
+   "+ word step (without our 55 words)": "NE"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "thurushi",
+   "Beam search + language model": "IZZY",
+   "+ word step (all English words)": "IZZY",
+   "+ word step (without our 55 words)": "IZZY"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "thurushi",
+   "Beam search + language model": "IZZ",
+   "+ word step (all English words)": "IZZ",
+   "+ word step (without our 55 words)": "IZZ"
+  },
+  {
+   "word": "PIZZA",
+   "signer": "thurushi",
+   "Beam search + language model": "IZZA",
+   "+ word step (all English words)": "PIZZA",
+   "+ word step (without our 55 words)": "IZZA"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "thurushi",
+   "Beam search + language model": "LEE",
+   "+ word step (all English words)": "PLEASE",
+   "+ word step (without our 55 words)": "LEE"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "thurushi",
+   "Beam search + language model": "LEE",
+   "+ word step (all English words)": "LEE",
+   "+ word step (without our 55 words)": "LEE"
+  },
+  {
+   "word": "PLEASE",
+   "signer": "thurushi",
+   "Beam search + language model": "LEE",
+   "+ word step (all English words)": "LEE",
+   "+ word step (without our 55 words)": "LEE"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "thurushi",
+   "Beam search + language model": "QUEEN",
+   "+ word step (all English words)": "QUEEN",
+   "+ word step (without our 55 words)": "QUEEN"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "thurushi",
+   "Beam search + language model": "JEN",
+   "+ word step (all English words)": "EN",
+   "+ word step (without our 55 words)": "JEN"
+  },
+  {
+   "word": "QUEEN",
+   "signer": "thurushi",
+   "Beam search + language model": "QUEEN",
+   "+ word step (all English words)": "QUEEN",
+   "+ word step (without our 55 words)": "QUEEN"
+  },
+  {
+   "word": "QUICK",
+   "signer": "thurushi",
+   "Beam search + language model": "JUICED",
+   "+ word step (all English words)": "JUICED",
+   "+ word step (without our 55 words)": "JUICED"
+  },
+  {
+   "word": "QUICK",
+   "signer": "thurushi",
+   "Beam search + language model": "QUICON",
+   "+ word step (all English words)": "QUICON",
+   "+ word step (without our 55 words)": "QUICON"
+  },
+  {
+   "word": "QUICK",
+   "signer": "thurushi",
+   "Beam search + language model": "JUICED",
+   "+ word step (all English words)": "JUICED",
+   "+ word step (without our 55 words)": "JUICED"
+  },
+  {
+   "word": "QUIET",
+   "signer": "thurushi",
+   "Beam search + language model": "QUIET",
+   "+ word step (all English words)": "QUIET",
+   "+ word step (without our 55 words)": "QUIET"
+  },
+  {
+   "word": "QUIET",
+   "signer": "thurushi",
+   "Beam search + language model": "QUIET",
+   "+ word step (all English words)": "QUIET",
+   "+ word step (without our 55 words)": "QUIET"
+  },
+  {
+   "word": "QUIET",
+   "signer": "thurushi",
+   "Beam search + language model": "QUIET",
+   "+ word step (all English words)": "QUIET",
+   "+ word step (without our 55 words)": "QUIET"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "thurushi",
+   "Beam search + language model": "IZ",
+   "+ word step (all English words)": "I",
+   "+ word step (without our 55 words)": "IZ"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "thurushi",
+   "Beam search + language model": "UIZ",
+   "+ word step (all English words)": "IZ",
+   "+ word step (without our 55 words)": "UIZ"
+  },
+  {
+   "word": "QUIZ",
+   "signer": "thurushi",
+   "Beam search + language model": "QUIZ",
+   "+ word step (all English words)": "QUIZ",
+   "+ word step (without our 55 words)": "QUIZ"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "thurushi",
+   "Beam search + language model": "SOHOL",
+   "+ word step (all English words)": "SOHOL",
+   "+ word step (without our 55 words)": "SOHOL"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "thurushi",
+   "Beam search + language model": "TOHOL",
+   "+ word step (all English words)": "TOHOL",
+   "+ word step (without our 55 words)": "TOHOL"
+  },
+  {
+   "word": "SCHOOL",
+   "signer": "thurushi",
+   "Beam search + language model": "SOHOL",
+   "+ word step (all English words)": "SCHOOL",
+   "+ word step (without our 55 words)": "SOHOL"
+  },
+  {
+   "word": "SIX",
+   "signer": "thurushi",
+   "Beam search + language model": "SIX",
+   "+ word step (all English words)": "SIX",
+   "+ word step (without our 55 words)": "SIX"
+  },
+  {
+   "word": "SIX",
+   "signer": "thurushi",
+   "Beam search + language model": "SIE",
+   "+ word step (all English words)": "SIDE",
+   "+ word step (without our 55 words)": "SIE"
+  },
+  {
+   "word": "SIX",
+   "signer": "thurushi",
+   "Beam search + language model": "SIX",
+   "+ word step (all English words)": "SIX",
+   "+ word step (without our 55 words)": "SIX"
+  },
+  {
+   "word": "SORRY",
+   "signer": "thurushi",
+   "Beam search + language model": "STORY",
+   "+ word step (all English words)": "STORY",
+   "+ word step (without our 55 words)": "STORY"
+  },
+  {
+   "word": "SORRY",
+   "signer": "thurushi",
+   "Beam search + language model": "SORY",
+   "+ word step (all English words)": "STORY",
+   "+ word step (without our 55 words)": "SORY"
+  },
+  {
+   "word": "SORRY",
+   "signer": "thurushi",
+   "Beam search + language model": "STERY",
+   "+ word step (all English words)": "STERY",
+   "+ word step (without our 55 words)": "STERY"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "thurushi",
+   "Beam search + language model": "SQUARE",
+   "+ word step (all English words)": "SQUARE",
+   "+ word step (without our 55 words)": "SQUARE"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "thurushi",
+   "Beam search + language model": "QUARE",
+   "+ word step (all English words)": "SQUARE",
+   "+ word step (without our 55 words)": "QUARE"
+  },
+  {
+   "word": "SQUARE",
+   "signer": "thurushi",
+   "Beam search + language model": "SUARE",
+   "+ word step (all English words)": "SURE",
+   "+ word step (without our 55 words)": "SUARE"
+  },
+  {
+   "word": "TAXI",
+   "signer": "thurushi",
+   "Beam search + language model": "TAI",
+   "+ word step (all English words)": "TAI",
+   "+ word step (without our 55 words)": "TAI"
+  },
+  {
+   "word": "TAXI",
+   "signer": "thurushi",
+   "Beam search + language model": "TI",
+   "+ word step (all English words)": "I",
+   "+ word step (without our 55 words)": "TI"
+  },
+  {
+   "word": "TAXI",
+   "signer": "thurushi",
+   "Beam search + language model": "ZI",
+   "+ word step (all English words)": "I",
+   "+ word step (without our 55 words)": "ZI"
+  },
+  {
+   "word": "THANKS",
+   "signer": "thurushi",
+   "Beam search + language model": "THAN",
+   "+ word step (all English words)": "THAN",
+   "+ word step (without our 55 words)": "THAN"
+  },
+  {
+   "word": "THANKS",
+   "signer": "thurushi",
+   "Beam search + language model": "HAND",
+   "+ word step (all English words)": "HAND",
+   "+ word step (without our 55 words)": "HAND"
+  },
+  {
+   "word": "THANKS",
+   "signer": "thurushi",
+   "Beam search + language model": "PAND",
+   "+ word step (all English words)": "PAN",
+   "+ word step (without our 55 words)": "PAND"
+  },
+  {
+   "word": "VAN",
+   "signer": "thurushi",
+   "Beam search + language model": "VAN",
+   "+ word step (all English words)": "VAN",
+   "+ word step (without our 55 words)": "VAN"
+  },
+  {
+   "word": "VAN",
+   "signer": "thurushi",
+   "Beam search + language model": "VAN",
+   "+ word step (all English words)": "VAN",
+   "+ word step (without our 55 words)": "VAN"
+  },
+  {
+   "word": "VAN",
+   "signer": "thurushi",
+   "Beam search + language model": "VAN",
+   "+ word step (all English words)": "AN",
+   "+ word step (without our 55 words)": "VAN"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "thurushi",
+   "Beam search + language model": "RIDE",
+   "+ word step (all English words)": "RIDE",
+   "+ word step (without our 55 words)": "RIDE"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "thurushi",
+   "Beam search + language model": "RIFE",
+   "+ word step (all English words)": "RIFE",
+   "+ word step (without our 55 words)": "RIFE"
+  },
+  {
+   "word": "VIDEO",
+   "signer": "thurushi",
+   "Beam search + language model": "VIDE",
+   "+ word step (all English words)": "RIDE",
+   "+ word step (without our 55 words)": "VIDE"
+  },
+  {
+   "word": "VOW",
+   "signer": "thurushi",
+   "Beam search + language model": "VOW",
+   "+ word step (all English words)": "VOW",
+   "+ word step (without our 55 words)": "VOW"
+  },
+  {
+   "word": "VOW",
+   "signer": "thurushi",
+   "Beam search + language model": "VOW",
+   "+ word step (all English words)": "VOW",
+   "+ word step (without our 55 words)": "VOW"
+  },
+  {
+   "word": "VOW",
+   "signer": "thurushi",
+   "Beam search + language model": "VOW",
+   "+ word step (all English words)": "VOW",
+   "+ word step (without our 55 words)": "VOW"
+  },
+  {
+   "word": "WALK",
+   "signer": "thurushi",
+   "Beam search + language model": "WAL",
+   "+ word step (all English words)": "WALK",
+   "+ word step (without our 55 words)": "WAL"
+  },
+  {
+   "word": "WALK",
+   "signer": "thurushi",
+   "Beam search + language model": "WAL",
+   "+ word step (all English words)": "WALL",
+   "+ word step (without our 55 words)": "WAL"
+  },
+  {
+   "word": "WALK",
+   "signer": "thurushi",
+   "Beam search + language model": "WALK",
+   "+ word step (all English words)": "WALK",
+   "+ word step (without our 55 words)": "WALK"
+  },
+  {
+   "word": "WATER",
+   "signer": "thurushi",
+   "Beam search + language model": "WATER",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATER"
+  },
+  {
+   "word": "WATER",
+   "signer": "thurushi",
+   "Beam search + language model": "WATER",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATER"
+  },
+  {
+   "word": "WATER",
+   "signer": "thurushi",
+   "Beam search + language model": "WATER",
+   "+ word step (all English words)": "WATER",
+   "+ word step (without our 55 words)": "WATER"
+  },
+  {
+   "word": "WAVE",
+   "signer": "thurushi",
+   "Beam search + language model": "WARE",
+   "+ word step (all English words)": "WAVE",
+   "+ word step (without our 55 words)": "WARE"
+  },
+  {
+   "word": "WAVE",
+   "signer": "thurushi",
+   "Beam search + language model": "WAVE",
+   "+ word step (all English words)": "WAVE",
+   "+ word step (without our 55 words)": "WAVE"
+  },
+  {
+   "word": "WAVE",
+   "signer": "thurushi",
+   "Beam search + language model": "WEVE",
+   "+ word step (all English words)": "WERE",
+   "+ word step (without our 55 words)": "WEVE"
+  },
+  {
+   "word": "WEB",
+   "signer": "thurushi",
+   "Beam search + language model": "WEB",
+   "+ word step (all English words)": "WEB",
+   "+ word step (without our 55 words)": "WEB"
+  },
+  {
+   "word": "WEB",
+   "signer": "thurushi",
+   "Beam search + language model": "WEB",
+   "+ word step (all English words)": "WEB",
+   "+ word step (without our 55 words)": "WEB"
+  },
+  {
+   "word": "WEB",
+   "signer": "thurushi",
+   "Beam search + language model": "WEB",
+   "+ word step (all English words)": "WEB",
+   "+ word step (without our 55 words)": "WEB"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "thurushi",
+   "Beam search + language model": "WEEND",
+   "+ word step (all English words)": "WEEND",
+   "+ word step (without our 55 words)": "WEEND"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "thurushi",
+   "Beam search + language model": "WEEND",
+   "+ word step (all English words)": "WEEND",
+   "+ word step (without our 55 words)": "WEEND"
+  },
+  {
+   "word": "WEEKEND",
+   "signer": "thurushi",
+   "Beam search + language model": "WEEND",
+   "+ word step (all English words)": "WEEND",
+   "+ word step (without our 55 words)": "WEEND"
+  },
+  {
+   "word": "YES",
+   "signer": "thurushi",
+   "Beam search + language model": "YES",
+   "+ word step (all English words)": "YES",
+   "+ word step (without our 55 words)": "YES"
+  },
+  {
+   "word": "YES",
+   "signer": "thurushi",
+   "Beam search + language model": "YES",
+   "+ word step (all English words)": "YES",
+   "+ word step (without our 55 words)": "YES"
+  },
+  {
+   "word": "YES",
+   "signer": "thurushi",
+   "Beam search + language model": "YES",
+   "+ word step (all English words)": "YES",
+   "+ word step (without our 55 words)": "YES"
+  },
+  {
+   "word": "ZERO",
+   "signer": "thurushi",
+   "Beam search + language model": "ZERO",
+   "+ word step (all English words)": "ZERO",
+   "+ word step (without our 55 words)": "ZERO"
+  },
+  {
+   "word": "ZERO",
+   "signer": "thurushi",
+   "Beam search + language model": "ZERO",
+   "+ word step (all English words)": "ZERO",
+   "+ word step (without our 55 words)": "ZERO"
+  },
+  {
+   "word": "ZERO",
+   "signer": "thurushi",
+   "Beam search + language model": "ZERO",
+   "+ word step (all English words)": "ZERO",
+   "+ word step (without our 55 words)": "ZERO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "thurushi",
+   "Beam search + language model": "ZOO",
+   "+ word step (all English words)": "GO",
+   "+ word step (without our 55 words)": "ZOO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "thurushi",
+   "Beam search + language model": "ZO",
+   "+ word step (all English words)": "ZOO",
+   "+ word step (without our 55 words)": "ZO"
+  },
+  {
+   "word": "ZOO",
+   "signer": "thurushi",
+   "Beam search + language model": "ZO",
+   "+ word step (all English words)": "ZO",
+   "+ word step (without our 55 words)": "ZO"
+  }
+ ]
+}
