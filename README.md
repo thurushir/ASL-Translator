@@ -45,7 +45,7 @@ ASL-Translator/
 ├── evaluate.py # CER by word length/speed, confusion matrix, timing
 ├── live_ctc.py # Live word cutting + model prediction (no webcam code)
 ├── decode.py # Beam search, word-list decoding, confidence
-├── predict_live_ctc.py # Live app for the temporal model (LSTM + CTC)
+├── predict_live_ctc.py # Live app for the temporal model (default: step10_final.pt + language model)
 ├── kaggle_data.py # Converts Kaggle fingerspelling recordings into our clip format (Step 7)
 ├── lm.py # Letter language model (Step 8)
 ├── lm_decode.py # Beam search + letter language model, and its evaluation (Step 8)

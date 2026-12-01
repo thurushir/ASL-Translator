@@ -1,0 +1,8074 @@
+{
+  "date": "2026-12-01",
+  "n_clips": 495,
+  "signers": [
+    "anna",
+    "saaya",
+    "thurushi"
+  ],
+  "config": {
+    "fps": 15,
+    "hidden": 128,
+    "model": "lstm",
+    "layers": 2,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "batch": 16,
+    "max_epochs": 300,
+    "patience": 30,
+    "val_frac": 0.15,
+    "seed": 1,
+    "overfit": 0,
+    "holdout_words": [],
+    "name": "step10_kaggle4_seed1",
+    "speed_aug": true,
+    "speed_min": 0.7,
+    "speed_max": 1.4,
+    "motion": false,
+    "save": true,
+    "pretrain_kaggle": true,
+    "kaggle_test": false,
+    "no_kaggle_train": false,
+    "final": false
+  },
+  "scores": {
+    "anna": {
+      "n": 165,
+      "cer": 0.2907801418439716,
+      "word_acc": 0.21818181818181817,
+      "letter_recall": 0.8780141843971632,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.2452504317789292,
+      "word_acc_no_jz": 0.2518518518518518,
+      "letters": {
+        "A": {
+          "total": 54,
+          "correct": 0.9814814814814815,
+          "mistaken_for": [
+            [
+              "T",
+              1
+            ]
+          ]
+        },
+        "B": {
+          "total": 18,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "C": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "D": {
+          "total": 24,
+          "correct": 0.9583333333333334,
+          "mistaken_for": [
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "E": {
+          "total": 87,
+          "correct": 0.9655172413793104,
+          "mistaken_for": [
+            [
+              "C",
+              2
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "F": {
+          "total": 21,
+          "correct": 0.7619047619047619,
+          "mistaken_for": [
+            [
+              "C",
+              2
+            ],
+            [
+              "R",
+              2
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "G": {
+          "total": 18,
+          "correct": 0.16666666666666666,
+          "mistaken_for": [
+            [
+              "L",
+              9
+            ],
+            [
+              "Z",
+              3
+            ],
+            [
+              "A",
+              2
+            ]
+          ]
+        },
+        "H": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "I": {
+          "total": 42,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "J": {
+          "total": 15,
+          "correct": 0.4666666666666667,
+          "mistaken_for": [
+            [
+              "I",
+              5
+            ],
+            [
+              "Z",
+              1
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "K": {
+          "total": 21,
+          "correct": 0.9047619047619048,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ]
+          ]
+        },
+        "L": {
+          "total": 36,
+          "correct": 0.9722222222222222,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "M": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "N": {
+          "total": 24,
+          "correct": 0.9166666666666666,
+          "mistaken_for": [
+            [
+              "B",
+              1
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "O": {
+          "total": 63,
+          "correct": 0.8571428571428571,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ],
+            [
+              "C",
+              1
+            ],
+            [
+              "N",
+              1
+            ]
+          ]
+        },
+        "P": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "Q": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "R": {
+          "total": 27,
+          "correct": 0.9259259259259259,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ],
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "S": {
+          "total": 21,
+          "correct": 0.7142857142857143,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "T": {
+          "total": 30,
+          "correct": 0.9666666666666667,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "U": {
+          "total": 24,
+          "correct": 0.75,
+          "mistaken_for": [
+            [
+              "Z",
+              2
+            ],
+            [
+              "R",
+              2
+            ],
+            [
+              "T",
+              1
+            ]
+          ]
+        },
+        "V": {
+          "total": 15,
+          "correct": 0.4,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              9
+            ]
+          ]
+        },
+        "W": {
+          "total": 18,
+          "correct": 0.4444444444444444,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ],
+            [
+              "C",
+              3
+            ],
+            [
+              "B",
+              3
+            ]
+          ]
+        },
+        "X": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "D",
+              1
+            ]
+          ]
+        },
+        "Y": {
+          "total": 27,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "Z": {
+          "total": 27,
+          "correct": 1.0,
+          "mistaken_for": []
+        }
+      }
+    },
+    "saaya": {
+      "n": 165,
+      "cer": 0.1049645390070922,
+      "word_acc": 0.6424242424242425,
+      "letter_recall": 0.926241134751773,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.10880829015544041,
+      "word_acc_no_jz": 0.6370370370370371,
+      "letters": {
+        "A": {
+          "total": 54,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "B": {
+          "total": 18,
+          "correct": 0.9444444444444444,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "C": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "D": {
+          "total": 24,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "E": {
+          "total": 87,
+          "correct": 0.9655172413793104,
+          "mistaken_for": [
+            [
+              "O",
+              1
+            ],
+            [
+              "U",
+              1
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "F": {
+          "total": 21,
+          "correct": 0.9523809523809523,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "G": {
+          "total": 18,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ]
+          ]
+        },
+        "H": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "I": {
+          "total": 42,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "J": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "K": {
+          "total": 21,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "L": {
+          "total": 36,
+          "correct": 0.8888888888888888,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ]
+          ]
+        },
+        "M": {
+          "total": 18,
+          "correct": 0.9444444444444444,
+          "mistaken_for": [
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "N": {
+          "total": 24,
+          "correct": 0.75,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "O": {
+          "total": 63,
+          "correct": 0.8888888888888888,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              7
+            ]
+          ]
+        },
+        "P": {
+          "total": 15,
+          "correct": 0.7333333333333333,
+          "mistaken_for": [
+            [
+              "G",
+              2
+            ],
+            [
+              "Z",
+              1
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "Q": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "G",
+              1
+            ]
+          ]
+        },
+        "R": {
+          "total": 27,
+          "correct": 0.7037037037037037,
+          "mistaken_for": [
+            [
+              "K",
+              3
+            ],
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "U",
+              2
+            ]
+          ]
+        },
+        "S": {
+          "total": 21,
+          "correct": 0.8095238095238095,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ]
+          ]
+        },
+        "T": {
+          "total": 30,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ],
+            [
+              "K",
+              1
+            ]
+          ]
+        },
+        "U": {
+          "total": 24,
+          "correct": 0.9583333333333334,
+          "mistaken_for": [
+            [
+              "Q",
+              1
+            ]
+          ]
+        },
+        "V": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "W": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "X": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "D",
+              1
+            ]
+          ]
+        },
+        "Y": {
+          "total": 27,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "Z": {
+          "total": 27,
+          "correct": 0.9259259259259259,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ],
+            [
+              "D",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "thurushi": {
+      "n": 165,
+      "cer": 0.22836879432624113,
+      "word_acc": 0.3393939393939394,
+      "letter_recall": 0.7957446808510639,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.25215889464594127,
+      "word_acc_no_jz": 0.2814814814814815,
+      "letters": {
+        "A": {
+          "total": 54,
+          "correct": 0.37037037037037035,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              23
+            ],
+            [
+              "T",
+              8
+            ],
+            [
+              "S",
+              2
+            ]
+          ]
+        },
+        "B": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "C": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "D": {
+          "total": 24,
+          "correct": 0.9166666666666666,
+          "mistaken_for": [
+            [
+              "X",
+              1
+            ],
+            [
+              "F",
+              1
+            ]
+          ]
+        },
+        "E": {
+          "total": 87,
+          "correct": 0.8160919540229885,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              14
+            ],
+            [
+              "I",
+              1
+            ],
+            [
+              "Y",
+              1
+            ]
+          ]
+        },
+        "F": {
+          "total": 21,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "G": {
+          "total": 18,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ]
+          ]
+        },
+        "H": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "I": {
+          "total": 42,
+          "correct": 0.9761904761904762,
+          "mistaken_for": [
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "J": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "K": {
+          "total": 21,
+          "correct": 0.47619047619047616,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              7
+            ],
+            [
+              "R",
+              1
+            ],
+            [
+              "X",
+              1
+            ]
+          ]
+        },
+        "L": {
+          "total": 36,
+          "correct": 0.8611111111111112,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ]
+          ]
+        },
+        "M": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "N": {
+          "total": 24,
+          "correct": 0.7083333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              6
+            ],
+            [
+              "J",
+              1
+            ]
+          ]
+        },
+        "O": {
+          "total": 63,
+          "correct": 0.6190476190476191,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              14
+            ],
+            [
+              "E",
+              8
+            ],
+            [
+              "R",
+              1
+            ]
+          ]
+        },
+        "P": {
+          "total": 15,
+          "correct": 0.8,
+          "mistaken_for": [
+            [
+              "T",
+              2
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "Q": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "P",
+              1
+            ]
+          ]
+        },
+        "R": {
+          "total": 27,
+          "correct": 0.9259259259259259,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ]
+          ]
+        },
+        "S": {
+          "total": 21,
+          "correct": 0.6666666666666666,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "T",
+              2
+            ],
+            [
+              "Z",
+              1
+            ]
+          ]
+        },
+        "T": {
+          "total": 30,
+          "correct": 0.8,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              6
+            ]
+          ]
+        },
+        "U": {
+          "total": 24,
+          "correct": 0.7916666666666666,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "Z",
+              1
+            ],
+            [
+              "S",
+              1
+            ]
+          ]
+        },
+        "V": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "W",
+              1
+            ]
+          ]
+        },
+        "W": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "X": {
+          "total": 15,
+          "correct": 0.5333333333333333,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "E",
+              1
+            ],
+            [
+              "T",
+              1
+            ]
+          ]
+        },
+        "Y": {
+          "total": 27,
+          "correct": 0.9629629629629629,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "Z": {
+          "total": 27,
+          "correct": 0.7777777777777778,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "A",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "all": {
+      "n": 495,
+      "cer": 0.20803782505910165,
+      "word_acc": 0.4,
+      "letter_recall": 0.8666666666666667,
+      "n_no_jz": 405,
+      "cer_no_jz": 0.20207253886010362,
+      "word_acc_no_jz": 0.39012345679012345,
+      "letters": {
+        "A": {
+          "total": 162,
+          "correct": 0.7839506172839507,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              23
+            ],
+            [
+              "T",
+              9
+            ],
+            [
+              "S",
+              2
+            ]
+          ]
+        },
+        "B": {
+          "total": 54,
+          "correct": 0.9259259259259259,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "C": {
+          "total": 45,
+          "correct": 0.9777777777777777,
+          "mistaken_for": [
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "D": {
+          "total": 72,
+          "correct": 0.9583333333333334,
+          "mistaken_for": [
+            [
+              "C",
+              1
+            ],
+            [
+              "X",
+              1
+            ],
+            [
+              "F",
+              1
+            ]
+          ]
+        },
+        "E": {
+          "total": 261,
+          "correct": 0.9157088122605364,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              16
+            ],
+            [
+              "C",
+              2
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "F": {
+          "total": 63,
+          "correct": 0.9047619047619048,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "C",
+              2
+            ],
+            [
+              "R",
+              2
+            ]
+          ]
+        },
+        "G": {
+          "total": 54,
+          "correct": 0.6111111111111112,
+          "mistaken_for": [
+            [
+              "L",
+              9
+            ],
+            [
+              "(dropped)",
+              6
+            ],
+            [
+              "Z",
+              3
+            ]
+          ]
+        },
+        "H": {
+          "total": 45,
+          "correct": 0.9777777777777777,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "I": {
+          "total": 126,
+          "correct": 0.9920634920634921,
+          "mistaken_for": [
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "J": {
+          "total": 45,
+          "correct": 0.8222222222222222,
+          "mistaken_for": [
+            [
+              "I",
+              5
+            ],
+            [
+              "Z",
+              1
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "K": {
+          "total": 63,
+          "correct": 0.7936507936507936,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              9
+            ],
+            [
+              "R",
+              1
+            ],
+            [
+              "X",
+              1
+            ]
+          ]
+        },
+        "L": {
+          "total": 108,
+          "correct": 0.9074074074074074,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              10
+            ]
+          ]
+        },
+        "M": {
+          "total": 54,
+          "correct": 0.9814814814814815,
+          "mistaken_for": [
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "N": {
+          "total": 72,
+          "correct": 0.7916666666666666,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              12
+            ],
+            [
+              "B",
+              1
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "O": {
+          "total": 189,
+          "correct": 0.7883597883597884,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              25
+            ],
+            [
+              "E",
+              8
+            ],
+            [
+              "N",
+              2
+            ]
+          ]
+        },
+        "P": {
+          "total": 45,
+          "correct": 0.8444444444444444,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "T",
+              2
+            ],
+            [
+              "G",
+              2
+            ]
+          ]
+        },
+        "Q": {
+          "total": 45,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "G",
+              1
+            ],
+            [
+              "P",
+              1
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "R": {
+          "total": 81,
+          "correct": 0.8518518518518519,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              6
+            ],
+            [
+              "K",
+              3
+            ],
+            [
+              "U",
+              2
+            ]
+          ]
+        },
+        "S": {
+          "total": 63,
+          "correct": 0.7301587301587301,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              12
+            ],
+            [
+              "T",
+              2
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "T": {
+          "total": 90,
+          "correct": 0.8666666666666667,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              11
+            ],
+            [
+              "K",
+              1
+            ]
+          ]
+        },
+        "U": {
+          "total": 72,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "Z",
+              3
+            ],
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "R",
+              2
+            ]
+          ]
+        },
+        "V": {
+          "total": 45,
+          "correct": 0.7777777777777778,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              9
+            ],
+            [
+              "W",
+              1
+            ]
+          ]
+        },
+        "W": {
+          "total": 54,
+          "correct": 0.8148148148148148,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ],
+            [
+              "C",
+              3
+            ],
+            [
+              "B",
+              3
+            ]
+          ]
+        },
+        "X": {
+          "total": 45,
+          "correct": 0.8,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "D",
+              2
+            ],
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "Y": {
+          "total": 81,
+          "correct": 0.9876543209876543,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "Z": {
+          "total": 81,
+          "correct": 0.9012345679012346,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              6
+            ],
+            [
+              "A",
+              1
+            ],
+            [
+              "D",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "folds": {
+    "anna": {
+      "params": 601883,
+      "best_epoch": 96,
+      "epochs_run": 126,
+      "best_val_cer": 0.0410958904109589,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.7505,
+          "val_loss": 1.1244,
+          "val_cer": 0.3653
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7654,
+          "val_loss": 0.6537,
+          "val_cer": 0.2648
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5023,
+          "val_loss": 0.7914,
+          "val_cer": 0.2237
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3745,
+          "val_loss": 0.4488,
+          "val_cer": 0.1324
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.269,
+          "val_loss": 0.4971,
+          "val_cer": 0.1324
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.2091,
+          "val_loss": 0.576,
+          "val_cer": 0.137
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.1814,
+          "val_loss": 0.495,
+          "val_cer": 0.1324
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.1425,
+          "val_loss": 0.5997,
+          "val_cer": 0.1142
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.1317,
+          "val_loss": 0.338,
+          "val_cer": 0.1142
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.1139,
+          "val_loss": 0.5189,
+          "val_cer": 0.1142
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.0941,
+          "val_loss": 0.3053,
+          "val_cer": 0.1096
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.0912,
+          "val_loss": 0.3315,
+          "val_cer": 0.1187
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.0766,
+          "val_loss": 0.208,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.0811,
+          "val_loss": 0.4894,
+          "val_cer": 0.105
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.0838,
+          "val_loss": 0.5382,
+          "val_cer": 0.1005
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.0717,
+          "val_loss": 0.4317,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.0671,
+          "val_loss": 0.5673,
+          "val_cer": 0.105
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.0668,
+          "val_loss": 0.4609,
+          "val_cer": 0.1096
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.0611,
+          "val_loss": 0.4255,
+          "val_cer": 0.1096
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.053,
+          "val_loss": 0.3554,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.0517,
+          "val_loss": 0.3418,
+          "val_cer": 0.105
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.0516,
+          "val_loss": 0.4491,
+          "val_cer": 0.105
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.0417,
+          "val_loss": 0.5165,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.0403,
+          "val_loss": 0.3897,
+          "val_cer": 0.1096
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.0392,
+          "val_loss": 0.2923,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.0407,
+          "val_loss": 0.3005,
+          "val_cer": 0.1005
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.0389,
+          "val_loss": 0.3581,
+          "val_cer": 0.1005
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.0381,
+          "val_loss": 0.3315,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.0367,
+          "val_loss": 0.3373,
+          "val_cer": 0.1005
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.0325,
+          "val_loss": 0.4592,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.0316,
+          "val_loss": 0.3049,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.0249,
+          "val_loss": 0.3908,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.0286,
+          "val_loss": 0.4538,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.0266,
+          "val_loss": 0.4263,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.0438,
+          "val_loss": 0.4478,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.0257,
+          "val_loss": 0.491,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.0237,
+          "val_loss": 0.4712,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 38,
+          "train_loss": 0.0246,
+          "val_loss": 0.4428,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 39,
+          "train_loss": 0.023,
+          "val_loss": 0.3805,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 40,
+          "train_loss": 0.0218,
+          "val_loss": 0.3962,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 41,
+          "train_loss": 0.023,
+          "val_loss": 0.4296,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 42,
+          "train_loss": 0.0201,
+          "val_loss": 0.337,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 43,
+          "train_loss": 0.0198,
+          "val_loss": 0.4108,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 44,
+          "train_loss": 0.0177,
+          "val_loss": 0.4894,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 45,
+          "train_loss": 0.0164,
+          "val_loss": 0.4868,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 46,
+          "train_loss": 0.0137,
+          "val_loss": 0.4817,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 47,
+          "train_loss": 0.0162,
+          "val_loss": 0.4537,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 48,
+          "train_loss": 0.0148,
+          "val_loss": 0.4405,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 49,
+          "train_loss": 0.0128,
+          "val_loss": 0.4545,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 50,
+          "train_loss": 0.0157,
+          "val_loss": 0.4378,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 51,
+          "train_loss": 0.0106,
+          "val_loss": 0.4765,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 52,
+          "train_loss": 0.0108,
+          "val_loss": 0.4146,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 53,
+          "train_loss": 0.0095,
+          "val_loss": 0.4245,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 54,
+          "train_loss": 0.0093,
+          "val_loss": 0.3997,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 55,
+          "train_loss": 0.0105,
+          "val_loss": 0.2823,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 56,
+          "train_loss": 0.0103,
+          "val_loss": 0.2709,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 57,
+          "train_loss": 0.0092,
+          "val_loss": 0.3106,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 58,
+          "train_loss": 0.0178,
+          "val_loss": 0.289,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 59,
+          "train_loss": 0.0156,
+          "val_loss": 0.3984,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 60,
+          "train_loss": 0.0138,
+          "val_loss": 0.453,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 61,
+          "train_loss": 0.0163,
+          "val_loss": 0.528,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 62,
+          "train_loss": 0.021,
+          "val_loss": 0.1729,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 63,
+          "train_loss": 0.0556,
+          "val_loss": 0.2388,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 64,
+          "train_loss": 0.0196,
+          "val_loss": 0.342,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 65,
+          "train_loss": 0.0245,
+          "val_loss": 0.3374,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 66,
+          "train_loss": 0.0196,
+          "val_loss": 0.5591,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 67,
+          "train_loss": 0.0318,
+          "val_loss": 0.2636,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 68,
+          "train_loss": 0.0189,
+          "val_loss": 0.2531,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 69,
+          "train_loss": 0.024,
+          "val_loss": 0.2126,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 70,
+          "train_loss": 0.0201,
+          "val_loss": 0.3064,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 71,
+          "train_loss": 0.0107,
+          "val_loss": 0.4172,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 72,
+          "train_loss": 0.0125,
+          "val_loss": 0.6737,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 73,
+          "train_loss": 0.0138,
+          "val_loss": 0.1552,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 74,
+          "train_loss": 0.0181,
+          "val_loss": 0.1908,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 75,
+          "train_loss": 0.0157,
+          "val_loss": 0.5157,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 76,
+          "train_loss": 0.0073,
+          "val_loss": 0.2621,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 77,
+          "train_loss": 0.0073,
+          "val_loss": 0.1915,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 78,
+          "train_loss": 0.0051,
+          "val_loss": 0.1942,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 79,
+          "train_loss": 0.0054,
+          "val_loss": 0.1508,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 80,
+          "train_loss": 0.0049,
+          "val_loss": 0.1637,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 81,
+          "train_loss": 0.0042,
+          "val_loss": 0.2887,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 82,
+          "train_loss": 0.0033,
+          "val_loss": 0.3002,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 83,
+          "train_loss": 0.003,
+          "val_loss": 0.3495,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 84,
+          "train_loss": 0.0046,
+          "val_loss": 0.3994,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 85,
+          "train_loss": 0.0032,
+          "val_loss": 0.2916,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 86,
+          "train_loss": 0.0029,
+          "val_loss": 0.1972,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 87,
+          "train_loss": 0.0019,
+          "val_loss": 0.1961,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 88,
+          "train_loss": 0.0021,
+          "val_loss": 0.324,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 89,
+          "train_loss": 0.0019,
+          "val_loss": 0.3144,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 90,
+          "train_loss": 0.0033,
+          "val_loss": 0.1753,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 91,
+          "train_loss": 0.0028,
+          "val_loss": 0.1274,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 92,
+          "train_loss": 0.0015,
+          "val_loss": 0.1318,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 93,
+          "train_loss": 0.0016,
+          "val_loss": 0.1312,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 94,
+          "train_loss": 0.0015,
+          "val_loss": 0.128,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 95,
+          "train_loss": 0.0014,
+          "val_loss": 0.1383,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 96,
+          "train_loss": 0.0009,
+          "val_loss": 0.1374,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 97,
+          "train_loss": 0.0019,
+          "val_loss": 0.136,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 98,
+          "train_loss": 0.0011,
+          "val_loss": 0.1612,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 99,
+          "train_loss": 0.001,
+          "val_loss": 0.1816,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 100,
+          "train_loss": 0.0015,
+          "val_loss": 0.1935,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 101,
+          "train_loss": 0.001,
+          "val_loss": 0.1762,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 102,
+          "train_loss": 0.0011,
+          "val_loss": 0.2022,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 103,
+          "train_loss": 0.0007,
+          "val_loss": 0.1979,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 104,
+          "train_loss": 0.0017,
+          "val_loss": 0.2321,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 105,
+          "train_loss": 0.0072,
+          "val_loss": 0.1469,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 106,
+          "train_loss": 0.0016,
+          "val_loss": 0.219,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 107,
+          "train_loss": 0.0012,
+          "val_loss": 0.2479,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 108,
+          "train_loss": 0.0016,
+          "val_loss": 0.2269,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 109,
+          "train_loss": 0.0017,
+          "val_loss": 0.2301,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 110,
+          "train_loss": 0.0012,
+          "val_loss": 0.2282,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 111,
+          "train_loss": 0.0011,
+          "val_loss": 0.194,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 112,
+          "train_loss": 0.0022,
+          "val_loss": 0.1645,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 113,
+          "train_loss": 0.0047,
+          "val_loss": 0.1836,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 114,
+          "train_loss": 0.023,
+          "val_loss": 0.2809,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 115,
+          "train_loss": 0.0373,
+          "val_loss": 0.3032,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 116,
+          "train_loss": 0.0204,
+          "val_loss": 0.5584,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 117,
+          "train_loss": 0.0257,
+          "val_loss": 0.3963,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 118,
+          "train_loss": 0.0217,
+          "val_loss": 0.8208,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 119,
+          "train_loss": 0.0186,
+          "val_loss": 0.2386,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 120,
+          "train_loss": 0.0285,
+          "val_loss": 0.5909,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 121,
+          "train_loss": 0.0465,
+          "val_loss": 0.775,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 122,
+          "train_loss": 0.0169,
+          "val_loss": 0.5,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 123,
+          "train_loss": 0.0139,
+          "val_loss": 0.4768,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 124,
+          "train_loss": 0.0151,
+          "val_loss": 0.4014,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 125,
+          "train_loss": 0.0305,
+          "val_loss": 0.5478,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 126,
+          "train_loss": 0.0187,
+          "val_loss": 0.417,
+          "val_cer": 0.0502
+        }
+      ],
+      "pretrain": {
+        "n_clips": 427,
+        "n_signers": 90,
+        "best_epoch": 73,
+        "epochs_run": 103,
+        "best_val_cer": 0.47809278350515466
+      },
+      "model_file": "./models/step10_kaggle4_seed1_anna.pt",
+      "seconds": 724,
+      "train_signers": [
+        "saaya",
+        "thurushi"
+      ],
+      "train_scores": {
+        "n": 330,
+        "cer": 0.006382978723404255,
+        "word_acc": 0.9727272727272728,
+        "letter_recall": 0.9950354609929078,
+        "n_no_jz": 270,
+        "cer_no_jz": 0.0069084628670120895,
+        "word_acc_no_jz": 0.9703703703703703
+      },
+      "junk_start": 0.42424242424242425
+    },
+    "saaya": {
+      "params": 601883,
+      "best_epoch": 55,
+      "epochs_run": 85,
+      "best_val_cer": 0.0593607305936073,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.8344,
+          "val_loss": 0.9783,
+          "val_cer": 0.4384
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.8872,
+          "val_loss": 0.6288,
+          "val_cer": 0.3333
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5963,
+          "val_loss": 0.516,
+          "val_cer": 0.1963
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4357,
+          "val_loss": 0.478,
+          "val_cer": 0.21
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.3811,
+          "val_loss": 0.4497,
+          "val_cer": 0.1416
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.3098,
+          "val_loss": 0.4643,
+          "val_cer": 0.1279
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.2362,
+          "val_loss": 0.3211,
+          "val_cer": 0.1096
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.1939,
+          "val_loss": 0.3282,
+          "val_cer": 0.1096
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.1594,
+          "val_loss": 0.2698,
+          "val_cer": 0.1187
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.1372,
+          "val_loss": 0.3032,
+          "val_cer": 0.105
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.1226,
+          "val_loss": 0.2496,
+          "val_cer": 0.1142
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.1247,
+          "val_loss": 0.541,
+          "val_cer": 0.105
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.1119,
+          "val_loss": 0.2764,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.1059,
+          "val_loss": 0.3267,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.0838,
+          "val_loss": 0.2995,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.0832,
+          "val_loss": 0.2647,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.0649,
+          "val_loss": 0.207,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.0694,
+          "val_loss": 0.2615,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.0752,
+          "val_loss": 0.2346,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.0607,
+          "val_loss": 0.3662,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.0667,
+          "val_loss": 0.2243,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.0558,
+          "val_loss": 0.3162,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.0496,
+          "val_loss": 0.4168,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.0576,
+          "val_loss": 0.4037,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.0491,
+          "val_loss": 0.5322,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.0524,
+          "val_loss": 0.4527,
+          "val_cer": 0.1005
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.0585,
+          "val_loss": 0.3632,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.0487,
+          "val_loss": 0.5606,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.0615,
+          "val_loss": 0.5278,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.0473,
+          "val_loss": 0.5115,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.0481,
+          "val_loss": 0.4484,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.0441,
+          "val_loss": 0.2954,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.0357,
+          "val_loss": 0.4077,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.0333,
+          "val_loss": 0.5154,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.0379,
+          "val_loss": 0.4173,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.0346,
+          "val_loss": 0.3763,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.0384,
+          "val_loss": 0.5205,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 38,
+          "train_loss": 0.0424,
+          "val_loss": 0.4815,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 39,
+          "train_loss": 0.0559,
+          "val_loss": 0.4409,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 40,
+          "train_loss": 0.0335,
+          "val_loss": 0.6149,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 41,
+          "train_loss": 0.0316,
+          "val_loss": 0.4219,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 42,
+          "train_loss": 0.0293,
+          "val_loss": 0.247,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 43,
+          "train_loss": 0.039,
+          "val_loss": 0.4669,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 44,
+          "train_loss": 0.0266,
+          "val_loss": 0.5506,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 45,
+          "train_loss": 0.0258,
+          "val_loss": 0.4628,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 46,
+          "train_loss": 0.0259,
+          "val_loss": 0.2854,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 47,
+          "train_loss": 0.0243,
+          "val_loss": 0.3261,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 48,
+          "train_loss": 0.026,
+          "val_loss": 0.2472,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 49,
+          "train_loss": 0.0293,
+          "val_loss": 0.3984,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 50,
+          "train_loss": 0.0356,
+          "val_loss": 0.5058,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 51,
+          "train_loss": 0.0296,
+          "val_loss": 0.232,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 52,
+          "train_loss": 0.0321,
+          "val_loss": 0.3363,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 53,
+          "train_loss": 0.0233,
+          "val_loss": 0.2334,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 54,
+          "train_loss": 0.0306,
+          "val_loss": 0.2627,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 55,
+          "train_loss": 0.0247,
+          "val_loss": 0.2899,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 56,
+          "train_loss": 0.0271,
+          "val_loss": 0.4645,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 57,
+          "train_loss": 0.024,
+          "val_loss": 0.4216,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 58,
+          "train_loss": 0.0156,
+          "val_loss": 0.438,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 59,
+          "train_loss": 0.0179,
+          "val_loss": 0.5598,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 60,
+          "train_loss": 0.031,
+          "val_loss": 0.359,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 61,
+          "train_loss": 0.0291,
+          "val_loss": 0.3705,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 62,
+          "train_loss": 0.0201,
+          "val_loss": 0.4812,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 63,
+          "train_loss": 0.0286,
+          "val_loss": 0.4744,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 64,
+          "train_loss": 0.0181,
+          "val_loss": 0.3844,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 65,
+          "train_loss": 0.0177,
+          "val_loss": 0.4721,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 66,
+          "train_loss": 0.0098,
+          "val_loss": 0.5523,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 67,
+          "train_loss": 0.0124,
+          "val_loss": 0.427,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 68,
+          "train_loss": 0.0114,
+          "val_loss": 0.4099,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 69,
+          "train_loss": 0.0153,
+          "val_loss": 0.4155,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 70,
+          "train_loss": 0.0128,
+          "val_loss": 0.5073,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 71,
+          "train_loss": 0.0125,
+          "val_loss": 0.4714,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 72,
+          "train_loss": 0.0148,
+          "val_loss": 0.4866,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 73,
+          "train_loss": 0.0098,
+          "val_loss": 0.2992,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 74,
+          "train_loss": 0.0081,
+          "val_loss": 0.4418,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 75,
+          "train_loss": 0.0075,
+          "val_loss": 0.3579,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 76,
+          "train_loss": 0.0076,
+          "val_loss": 0.2596,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 77,
+          "train_loss": 0.01,
+          "val_loss": 0.2895,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 78,
+          "train_loss": 0.0055,
+          "val_loss": 0.2905,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 79,
+          "train_loss": 0.0084,
+          "val_loss": 0.3254,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 80,
+          "train_loss": 0.0087,
+          "val_loss": 0.305,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 81,
+          "train_loss": 0.0173,
+          "val_loss": 0.3435,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 82,
+          "train_loss": 0.0108,
+          "val_loss": 0.3348,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 83,
+          "train_loss": 0.0123,
+          "val_loss": 0.4185,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 84,
+          "train_loss": 0.0127,
+          "val_loss": 0.3765,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 85,
+          "train_loss": 0.0131,
+          "val_loss": 0.4214,
+          "val_cer": 0.0822
+        }
+      ],
+      "pretrain": {
+        "n_clips": 427,
+        "n_signers": 90,
+        "best_epoch": 49,
+        "epochs_run": 79,
+        "best_val_cer": 0.47164948453608246
+      },
+      "model_file": "./models/step10_kaggle4_seed1_saaya.pt",
+      "seconds": 495,
+      "train_signers": [
+        "anna",
+        "thurushi"
+      ],
+      "train_scores": {
+        "n": 330,
+        "cer": 0.014184397163120567,
+        "word_acc": 0.9424242424242424,
+        "letter_recall": 0.9858156028368794,
+        "n_no_jz": 270,
+        "cer_no_jz": 0.017271157167530225,
+        "word_acc_no_jz": 0.9296296296296296
+      },
+      "junk_start": 0.024242424242424242
+    },
+    "thurushi": {
+      "params": 601883,
+      "best_epoch": 71,
+      "epochs_run": 101,
+      "best_val_cer": 0.0228310502283105,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.7952,
+          "val_loss": 1.0607,
+          "val_cer": 0.4384
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7885,
+          "val_loss": 0.6518,
+          "val_cer": 0.3881
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.529,
+          "val_loss": 0.4753,
+          "val_cer": 0.21
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3935,
+          "val_loss": 0.3856,
+          "val_cer": 0.1781
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.3084,
+          "val_loss": 0.3398,
+          "val_cer": 0.1279
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.25,
+          "val_loss": 0.2785,
+          "val_cer": 0.1279
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.1879,
+          "val_loss": 0.2356,
+          "val_cer": 0.1005
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.1596,
+          "val_loss": 0.2001,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.1534,
+          "val_loss": 0.1987,
+          "val_cer": 0.105
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.1181,
+          "val_loss": 0.1639,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.1117,
+          "val_loss": 0.177,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.1047,
+          "val_loss": 0.1936,
+          "val_cer": 0.0959
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.1058,
+          "val_loss": 0.2242,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.0931,
+          "val_loss": 0.1776,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.0828,
+          "val_loss": 0.1537,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.0844,
+          "val_loss": 0.2955,
+          "val_cer": 0.0913
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.0639,
+          "val_loss": 0.1552,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.0731,
+          "val_loss": 0.1918,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.0598,
+          "val_loss": 0.1277,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.0575,
+          "val_loss": 0.1665,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.0572,
+          "val_loss": 0.1798,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.0622,
+          "val_loss": 0.1108,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.0607,
+          "val_loss": 0.1362,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.0726,
+          "val_loss": 0.1214,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.0621,
+          "val_loss": 0.1773,
+          "val_cer": 0.0868
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.0523,
+          "val_loss": 0.13,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.0474,
+          "val_loss": 0.121,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.0477,
+          "val_loss": 0.1316,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.0533,
+          "val_loss": 0.1901,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.0453,
+          "val_loss": 0.1144,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.0413,
+          "val_loss": 0.1758,
+          "val_cer": 0.0822
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.062,
+          "val_loss": 0.1105,
+          "val_cer": 0.0776
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.033,
+          "val_loss": 0.0747,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.0335,
+          "val_loss": 0.1242,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.0359,
+          "val_loss": 0.1024,
+          "val_cer": 0.0639
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.0315,
+          "val_loss": 0.1145,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.0317,
+          "val_loss": 0.0739,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 38,
+          "train_loss": 0.0371,
+          "val_loss": 0.1294,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 39,
+          "train_loss": 0.0337,
+          "val_loss": 0.0927,
+          "val_cer": 0.0731
+        },
+        {
+          "epoch": 40,
+          "train_loss": 0.03,
+          "val_loss": 0.1068,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 41,
+          "train_loss": 0.0303,
+          "val_loss": 0.1525,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 42,
+          "train_loss": 0.0322,
+          "val_loss": 0.0872,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 43,
+          "train_loss": 0.0397,
+          "val_loss": 0.1133,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 44,
+          "train_loss": 0.0306,
+          "val_loss": 0.0659,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 45,
+          "train_loss": 0.0415,
+          "val_loss": 0.1128,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 46,
+          "train_loss": 0.0343,
+          "val_loss": 0.106,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 47,
+          "train_loss": 0.039,
+          "val_loss": 0.0885,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 48,
+          "train_loss": 0.0337,
+          "val_loss": 0.0967,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 49,
+          "train_loss": 0.0265,
+          "val_loss": 0.0789,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 50,
+          "train_loss": 0.0231,
+          "val_loss": 0.1057,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 51,
+          "train_loss": 0.0388,
+          "val_loss": 0.0759,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 52,
+          "train_loss": 0.0338,
+          "val_loss": 0.0893,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 53,
+          "train_loss": 0.0366,
+          "val_loss": 0.0561,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 54,
+          "train_loss": 0.0345,
+          "val_loss": 0.1878,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 55,
+          "train_loss": 0.0314,
+          "val_loss": 0.1642,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 56,
+          "train_loss": 0.0338,
+          "val_loss": 0.0837,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 57,
+          "train_loss": 0.0253,
+          "val_loss": 0.0485,
+          "val_cer": 0.0365
+        },
+        {
+          "epoch": 58,
+          "train_loss": 0.0298,
+          "val_loss": 0.0407,
+          "val_cer": 0.0274
+        },
+        {
+          "epoch": 59,
+          "train_loss": 0.0234,
+          "val_loss": 0.032,
+          "val_cer": 0.0274
+        },
+        {
+          "epoch": 60,
+          "train_loss": 0.026,
+          "val_loss": 0.1522,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 61,
+          "train_loss": 0.0296,
+          "val_loss": 0.0811,
+          "val_cer": 0.0365
+        },
+        {
+          "epoch": 62,
+          "train_loss": 0.0267,
+          "val_loss": 0.0839,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 63,
+          "train_loss": 0.0279,
+          "val_loss": 0.1233,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 64,
+          "train_loss": 0.0265,
+          "val_loss": 0.1371,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 65,
+          "train_loss": 0.018,
+          "val_loss": 0.1092,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 66,
+          "train_loss": 0.0165,
+          "val_loss": 0.0967,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 67,
+          "train_loss": 0.0196,
+          "val_loss": 0.1404,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 68,
+          "train_loss": 0.015,
+          "val_loss": 0.3189,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 69,
+          "train_loss": 0.0171,
+          "val_loss": 0.0788,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 70,
+          "train_loss": 0.0178,
+          "val_loss": 0.0718,
+          "val_cer": 0.0365
+        },
+        {
+          "epoch": 71,
+          "train_loss": 0.0162,
+          "val_loss": 0.0405,
+          "val_cer": 0.0228
+        },
+        {
+          "epoch": 72,
+          "train_loss": 0.0166,
+          "val_loss": 0.063,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 73,
+          "train_loss": 0.0152,
+          "val_loss": 0.1543,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 74,
+          "train_loss": 0.0122,
+          "val_loss": 0.1803,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 75,
+          "train_loss": 0.0141,
+          "val_loss": 0.2395,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 76,
+          "train_loss": 0.013,
+          "val_loss": 0.1678,
+          "val_cer": 0.0594
+        },
+        {
+          "epoch": 77,
+          "train_loss": 0.0142,
+          "val_loss": 0.4615,
+          "val_cer": 0.0685
+        },
+        {
+          "epoch": 78,
+          "train_loss": 0.0139,
+          "val_loss": 0.2912,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 79,
+          "train_loss": 0.0089,
+          "val_loss": 0.2022,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 80,
+          "train_loss": 0.0112,
+          "val_loss": 0.0753,
+          "val_cer": 0.0365
+        },
+        {
+          "epoch": 81,
+          "train_loss": 0.0105,
+          "val_loss": 0.1341,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 82,
+          "train_loss": 0.0142,
+          "val_loss": 0.1143,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 83,
+          "train_loss": 0.0112,
+          "val_loss": 0.1297,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 84,
+          "train_loss": 0.009,
+          "val_loss": 0.1564,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 85,
+          "train_loss": 0.0092,
+          "val_loss": 0.1566,
+          "val_cer": 0.0548
+        },
+        {
+          "epoch": 86,
+          "train_loss": 0.0077,
+          "val_loss": 0.1047,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 87,
+          "train_loss": 0.0069,
+          "val_loss": 0.13,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 88,
+          "train_loss": 0.005,
+          "val_loss": 0.1587,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 89,
+          "train_loss": 0.0068,
+          "val_loss": 0.1092,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 90,
+          "train_loss": 0.0075,
+          "val_loss": 0.1105,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 91,
+          "train_loss": 0.0101,
+          "val_loss": 0.1164,
+          "val_cer": 0.0502
+        },
+        {
+          "epoch": 92,
+          "train_loss": 0.0069,
+          "val_loss": 0.1524,
+          "val_cer": 0.0457
+        },
+        {
+          "epoch": 93,
+          "train_loss": 0.0055,
+          "val_loss": 0.0955,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 94,
+          "train_loss": 0.0043,
+          "val_loss": 0.0809,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 95,
+          "train_loss": 0.004,
+          "val_loss": 0.091,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 96,
+          "train_loss": 0.009,
+          "val_loss": 0.0769,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 97,
+          "train_loss": 0.0089,
+          "val_loss": 0.1251,
+          "val_cer": 0.0411
+        },
+        {
+          "epoch": 98,
+          "train_loss": 0.0169,
+          "val_loss": 0.0872,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 99,
+          "train_loss": 0.0104,
+          "val_loss": 0.1381,
+          "val_cer": 0.032
+        },
+        {
+          "epoch": 100,
+          "train_loss": 0.0085,
+          "val_loss": 0.11,
+          "val_cer": 0.0365
+        },
+        {
+          "epoch": 101,
+          "train_loss": 0.0085,
+          "val_loss": 0.4077,
+          "val_cer": 0.0365
+        }
+      ],
+      "pretrain": {
+        "n_clips": 427,
+        "n_signers": 90,
+        "best_epoch": 46,
+        "epochs_run": 76,
+        "best_val_cer": 0.47809278350515466
+      },
+      "model_file": "./models/step10_kaggle4_seed1_thurushi.pt",
+      "seconds": 613,
+      "train_signers": [
+        "anna",
+        "saaya"
+      ],
+      "train_scores": {
+        "n": 330,
+        "cer": 0.012056737588652482,
+        "word_acc": 0.9484848484848485,
+        "letter_recall": 0.9879432624113476,
+        "n_no_jz": 270,
+        "cer_no_jz": 0.01468048359240069,
+        "word_acc_no_jz": 0.937037037037037
+      },
+      "junk_start": 0.006060606060606061
+    }
+  },
+  "new_words": null,
+  "baseline_b": {
+    "anna": {
+      "n": 165,
+      "cer": 0.4198581560283688,
+      "word_acc": 0.07878787878787878,
+      "letter_recall": 0.649645390070922,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.385146804835924,
+      "word_acc_no_jz": 0.0962962962962963
+    },
+    "saaya": {
+      "n": 165,
+      "cer": 0.39858156028368796,
+      "word_acc": 0.21818181818181817,
+      "letter_recall": 0.6822695035460993,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.33678756476683935,
+      "word_acc_no_jz": 0.26666666666666666
+    },
+    "thurushi": {
+      "n": 165,
+      "cer": 0.2794326241134752,
+      "word_acc": 0.2545454545454545,
+      "letter_recall": 0.7319148936170212,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.2469775474956822,
+      "word_acc_no_jz": 0.3111111111111111
+    },
+    "all": {
+      "n": 495,
+      "cer": 0.3659574468085106,
+      "word_acc": 0.18383838383838383,
+      "letter_recall": 0.6879432624113475,
+      "n_no_jz": 405,
+      "cer_no_jz": 0.3229706390328152,
+      "word_acc_no_jz": 0.22469135802469137
+    }
+  },
+  "examples": {
+    "APPLE": {
+      "anna": "BAPPLE",
+      "saaya": "ATPTGZLE",
+      "thurushi": "TPLE"
+    },
+    "BALL": {
+      "anna": "BAL",
+      "saaya": "BAL",
+      "thurushi": "BAL"
+    },
+    "BIRTHDAY": {
+      "anna": "BIRTHDAY",
+      "saaya": "BIUKTHDAY",
+      "thurushi": "BIRTHDY"
+    },
+    "BOOK": {
+      "anna": "BOK",
+      "saaya": "BK",
+      "thurushi": "BORK"
+    },
+    "BOX": {
+      "anna": "COX",
+      "saaya": "BOX",
+      "thurushi": "BEX"
+    },
+    "CAT": {
+      "anna": "CAT",
+      "saaya": "CAT",
+      "thurushi": "CT"
+    },
+    "COFFEE": {
+      "anna": "CCOFFEE",
+      "saaya": "COFOE",
+      "thurushi": "COFFE"
+    },
+    "DAD": {
+      "anna": "BDAD",
+      "saaya": "DAD",
+      "thurushi": "DTD"
+    },
+    "DOG": {
+      "anna": "BMCOL",
+      "saaya": "DOG",
+      "thurushi": "DEG"
+    },
+    "EGG": {
+      "anna": "JEAZZ",
+      "saaya": "EG",
+      "thurushi": "EG"
+    },
+    "ENJOY": {
+      "anna": "EENJOY",
+      "saaya": "ENJOY",
+      "thurushi": "ENJOY"
+    },
+    "EXTRA": {
+      "anna": "BEXTRA",
+      "saaya": "EXTRA",
+      "thurushi": "ETRS"
+    },
+    "FAMILY": {
+      "anna": "CAMILY",
+      "saaya": "FAMILY",
+      "thurushi": "FMILY"
+    },
+    "FOX": {
+      "anna": "FLOX",
+      "saaya": "FOX",
+      "thurushi": "FEX"
+    },
+    "FRIEND": {
+      "anna": "FRIEND",
+      "saaya": "FUIEND",
+      "thurushi": "FRIEND"
+    },
+    "FUZZY": {
+      "anna": "FRTZZY",
+      "saaya": "FUZY",
+      "thurushi": "FZZAY"
+    },
+    "GIFT": {
+      "anna": "CLIFT",
+      "saaya": "GIFT",
+      "thurushi": "GIFT"
+    },
+    "GOOD": {
+      "anna": "CLOCD",
+      "saaya": "GOOD",
+      "thurushi": "GOOD"
+    },
+    "GYM": {
+      "anna": "LYM",
+      "saaya": "GYM",
+      "thurushi": "GYM"
+    },
+    "HELLO": {
+      "anna": "CHELLOYO",
+      "saaya": "HELO",
+      "thurushi": "HELO"
+    },
+    "HI": {
+      "anna": "BHIXWE",
+      "saaya": "HI",
+      "thurushi": "HIY"
+    },
+    "JAZZ": {
+      "anna": "IAZZZZUA",
+      "saaya": "JAZZ",
+      "thurushi": "JAZZ"
+    },
+    "JOB": {
+      "anna": "JIJOB",
+      "saaya": "JOB",
+      "thurushi": "JOB"
+    },
+    "JUICE": {
+      "anna": "JIJUICE",
+      "saaya": "JUICE",
+      "thurushi": "JUICE"
+    },
+    "JUMP": {
+      "anna": "CORMPQ",
+      "saaya": "JUMP",
+      "thurushi": "JUMP"
+    },
+    "KEY": {
+      "anna": "EY",
+      "saaya": "KEY",
+      "thurushi": "KEY"
+    },
+    "LETTER": {
+      "anna": "LETER",
+      "saaya": "LETER",
+      "thurushi": "LETER"
+    },
+    "LOVE": {
+      "anna": "LOVE",
+      "saaya": "LOVE",
+      "thurushi": "LOVE"
+    },
+    "MILK": {
+      "anna": "MILK",
+      "saaya": "MILK",
+      "thurushi": "MILK"
+    },
+    "MY": {
+      "anna": "MY",
+      "saaya": "MY",
+      "thurushi": "MYAY"
+    },
+    "NAME": {
+      "anna": "BNAME",
+      "saaya": "AMEE",
+      "thurushi": "TM"
+    },
+    "NO": {
+      "anna": "BN",
+      "saaya": "O",
+      "thurushi": "N"
+    },
+    "PIZZA": {
+      "anna": "PIZZZA",
+      "saaya": "PGIZZA",
+      "thurushi": "PIZZA"
+    },
+    "PLEASE": {
+      "anna": "CPPLEASE",
+      "saaya": "GLEASE",
+      "thurushi": "PLESE"
+    },
+    "QUEEN": {
+      "anna": "CLQUEEN",
+      "saaya": "QQUEN",
+      "thurushi": "QUEN"
+    },
+    "QUICK": {
+      "anna": "QUICK",
+      "saaya": "QUICK",
+      "thurushi": "QUIEK"
+    },
+    "QUIET": {
+      "anna": "CQUIET",
+      "saaya": "QUIET",
+      "thurushi": "QUIET"
+    },
+    "QUIZ": {
+      "anna": "CQUIZ",
+      "saaya": "QUIZ",
+      "thurushi": "QIZ"
+    },
+    "SCHOOL": {
+      "anna": "SCHOL",
+      "saaya": "SCHOOL",
+      "thurushi": "SCHOOL"
+    },
+    "SIX": {
+      "anna": "ESIX",
+      "saaya": "SIX",
+      "thurushi": "SIEX"
+    },
+    "SORRY": {
+      "anna": "BSORY",
+      "saaya": "SORRY",
+      "thurushi": "SRY"
+    },
+    "SQUARE": {
+      "anna": "SPARE",
+      "saaya": "SQUARE",
+      "thurushi": "SQUARE"
+    },
+    "TAXI": {
+      "anna": "CTAXI",
+      "saaya": "TAXI",
+      "thurushi": "TAI"
+    },
+    "THANKS": {
+      "anna": "THANK",
+      "saaya": "THANKS",
+      "thurushi": "THZ"
+    },
+    "VAN": {
+      "anna": "AN",
+      "saaya": "VAN",
+      "thurushi": "VAN"
+    },
+    "VIDEO": {
+      "anna": "IDEO",
+      "saaya": "VIDEO",
+      "thurushi": "VIDE"
+    },
+    "VOW": {
+      "anna": "OW",
+      "saaya": "VOW",
+      "thurushi": "VEOW"
+    },
+    "WALK": {
+      "anna": "ALK",
+      "saaya": "WALK",
+      "thurushi": "WAL"
+    },
+    "WATER": {
+      "anna": "CATER",
+      "saaya": "WAKER",
+      "thurushi": "WTER"
+    },
+    "WAVE": {
+      "anna": "WAVE",
+      "saaya": "WAVE",
+      "thurushi": "WATVE"
+    },
+    "WEB": {
+      "anna": "CEB",
+      "saaya": "WEEB",
+      "thurushi": "WEB"
+    },
+    "WEEKEND": {
+      "anna": "CEKEND",
+      "saaya": "WEEKEND",
+      "thurushi": "WEKEND"
+    },
+    "YES": {
+      "anna": "BYE",
+      "saaya": "YES",
+      "thurushi": "YE"
+    },
+    "ZERO": {
+      "anna": "CTZZERO",
+      "saaya": "ZERO",
+      "thurushi": "ZERO"
+    },
+    "ZOO": {
+      "anna": "ZZO",
+      "saaya": "ZOOO",
+      "thurushi": "ZOO"
+    }
+  },
+  "predictions": [
+    {
+      "path": "./data_seq/APPLE/anna_0.npz",
+      "word": "APPLE",
+      "signer": "anna",
+      "pred": "BAPPLE",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 6.366
+    },
+    {
+      "path": "./data_seq/APPLE/anna_1.npz",
+      "word": "APPLE",
+      "signer": "anna",
+      "pred": "CAPPLE",
+      "secs": 5.6,
+      "frames": 85,
+      "ms": 6.364
+    },
+    {
+      "path": "./data_seq/APPLE/anna_2.npz",
+      "word": "APPLE",
+      "signer": "anna",
+      "pred": "APPLE",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.476
+    },
+    {
+      "path": "./data_seq/BALL/anna_0.npz",
+      "word": "BALL",
+      "signer": "anna",
+      "pred": "BAL",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.33
+    },
+    {
+      "path": "./data_seq/BALL/anna_1.npz",
+      "word": "BALL",
+      "signer": "anna",
+      "pred": "BALL",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.886
+    },
+    {
+      "path": "./data_seq/BALL/anna_2.npz",
+      "word": "BALL",
+      "signer": "anna",
+      "pred": "BALL",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 4.036
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/anna_0.npz",
+      "word": "BIRTHDAY",
+      "signer": "anna",
+      "pred": "BIRTHDAY",
+      "secs": 8.267,
+      "frames": 125,
+      "ms": 8.858
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/anna_1.npz",
+      "word": "BIRTHDAY",
+      "signer": "anna",
+      "pred": "BIRTHDAY",
+      "secs": 8.6,
+      "frames": 130,
+      "ms": 8.951
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/anna_2.npz",
+      "word": "BIRTHDAY",
+      "signer": "anna",
+      "pred": "IRTHDAY",
+      "secs": 9.267,
+      "frames": 140,
+      "ms": 9.344
+    },
+    {
+      "path": "./data_seq/BOOK/anna_0.npz",
+      "word": "BOOK",
+      "signer": "anna",
+      "pred": "BOK",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.282
+    },
+    {
+      "path": "./data_seq/BOOK/anna_1.npz",
+      "word": "BOOK",
+      "signer": "anna",
+      "pred": "OOK",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 4.084
+    },
+    {
+      "path": "./data_seq/BOOK/anna_2.npz",
+      "word": "BOOK",
+      "signer": "anna",
+      "pred": "BOK",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.761
+    },
+    {
+      "path": "./data_seq/BOX/anna_0.npz",
+      "word": "BOX",
+      "signer": "anna",
+      "pred": "COX",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.457
+    },
+    {
+      "path": "./data_seq/BOX/anna_1.npz",
+      "word": "BOX",
+      "signer": "anna",
+      "pred": "BOX",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.281
+    },
+    {
+      "path": "./data_seq/BOX/anna_2.npz",
+      "word": "BOX",
+      "signer": "anna",
+      "pred": "BOX",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.242
+    },
+    {
+      "path": "./data_seq/CAT/anna_0.npz",
+      "word": "CAT",
+      "signer": "anna",
+      "pred": "CAT",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 3.052
+    },
+    {
+      "path": "./data_seq/CAT/anna_1.npz",
+      "word": "CAT",
+      "signer": "anna",
+      "pred": "CAT",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.511
+    },
+    {
+      "path": "./data_seq/CAT/anna_2.npz",
+      "word": "CAT",
+      "signer": "anna",
+      "pred": "CCAT",
+      "secs": 3.8,
+      "frames": 58,
+      "ms": 4.274
+    },
+    {
+      "path": "./data_seq/COFFEE/anna_0.npz",
+      "word": "COFFEE",
+      "signer": "anna",
+      "pred": "CCOFFEE",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 4.868
+    },
+    {
+      "path": "./data_seq/COFFEE/anna_1.npz",
+      "word": "COFFEE",
+      "signer": "anna",
+      "pred": "CCOFFEE",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 5.508
+    },
+    {
+      "path": "./data_seq/COFFEE/anna_2.npz",
+      "word": "COFFEE",
+      "signer": "anna",
+      "pred": "CCOFFEE",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 6.632
+    },
+    {
+      "path": "./data_seq/DAD/anna_0.npz",
+      "word": "DAD",
+      "signer": "anna",
+      "pred": "BDAD",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.959
+    },
+    {
+      "path": "./data_seq/DAD/anna_1.npz",
+      "word": "DAD",
+      "signer": "anna",
+      "pred": "DAD",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.434
+    },
+    {
+      "path": "./data_seq/DAD/anna_2.npz",
+      "word": "DAD",
+      "signer": "anna",
+      "pred": "DAD",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.821
+    },
+    {
+      "path": "./data_seq/DOG/anna_0.npz",
+      "word": "DOG",
+      "signer": "anna",
+      "pred": "BMCOL",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.725
+    },
+    {
+      "path": "./data_seq/DOG/anna_1.npz",
+      "word": "DOG",
+      "signer": "anna",
+      "pred": "DOOG",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.229
+    },
+    {
+      "path": "./data_seq/DOG/anna_2.npz",
+      "word": "DOG",
+      "signer": "anna",
+      "pred": "DOG",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.519
+    },
+    {
+      "path": "./data_seq/EGG/anna_0.npz",
+      "word": "EGG",
+      "signer": "anna",
+      "pred": "JEAZZ",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.272
+    },
+    {
+      "path": "./data_seq/EGG/anna_1.npz",
+      "word": "EGG",
+      "signer": "anna",
+      "pred": "CEEAZ",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 4.033
+    },
+    {
+      "path": "./data_seq/EGG/anna_2.npz",
+      "word": "EGG",
+      "signer": "anna",
+      "pred": "BEAG",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.585
+    },
+    {
+      "path": "./data_seq/ENJOY/anna_0.npz",
+      "word": "ENJOY",
+      "signer": "anna",
+      "pred": "EENJOY",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.267
+    },
+    {
+      "path": "./data_seq/ENJOY/anna_1.npz",
+      "word": "ENJOY",
+      "signer": "anna",
+      "pred": "ENJOY",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.521
+    },
+    {
+      "path": "./data_seq/ENJOY/anna_2.npz",
+      "word": "ENJOY",
+      "signer": "anna",
+      "pred": "CEENJOY",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.764
+    },
+    {
+      "path": "./data_seq/EXTRA/anna_0.npz",
+      "word": "EXTRA",
+      "signer": "anna",
+      "pred": "BEXTRA",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 6.381
+    },
+    {
+      "path": "./data_seq/EXTRA/anna_1.npz",
+      "word": "EXTRA",
+      "signer": "anna",
+      "pred": "EXTRA",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.741
+    },
+    {
+      "path": "./data_seq/EXTRA/anna_2.npz",
+      "word": "EXTRA",
+      "signer": "anna",
+      "pred": "EXTRA",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 5.566
+    },
+    {
+      "path": "./data_seq/FAMILY/anna_0.npz",
+      "word": "FAMILY",
+      "signer": "anna",
+      "pred": "CAMILY",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.388
+    },
+    {
+      "path": "./data_seq/FAMILY/anna_1.npz",
+      "word": "FAMILY",
+      "signer": "anna",
+      "pred": "FCAMILY",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 5.892
+    },
+    {
+      "path": "./data_seq/FAMILY/anna_2.npz",
+      "word": "FAMILY",
+      "signer": "anna",
+      "pred": "AMILY",
+      "secs": 6.133,
+      "frames": 93,
+      "ms": 6.126
+    },
+    {
+      "path": "./data_seq/FOX/anna_0.npz",
+      "word": "FOX",
+      "signer": "anna",
+      "pred": "FLOX",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.621
+    },
+    {
+      "path": "./data_seq/FOX/anna_1.npz",
+      "word": "FOX",
+      "signer": "anna",
+      "pred": "FCOD",
+      "secs": 3.6,
+      "frames": 55,
+      "ms": 3.803
+    },
+    {
+      "path": "./data_seq/FOX/anna_2.npz",
+      "word": "FOX",
+      "signer": "anna",
+      "pred": "COX",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.864
+    },
+    {
+      "path": "./data_seq/FRIEND/anna_0.npz",
+      "word": "FRIEND",
+      "signer": "anna",
+      "pred": "FRIEND",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 5.871
+    },
+    {
+      "path": "./data_seq/FRIEND/anna_1.npz",
+      "word": "FRIEND",
+      "signer": "anna",
+      "pred": "FRIEND",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.336
+    },
+    {
+      "path": "./data_seq/FRIEND/anna_2.npz",
+      "word": "FRIEND",
+      "signer": "anna",
+      "pred": "FRIEND",
+      "secs": 6.933,
+      "frames": 105,
+      "ms": 7.39
+    },
+    {
+      "path": "./data_seq/FUZZY/anna_0.npz",
+      "word": "FUZZY",
+      "signer": "anna",
+      "pred": "FRTZZY",
+      "secs": 6.133,
+      "frames": 93,
+      "ms": 6.628
+    },
+    {
+      "path": "./data_seq/FUZZY/anna_1.npz",
+      "word": "FUZZY",
+      "signer": "anna",
+      "pred": "CRZZZY",
+      "secs": 6.4,
+      "frames": 97,
+      "ms": 6.846
+    },
+    {
+      "path": "./data_seq/FUZZY/anna_2.npz",
+      "word": "FUZZY",
+      "signer": "anna",
+      "pred": "CRZZZY",
+      "secs": 6.467,
+      "frames": 98,
+      "ms": 7.276
+    },
+    {
+      "path": "./data_seq/GIFT/anna_0.npz",
+      "word": "GIFT",
+      "signer": "anna",
+      "pred": "CLIFT",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 5.298
+    },
+    {
+      "path": "./data_seq/GIFT/anna_1.npz",
+      "word": "GIFT",
+      "signer": "anna",
+      "pred": "CIFT",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 6.07
+    },
+    {
+      "path": "./data_seq/GIFT/anna_2.npz",
+      "word": "GIFT",
+      "signer": "anna",
+      "pred": "CLIFT",
+      "secs": 4.733,
+      "frames": 72,
+      "ms": 5.173
+    },
+    {
+      "path": "./data_seq/GOOD/anna_0.npz",
+      "word": "GOOD",
+      "signer": "anna",
+      "pred": "CLOCD",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.819
+    },
+    {
+      "path": "./data_seq/GOOD/anna_1.npz",
+      "word": "GOOD",
+      "signer": "anna",
+      "pred": "CLOCOD",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.962
+    },
+    {
+      "path": "./data_seq/GOOD/anna_2.npz",
+      "word": "GOOD",
+      "signer": "anna",
+      "pred": "LOOD",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.722
+    },
+    {
+      "path": "./data_seq/GYM/anna_0.npz",
+      "word": "GYM",
+      "signer": "anna",
+      "pred": "LYM",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.877
+    },
+    {
+      "path": "./data_seq/GYM/anna_1.npz",
+      "word": "GYM",
+      "signer": "anna",
+      "pred": "LYM",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 4.114
+    },
+    {
+      "path": "./data_seq/GYM/anna_2.npz",
+      "word": "GYM",
+      "signer": "anna",
+      "pred": "LYM",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 4.035
+    },
+    {
+      "path": "./data_seq/HELLO/anna_0.npz",
+      "word": "HELLO",
+      "signer": "anna",
+      "pred": "CHELLOYO",
+      "secs": 4.133,
+      "frames": 63,
+      "ms": 4.539
+    },
+    {
+      "path": "./data_seq/HELLO/anna_1.npz",
+      "word": "HELLO",
+      "signer": "anna",
+      "pred": "CHHELLO",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.05
+    },
+    {
+      "path": "./data_seq/HELLO/anna_2.npz",
+      "word": "HELLO",
+      "signer": "anna",
+      "pred": "CHHELLO",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.261
+    },
+    {
+      "path": "./data_seq/HI/anna_0.npz",
+      "word": "HI",
+      "signer": "anna",
+      "pred": "BHIXWE",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.999
+    },
+    {
+      "path": "./data_seq/HI/anna_1.npz",
+      "word": "HI",
+      "signer": "anna",
+      "pred": "THI",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.239
+    },
+    {
+      "path": "./data_seq/HI/anna_2.npz",
+      "word": "HI",
+      "signer": "anna",
+      "pred": "HIU",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 2.904
+    },
+    {
+      "path": "./data_seq/JAZZ/anna_0.npz",
+      "word": "JAZZ",
+      "signer": "anna",
+      "pred": "IAZZZZUA",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.055
+    },
+    {
+      "path": "./data_seq/JAZZ/anna_1.npz",
+      "word": "JAZZ",
+      "signer": "anna",
+      "pred": "AZZTZZU",
+      "secs": 6.467,
+      "frames": 98,
+      "ms": 6.82
+    },
+    {
+      "path": "./data_seq/JAZZ/anna_2.npz",
+      "word": "JAZZ",
+      "signer": "anna",
+      "pred": "IAZZZU",
+      "secs": 6.267,
+      "frames": 95,
+      "ms": 6.403
+    },
+    {
+      "path": "./data_seq/JOB/anna_0.npz",
+      "word": "JOB",
+      "signer": "anna",
+      "pred": "JIJOB",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 3.985
+    },
+    {
+      "path": "./data_seq/JOB/anna_1.npz",
+      "word": "JOB",
+      "signer": "anna",
+      "pred": "BIJOB",
+      "secs": 4.133,
+      "frames": 63,
+      "ms": 4.332
+    },
+    {
+      "path": "./data_seq/JOB/anna_2.npz",
+      "word": "JOB",
+      "signer": "anna",
+      "pred": "BIJOB",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 3.772
+    },
+    {
+      "path": "./data_seq/JUICE/anna_0.npz",
+      "word": "JUICE",
+      "signer": "anna",
+      "pred": "JIJUICE",
+      "secs": 5.133,
+      "frames": 78,
+      "ms": 5.382
+    },
+    {
+      "path": "./data_seq/JUICE/anna_1.npz",
+      "word": "JUICE",
+      "signer": "anna",
+      "pred": "IUICE",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 6.082
+    },
+    {
+      "path": "./data_seq/JUICE/anna_2.npz",
+      "word": "JUICE",
+      "signer": "anna",
+      "pred": "IRICE",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 6.619
+    },
+    {
+      "path": "./data_seq/JUMP/anna_0.npz",
+      "word": "JUMP",
+      "signer": "anna",
+      "pred": "CORMPQ",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 6.452
+    },
+    {
+      "path": "./data_seq/JUMP/anna_1.npz",
+      "word": "JUMP",
+      "signer": "anna",
+      "pred": "IUMP",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 5.103
+    },
+    {
+      "path": "./data_seq/JUMP/anna_2.npz",
+      "word": "JUMP",
+      "signer": "anna",
+      "pred": "RUMP",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.893
+    },
+    {
+      "path": "./data_seq/KEY/anna_0.npz",
+      "word": "KEY",
+      "signer": "anna",
+      "pred": "EY",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.43
+    },
+    {
+      "path": "./data_seq/KEY/anna_1.npz",
+      "word": "KEY",
+      "signer": "anna",
+      "pred": "KEY",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.662
+    },
+    {
+      "path": "./data_seq/KEY/anna_2.npz",
+      "word": "KEY",
+      "signer": "anna",
+      "pred": "EY",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.454
+    },
+    {
+      "path": "./data_seq/LETTER/anna_0.npz",
+      "word": "LETTER",
+      "signer": "anna",
+      "pred": "LETER",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.412
+    },
+    {
+      "path": "./data_seq/LETTER/anna_1.npz",
+      "word": "LETTER",
+      "signer": "anna",
+      "pred": "LLETTER",
+      "secs": 6.2,
+      "frames": 94,
+      "ms": 6.539
+    },
+    {
+      "path": "./data_seq/LETTER/anna_2.npz",
+      "word": "LETTER",
+      "signer": "anna",
+      "pred": "LETTER",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 7.162
+    },
+    {
+      "path": "./data_seq/LOVE/anna_0.npz",
+      "word": "LOVE",
+      "signer": "anna",
+      "pred": "LOVE",
+      "secs": 3.8,
+      "frames": 58,
+      "ms": 3.764
+    },
+    {
+      "path": "./data_seq/LOVE/anna_1.npz",
+      "word": "LOVE",
+      "signer": "anna",
+      "pred": "LOVE",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 4.349
+    },
+    {
+      "path": "./data_seq/LOVE/anna_2.npz",
+      "word": "LOVE",
+      "signer": "anna",
+      "pred": "LOVE",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 3.76
+    },
+    {
+      "path": "./data_seq/MILK/anna_0.npz",
+      "word": "MILK",
+      "signer": "anna",
+      "pred": "MILK",
+      "secs": 4.267,
+      "frames": 65,
+      "ms": 4.62
+    },
+    {
+      "path": "./data_seq/MILK/anna_1.npz",
+      "word": "MILK",
+      "signer": "anna",
+      "pred": "MILK",
+      "secs": 4.067,
+      "frames": 62,
+      "ms": 4.051
+    },
+    {
+      "path": "./data_seq/MILK/anna_2.npz",
+      "word": "MILK",
+      "signer": "anna",
+      "pred": "MILK",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 4.445
+    },
+    {
+      "path": "./data_seq/MY/anna_0.npz",
+      "word": "MY",
+      "signer": "anna",
+      "pred": "MY",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 2.798
+    },
+    {
+      "path": "./data_seq/MY/anna_1.npz",
+      "word": "MY",
+      "signer": "anna",
+      "pred": "BMY",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.938
+    },
+    {
+      "path": "./data_seq/MY/anna_2.npz",
+      "word": "MY",
+      "signer": "anna",
+      "pred": "MY",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.285
+    },
+    {
+      "path": "./data_seq/NAME/anna_0.npz",
+      "word": "NAME",
+      "signer": "anna",
+      "pred": "BNAME",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.394
+    },
+    {
+      "path": "./data_seq/NAME/anna_1.npz",
+      "word": "NAME",
+      "signer": "anna",
+      "pred": "BNAME",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.228
+    },
+    {
+      "path": "./data_seq/NAME/anna_2.npz",
+      "word": "NAME",
+      "signer": "anna",
+      "pred": "BNAME",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.385
+    },
+    {
+      "path": "./data_seq/NO/anna_0.npz",
+      "word": "NO",
+      "signer": "anna",
+      "pred": "BN",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 2.008
+    },
+    {
+      "path": "./data_seq/NO/anna_1.npz",
+      "word": "NO",
+      "signer": "anna",
+      "pred": "BNO",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.397
+    },
+    {
+      "path": "./data_seq/NO/anna_2.npz",
+      "word": "NO",
+      "signer": "anna",
+      "pred": "B",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.545
+    },
+    {
+      "path": "./data_seq/PIZZA/anna_0.npz",
+      "word": "PIZZA",
+      "signer": "anna",
+      "pred": "PIZZZA",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 5.785
+    },
+    {
+      "path": "./data_seq/PIZZA/anna_1.npz",
+      "word": "PIZZA",
+      "signer": "anna",
+      "pred": "PIZZA",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.855
+    },
+    {
+      "path": "./data_seq/PIZZA/anna_2.npz",
+      "word": "PIZZA",
+      "signer": "anna",
+      "pred": "PIZZEIA",
+      "secs": 6.2,
+      "frames": 94,
+      "ms": 6.487
+    },
+    {
+      "path": "./data_seq/PLEASE/anna_0.npz",
+      "word": "PLEASE",
+      "signer": "anna",
+      "pred": "CPPLEASE",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.331
+    },
+    {
+      "path": "./data_seq/PLEASE/anna_1.npz",
+      "word": "PLEASE",
+      "signer": "anna",
+      "pred": "BPLEASE",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 5.828
+    },
+    {
+      "path": "./data_seq/PLEASE/anna_2.npz",
+      "word": "PLEASE",
+      "signer": "anna",
+      "pred": "BPPLEASE",
+      "secs": 5.6,
+      "frames": 85,
+      "ms": 5.623
+    },
+    {
+      "path": "./data_seq/QUEEN/anna_0.npz",
+      "word": "QUEEN",
+      "signer": "anna",
+      "pred": "CLQUEEN",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 4.833
+    },
+    {
+      "path": "./data_seq/QUEEN/anna_1.npz",
+      "word": "QUEEN",
+      "signer": "anna",
+      "pred": "CQUEEN",
+      "secs": 5.467,
+      "frames": 83,
+      "ms": 6.062
+    },
+    {
+      "path": "./data_seq/QUEEN/anna_2.npz",
+      "word": "QUEEN",
+      "signer": "anna",
+      "pred": "CQUEEN",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.722
+    },
+    {
+      "path": "./data_seq/QUICK/anna_0.npz",
+      "word": "QUICK",
+      "signer": "anna",
+      "pred": "QUICK",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 6.034
+    },
+    {
+      "path": "./data_seq/QUICK/anna_1.npz",
+      "word": "QUICK",
+      "signer": "anna",
+      "pred": "CQUICK",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.756
+    },
+    {
+      "path": "./data_seq/QUICK/anna_2.npz",
+      "word": "QUICK",
+      "signer": "anna",
+      "pred": "CQUICK",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 5.474
+    },
+    {
+      "path": "./data_seq/QUIET/anna_0.npz",
+      "word": "QUIET",
+      "signer": "anna",
+      "pred": "CQUIET",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 5.03
+    },
+    {
+      "path": "./data_seq/QUIET/anna_1.npz",
+      "word": "QUIET",
+      "signer": "anna",
+      "pred": "CQUIET",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 5.156
+    },
+    {
+      "path": "./data_seq/QUIET/anna_2.npz",
+      "word": "QUIET",
+      "signer": "anna",
+      "pred": "CQUIET",
+      "secs": 5.133,
+      "frames": 78,
+      "ms": 5.696
+    },
+    {
+      "path": "./data_seq/QUIZ/anna_0.npz",
+      "word": "QUIZ",
+      "signer": "anna",
+      "pred": "CQUIZ",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 5.45
+    },
+    {
+      "path": "./data_seq/QUIZ/anna_1.npz",
+      "word": "QUIZ",
+      "signer": "anna",
+      "pred": "CQUIZU",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 6.075
+    },
+    {
+      "path": "./data_seq/QUIZ/anna_2.npz",
+      "word": "QUIZ",
+      "signer": "anna",
+      "pred": "CQUIZZ",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.931
+    },
+    {
+      "path": "./data_seq/SCHOOL/anna_0.npz",
+      "word": "SCHOOL",
+      "signer": "anna",
+      "pred": "SCHOL",
+      "secs": 6.267,
+      "frames": 95,
+      "ms": 6.85
+    },
+    {
+      "path": "./data_seq/SCHOOL/anna_1.npz",
+      "word": "SCHOOL",
+      "signer": "anna",
+      "pred": "SCHOOL",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.237
+    },
+    {
+      "path": "./data_seq/SCHOOL/anna_2.npz",
+      "word": "SCHOOL",
+      "signer": "anna",
+      "pred": "CSCHOOL",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 5.489
+    },
+    {
+      "path": "./data_seq/SIX/anna_0.npz",
+      "word": "SIX",
+      "signer": "anna",
+      "pred": "ESIX",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.177
+    },
+    {
+      "path": "./data_seq/SIX/anna_1.npz",
+      "word": "SIX",
+      "signer": "anna",
+      "pred": "ESIX",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 2.908
+    },
+    {
+      "path": "./data_seq/SIX/anna_2.npz",
+      "word": "SIX",
+      "signer": "anna",
+      "pred": "SIX",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 2.99
+    },
+    {
+      "path": "./data_seq/SORRY/anna_0.npz",
+      "word": "SORRY",
+      "signer": "anna",
+      "pred": "BSORY",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.682
+    },
+    {
+      "path": "./data_seq/SORRY/anna_1.npz",
+      "word": "SORRY",
+      "signer": "anna",
+      "pred": "CSERY",
+      "secs": 4.2,
+      "frames": 64,
+      "ms": 4.538
+    },
+    {
+      "path": "./data_seq/SORRY/anna_2.npz",
+      "word": "SORRY",
+      "signer": "anna",
+      "pred": "BSORRY",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 5.121
+    },
+    {
+      "path": "./data_seq/SQUARE/anna_0.npz",
+      "word": "SQUARE",
+      "signer": "anna",
+      "pred": "SPARE",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 5.599
+    },
+    {
+      "path": "./data_seq/SQUARE/anna_1.npz",
+      "word": "SQUARE",
+      "signer": "anna",
+      "pred": "CSQUARE",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.167
+    },
+    {
+      "path": "./data_seq/SQUARE/anna_2.npz",
+      "word": "SQUARE",
+      "signer": "anna",
+      "pred": "CSQUARE",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.437
+    },
+    {
+      "path": "./data_seq/TAXI/anna_0.npz",
+      "word": "TAXI",
+      "signer": "anna",
+      "pred": "CTAXI",
+      "secs": 4.2,
+      "frames": 64,
+      "ms": 4.785
+    },
+    {
+      "path": "./data_seq/TAXI/anna_1.npz",
+      "word": "TAXI",
+      "signer": "anna",
+      "pred": "CTAXI",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 5.216
+    },
+    {
+      "path": "./data_seq/TAXI/anna_2.npz",
+      "word": "TAXI",
+      "signer": "anna",
+      "pred": "CTAXI",
+      "secs": 4.333,
+      "frames": 66,
+      "ms": 4.468
+    },
+    {
+      "path": "./data_seq/THANKS/anna_0.npz",
+      "word": "THANKS",
+      "signer": "anna",
+      "pred": "THANK",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 5.783
+    },
+    {
+      "path": "./data_seq/THANKS/anna_1.npz",
+      "word": "THANKS",
+      "signer": "anna",
+      "pred": "BTHANKS",
+      "secs": 5.6,
+      "frames": 85,
+      "ms": 6.147
+    },
+    {
+      "path": "./data_seq/THANKS/anna_2.npz",
+      "word": "THANKS",
+      "signer": "anna",
+      "pred": "BTHANK",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 6.093
+    },
+    {
+      "path": "./data_seq/VAN/anna_0.npz",
+      "word": "VAN",
+      "signer": "anna",
+      "pred": "AN",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.377
+    },
+    {
+      "path": "./data_seq/VAN/anna_1.npz",
+      "word": "VAN",
+      "signer": "anna",
+      "pred": "AN",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.491
+    },
+    {
+      "path": "./data_seq/VAN/anna_2.npz",
+      "word": "VAN",
+      "signer": "anna",
+      "pred": "AN",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.502
+    },
+    {
+      "path": "./data_seq/VIDEO/anna_0.npz",
+      "word": "VIDEO",
+      "signer": "anna",
+      "pred": "IDEO",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 5.456
+    },
+    {
+      "path": "./data_seq/VIDEO/anna_1.npz",
+      "word": "VIDEO",
+      "signer": "anna",
+      "pred": "IDEO",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 5.444
+    },
+    {
+      "path": "./data_seq/VIDEO/anna_2.npz",
+      "word": "VIDEO",
+      "signer": "anna",
+      "pred": "IDEO",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 5.136
+    },
+    {
+      "path": "./data_seq/VOW/anna_0.npz",
+      "word": "VOW",
+      "signer": "anna",
+      "pred": "OW",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.481
+    },
+    {
+      "path": "./data_seq/VOW/anna_1.npz",
+      "word": "VOW",
+      "signer": "anna",
+      "pred": "OW",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.476
+    },
+    {
+      "path": "./data_seq/VOW/anna_2.npz",
+      "word": "VOW",
+      "signer": "anna",
+      "pred": "OW",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.991
+    },
+    {
+      "path": "./data_seq/WALK/anna_0.npz",
+      "word": "WALK",
+      "signer": "anna",
+      "pred": "ALK",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 4.5
+    },
+    {
+      "path": "./data_seq/WALK/anna_1.npz",
+      "word": "WALK",
+      "signer": "anna",
+      "pred": "WALK",
+      "secs": 3.6,
+      "frames": 55,
+      "ms": 3.999
+    },
+    {
+      "path": "./data_seq/WALK/anna_2.npz",
+      "word": "WALK",
+      "signer": "anna",
+      "pred": "WALK",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 4.031
+    },
+    {
+      "path": "./data_seq/WATER/anna_0.npz",
+      "word": "WATER",
+      "signer": "anna",
+      "pred": "CATER",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.459
+    },
+    {
+      "path": "./data_seq/WATER/anna_1.npz",
+      "word": "WATER",
+      "signer": "anna",
+      "pred": "BATER",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.129
+    },
+    {
+      "path": "./data_seq/WATER/anna_2.npz",
+      "word": "WATER",
+      "signer": "anna",
+      "pred": "BATER",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 6.205
+    },
+    {
+      "path": "./data_seq/WAVE/anna_0.npz",
+      "word": "WAVE",
+      "signer": "anna",
+      "pred": "WAVE",
+      "secs": 3.8,
+      "frames": 58,
+      "ms": 4.471
+    },
+    {
+      "path": "./data_seq/WAVE/anna_1.npz",
+      "word": "WAVE",
+      "signer": "anna",
+      "pred": "BAVE",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 4.37
+    },
+    {
+      "path": "./data_seq/WAVE/anna_2.npz",
+      "word": "WAVE",
+      "signer": "anna",
+      "pred": "WAVE",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 4.271
+    },
+    {
+      "path": "./data_seq/WEB/anna_0.npz",
+      "word": "WEB",
+      "signer": "anna",
+      "pred": "CEB",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.171
+    },
+    {
+      "path": "./data_seq/WEB/anna_1.npz",
+      "word": "WEB",
+      "signer": "anna",
+      "pred": "EB",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.529
+    },
+    {
+      "path": "./data_seq/WEB/anna_2.npz",
+      "word": "WEB",
+      "signer": "anna",
+      "pred": "CEB",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.415
+    },
+    {
+      "path": "./data_seq/WEEKEND/anna_0.npz",
+      "word": "WEEKEND",
+      "signer": "anna",
+      "pred": "CEKEND",
+      "secs": 7.133,
+      "frames": 108,
+      "ms": 7.482
+    },
+    {
+      "path": "./data_seq/WEEKEND/anna_1.npz",
+      "word": "WEEKEND",
+      "signer": "anna",
+      "pred": "WEKENMCD",
+      "secs": 8.867,
+      "frames": 134,
+      "ms": 8.935
+    },
+    {
+      "path": "./data_seq/WEEKEND/anna_2.npz",
+      "word": "WEEKEND",
+      "signer": "anna",
+      "pred": "CEKEND",
+      "secs": 8.333,
+      "frames": 126,
+      "ms": 8.959
+    },
+    {
+      "path": "./data_seq/YES/anna_0.npz",
+      "word": "YES",
+      "signer": "anna",
+      "pred": "BYE",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.595
+    },
+    {
+      "path": "./data_seq/YES/anna_1.npz",
+      "word": "YES",
+      "signer": "anna",
+      "pred": "BYE",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.641
+    },
+    {
+      "path": "./data_seq/YES/anna_2.npz",
+      "word": "YES",
+      "signer": "anna",
+      "pred": "BYE",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.996
+    },
+    {
+      "path": "./data_seq/ZERO/anna_0.npz",
+      "word": "ZERO",
+      "signer": "anna",
+      "pred": "CTZZERO",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 4.864
+    },
+    {
+      "path": "./data_seq/ZERO/anna_1.npz",
+      "word": "ZERO",
+      "signer": "anna",
+      "pred": "CTZTZZEROO",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 4.831
+    },
+    {
+      "path": "./data_seq/ZERO/anna_2.npz",
+      "word": "ZERO",
+      "signer": "anna",
+      "pred": "ZZERO",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 5.07
+    },
+    {
+      "path": "./data_seq/ZOO/anna_0.npz",
+      "word": "ZOO",
+      "signer": "anna",
+      "pred": "ZZO",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.445
+    },
+    {
+      "path": "./data_seq/ZOO/anna_1.npz",
+      "word": "ZOO",
+      "signer": "anna",
+      "pred": "ZZZOO",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.851
+    },
+    {
+      "path": "./data_seq/ZOO/anna_2.npz",
+      "word": "ZOO",
+      "signer": "anna",
+      "pred": "ZO",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.218
+    },
+    {
+      "path": "./data_seq/APPLE/saaya_0.npz",
+      "word": "APPLE",
+      "signer": "saaya",
+      "pred": "ATPTGZLE",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 5.503
+    },
+    {
+      "path": "./data_seq/APPLE/saaya_1.npz",
+      "word": "APPLE",
+      "signer": "saaya",
+      "pred": "AGPGPGLE",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 5.245
+    },
+    {
+      "path": "./data_seq/APPLE/saaya_2.npz",
+      "word": "APPLE",
+      "signer": "saaya",
+      "pred": "APLE",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 5.427
+    },
+    {
+      "path": "./data_seq/BALL/saaya_0.npz",
+      "word": "BALL",
+      "signer": "saaya",
+      "pred": "BAL",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.995
+    },
+    {
+      "path": "./data_seq/BALL/saaya_1.npz",
+      "word": "BALL",
+      "signer": "saaya",
+      "pred": "BAL",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.383
+    },
+    {
+      "path": "./data_seq/BALL/saaya_2.npz",
+      "word": "BALL",
+      "signer": "saaya",
+      "pred": "BAL",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.896
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/saaya_0.npz",
+      "word": "BIRTHDAY",
+      "signer": "saaya",
+      "pred": "BIUKTHDAY",
+      "secs": 9.067,
+      "frames": 137,
+      "ms": 9.577
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/saaya_1.npz",
+      "word": "BIRTHDAY",
+      "signer": "saaya",
+      "pred": "BITHDAY",
+      "secs": 8.933,
+      "frames": 135,
+      "ms": 9.514
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/saaya_2.npz",
+      "word": "BIRTHDAY",
+      "signer": "saaya",
+      "pred": "BIUKTHDAY",
+      "secs": 9.267,
+      "frames": 140,
+      "ms": 10.168
+    },
+    {
+      "path": "./data_seq/BOOK/saaya_0.npz",
+      "word": "BOOK",
+      "signer": "saaya",
+      "pred": "BK",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 4.229
+    },
+    {
+      "path": "./data_seq/BOOK/saaya_1.npz",
+      "word": "BOOK",
+      "signer": "saaya",
+      "pred": "BOK",
+      "secs": 4.333,
+      "frames": 66,
+      "ms": 5.14
+    },
+    {
+      "path": "./data_seq/BOOK/saaya_2.npz",
+      "word": "BOOK",
+      "signer": "saaya",
+      "pred": "BOK",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 4.468
+    },
+    {
+      "path": "./data_seq/BOX/saaya_0.npz",
+      "word": "BOX",
+      "signer": "saaya",
+      "pred": "BOX",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.159
+    },
+    {
+      "path": "./data_seq/BOX/saaya_1.npz",
+      "word": "BOX",
+      "signer": "saaya",
+      "pred": "OX",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.933
+    },
+    {
+      "path": "./data_seq/BOX/saaya_2.npz",
+      "word": "BOX",
+      "signer": "saaya",
+      "pred": "BOX",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 4.035
+    },
+    {
+      "path": "./data_seq/CAT/saaya_0.npz",
+      "word": "CAT",
+      "signer": "saaya",
+      "pred": "CAT",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 4.12
+    },
+    {
+      "path": "./data_seq/CAT/saaya_1.npz",
+      "word": "CAT",
+      "signer": "saaya",
+      "pred": "CAT",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.472
+    },
+    {
+      "path": "./data_seq/CAT/saaya_2.npz",
+      "word": "CAT",
+      "signer": "saaya",
+      "pred": "CAT",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.579
+    },
+    {
+      "path": "./data_seq/COFFEE/saaya_0.npz",
+      "word": "COFFEE",
+      "signer": "saaya",
+      "pred": "COFOE",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 5.649
+    },
+    {
+      "path": "./data_seq/COFFEE/saaya_1.npz",
+      "word": "COFFEE",
+      "signer": "saaya",
+      "pred": "COFFEE",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.306
+    },
+    {
+      "path": "./data_seq/COFFEE/saaya_2.npz",
+      "word": "COFFEE",
+      "signer": "saaya",
+      "pred": "COFFEE",
+      "secs": 6.267,
+      "frames": 95,
+      "ms": 6.307
+    },
+    {
+      "path": "./data_seq/DAD/saaya_0.npz",
+      "word": "DAD",
+      "signer": "saaya",
+      "pred": "DAD",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.717
+    },
+    {
+      "path": "./data_seq/DAD/saaya_1.npz",
+      "word": "DAD",
+      "signer": "saaya",
+      "pred": "DAD",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 4.093
+    },
+    {
+      "path": "./data_seq/DAD/saaya_2.npz",
+      "word": "DAD",
+      "signer": "saaya",
+      "pred": "DAD",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.859
+    },
+    {
+      "path": "./data_seq/DOG/saaya_0.npz",
+      "word": "DOG",
+      "signer": "saaya",
+      "pred": "DOG",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.776
+    },
+    {
+      "path": "./data_seq/DOG/saaya_1.npz",
+      "word": "DOG",
+      "signer": "saaya",
+      "pred": "DOG",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.219
+    },
+    {
+      "path": "./data_seq/DOG/saaya_2.npz",
+      "word": "DOG",
+      "signer": "saaya",
+      "pred": "DOG",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.055
+    },
+    {
+      "path": "./data_seq/EGG/saaya_0.npz",
+      "word": "EGG",
+      "signer": "saaya",
+      "pred": "EG",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.101
+    },
+    {
+      "path": "./data_seq/EGG/saaya_1.npz",
+      "word": "EGG",
+      "signer": "saaya",
+      "pred": "EG",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.873
+    },
+    {
+      "path": "./data_seq/EGG/saaya_2.npz",
+      "word": "EGG",
+      "signer": "saaya",
+      "pred": "EG",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 2.827
+    },
+    {
+      "path": "./data_seq/ENJOY/saaya_0.npz",
+      "word": "ENJOY",
+      "signer": "saaya",
+      "pred": "ENJOY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.517
+    },
+    {
+      "path": "./data_seq/ENJOY/saaya_1.npz",
+      "word": "ENJOY",
+      "signer": "saaya",
+      "pred": "ENJOY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.527
+    },
+    {
+      "path": "./data_seq/ENJOY/saaya_2.npz",
+      "word": "ENJOY",
+      "signer": "saaya",
+      "pred": "ENJY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.455
+    },
+    {
+      "path": "./data_seq/EXTRA/saaya_0.npz",
+      "word": "EXTRA",
+      "signer": "saaya",
+      "pred": "EXTRA",
+      "secs": 5.133,
+      "frames": 78,
+      "ms": 5.356
+    },
+    {
+      "path": "./data_seq/EXTRA/saaya_1.npz",
+      "word": "EXTRA",
+      "signer": "saaya",
+      "pred": "EXTRA",
+      "secs": 6.867,
+      "frames": 104,
+      "ms": 7.239
+    },
+    {
+      "path": "./data_seq/EXTRA/saaya_2.npz",
+      "word": "EXTRA",
+      "signer": "saaya",
+      "pred": "EXTRA",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.728
+    },
+    {
+      "path": "./data_seq/FAMILY/saaya_0.npz",
+      "word": "FAMILY",
+      "signer": "saaya",
+      "pred": "FAMILY",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.217
+    },
+    {
+      "path": "./data_seq/FAMILY/saaya_1.npz",
+      "word": "FAMILY",
+      "signer": "saaya",
+      "pred": "FAMDILY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 6.053
+    },
+    {
+      "path": "./data_seq/FAMILY/saaya_2.npz",
+      "word": "FAMILY",
+      "signer": "saaya",
+      "pred": "FAMILY",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.677
+    },
+    {
+      "path": "./data_seq/FOX/saaya_0.npz",
+      "word": "FOX",
+      "signer": "saaya",
+      "pred": "FOX",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 4.395
+    },
+    {
+      "path": "./data_seq/FOX/saaya_1.npz",
+      "word": "FOX",
+      "signer": "saaya",
+      "pred": "FOX",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.161
+    },
+    {
+      "path": "./data_seq/FOX/saaya_2.npz",
+      "word": "FOX",
+      "signer": "saaya",
+      "pred": "FOD",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.803
+    },
+    {
+      "path": "./data_seq/FRIEND/saaya_0.npz",
+      "word": "FRIEND",
+      "signer": "saaya",
+      "pred": "FUIEND",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 7.333
+    },
+    {
+      "path": "./data_seq/FRIEND/saaya_1.npz",
+      "word": "FRIEND",
+      "signer": "saaya",
+      "pred": "FRIEND",
+      "secs": 5.467,
+      "frames": 83,
+      "ms": 5.927
+    },
+    {
+      "path": "./data_seq/FRIEND/saaya_2.npz",
+      "word": "FRIEND",
+      "signer": "saaya",
+      "pred": "FUIEND",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 7.188
+    },
+    {
+      "path": "./data_seq/FUZZY/saaya_0.npz",
+      "word": "FUZZY",
+      "signer": "saaya",
+      "pred": "FUZY",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.355
+    },
+    {
+      "path": "./data_seq/FUZZY/saaya_1.npz",
+      "word": "FUZZY",
+      "signer": "saaya",
+      "pred": "FUZZY",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.944
+    },
+    {
+      "path": "./data_seq/FUZZY/saaya_2.npz",
+      "word": "FUZZY",
+      "signer": "saaya",
+      "pred": "FUZZY",
+      "secs": 6.467,
+      "frames": 98,
+      "ms": 6.894
+    },
+    {
+      "path": "./data_seq/GIFT/saaya_0.npz",
+      "word": "GIFT",
+      "signer": "saaya",
+      "pred": "GIFT",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.975
+    },
+    {
+      "path": "./data_seq/GIFT/saaya_1.npz",
+      "word": "GIFT",
+      "signer": "saaya",
+      "pred": "GIFT",
+      "secs": 4.533,
+      "frames": 69,
+      "ms": 4.976
+    },
+    {
+      "path": "./data_seq/GIFT/saaya_2.npz",
+      "word": "GIFT",
+      "signer": "saaya",
+      "pred": "GIFT",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 5.082
+    },
+    {
+      "path": "./data_seq/GOOD/saaya_0.npz",
+      "word": "GOOD",
+      "signer": "saaya",
+      "pred": "GOOD",
+      "secs": 3.6,
+      "frames": 55,
+      "ms": 3.954
+    },
+    {
+      "path": "./data_seq/GOOD/saaya_1.npz",
+      "word": "GOOD",
+      "signer": "saaya",
+      "pred": "GOD",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.516
+    },
+    {
+      "path": "./data_seq/GOOD/saaya_2.npz",
+      "word": "GOOD",
+      "signer": "saaya",
+      "pred": "GOD",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.839
+    },
+    {
+      "path": "./data_seq/GYM/saaya_0.npz",
+      "word": "GYM",
+      "signer": "saaya",
+      "pred": "GYM",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.716
+    },
+    {
+      "path": "./data_seq/GYM/saaya_1.npz",
+      "word": "GYM",
+      "signer": "saaya",
+      "pred": "GYM",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.608
+    },
+    {
+      "path": "./data_seq/GYM/saaya_2.npz",
+      "word": "GYM",
+      "signer": "saaya",
+      "pred": "GYM",
+      "secs": 3.6,
+      "frames": 55,
+      "ms": 3.917
+    },
+    {
+      "path": "./data_seq/HELLO/saaya_0.npz",
+      "word": "HELLO",
+      "signer": "saaya",
+      "pred": "HELO",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 5.199
+    },
+    {
+      "path": "./data_seq/HELLO/saaya_1.npz",
+      "word": "HELLO",
+      "signer": "saaya",
+      "pred": "HELLO",
+      "secs": 4.733,
+      "frames": 72,
+      "ms": 4.822
+    },
+    {
+      "path": "./data_seq/HELLO/saaya_2.npz",
+      "word": "HELLO",
+      "signer": "saaya",
+      "pred": "HELLO",
+      "secs": 5.133,
+      "frames": 78,
+      "ms": 5.504
+    },
+    {
+      "path": "./data_seq/HI/saaya_0.npz",
+      "word": "HI",
+      "signer": "saaya",
+      "pred": "HI",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 4.89
+    },
+    {
+      "path": "./data_seq/HI/saaya_1.npz",
+      "word": "HI",
+      "signer": "saaya",
+      "pred": "HI",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.497
+    },
+    {
+      "path": "./data_seq/HI/saaya_2.npz",
+      "word": "HI",
+      "signer": "saaya",
+      "pred": "HI",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.794
+    },
+    {
+      "path": "./data_seq/JAZZ/saaya_0.npz",
+      "word": "JAZZ",
+      "signer": "saaya",
+      "pred": "JAZZ",
+      "secs": 4.133,
+      "frames": 63,
+      "ms": 4.397
+    },
+    {
+      "path": "./data_seq/JAZZ/saaya_1.npz",
+      "word": "JAZZ",
+      "signer": "saaya",
+      "pred": "JAZZ",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 4.951
+    },
+    {
+      "path": "./data_seq/JAZZ/saaya_2.npz",
+      "word": "JAZZ",
+      "signer": "saaya",
+      "pred": "JAZZ",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 5.008
+    },
+    {
+      "path": "./data_seq/JOB/saaya_0.npz",
+      "word": "JOB",
+      "signer": "saaya",
+      "pred": "JOB",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.666
+    },
+    {
+      "path": "./data_seq/JOB/saaya_1.npz",
+      "word": "JOB",
+      "signer": "saaya",
+      "pred": "JOB",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.383
+    },
+    {
+      "path": "./data_seq/JOB/saaya_2.npz",
+      "word": "JOB",
+      "signer": "saaya",
+      "pred": "JOB",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.725
+    },
+    {
+      "path": "./data_seq/JUICE/saaya_0.npz",
+      "word": "JUICE",
+      "signer": "saaya",
+      "pred": "JUICE",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.964
+    },
+    {
+      "path": "./data_seq/JUICE/saaya_1.npz",
+      "word": "JUICE",
+      "signer": "saaya",
+      "pred": "JUICE",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 5.437
+    },
+    {
+      "path": "./data_seq/JUICE/saaya_2.npz",
+      "word": "JUICE",
+      "signer": "saaya",
+      "pred": "JUICEE",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 5.389
+    },
+    {
+      "path": "./data_seq/JUMP/saaya_0.npz",
+      "word": "JUMP",
+      "signer": "saaya",
+      "pred": "JUMP",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 5.406
+    },
+    {
+      "path": "./data_seq/JUMP/saaya_1.npz",
+      "word": "JUMP",
+      "signer": "saaya",
+      "pred": "JUEP",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.869
+    },
+    {
+      "path": "./data_seq/JUMP/saaya_2.npz",
+      "word": "JUMP",
+      "signer": "saaya",
+      "pred": "JUMP",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 5.284
+    },
+    {
+      "path": "./data_seq/KEY/saaya_0.npz",
+      "word": "KEY",
+      "signer": "saaya",
+      "pred": "KEY",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.979
+    },
+    {
+      "path": "./data_seq/KEY/saaya_1.npz",
+      "word": "KEY",
+      "signer": "saaya",
+      "pred": "KEY",
+      "secs": 2.267,
+      "frames": 35,
+      "ms": 2.743
+    },
+    {
+      "path": "./data_seq/KEY/saaya_2.npz",
+      "word": "KEY",
+      "signer": "saaya",
+      "pred": "KEY",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.806
+    },
+    {
+      "path": "./data_seq/LETTER/saaya_0.npz",
+      "word": "LETTER",
+      "signer": "saaya",
+      "pred": "LETER",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 7.185
+    },
+    {
+      "path": "./data_seq/LETTER/saaya_1.npz",
+      "word": "LETTER",
+      "signer": "saaya",
+      "pred": "LEER",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 6.755
+    },
+    {
+      "path": "./data_seq/LETTER/saaya_2.npz",
+      "word": "LETTER",
+      "signer": "saaya",
+      "pred": "LETER",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 7.316
+    },
+    {
+      "path": "./data_seq/LOVE/saaya_0.npz",
+      "word": "LOVE",
+      "signer": "saaya",
+      "pred": "LOVE",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.771
+    },
+    {
+      "path": "./data_seq/LOVE/saaya_1.npz",
+      "word": "LOVE",
+      "signer": "saaya",
+      "pred": "LOVE",
+      "secs": 4.067,
+      "frames": 62,
+      "ms": 4.518
+    },
+    {
+      "path": "./data_seq/LOVE/saaya_2.npz",
+      "word": "LOVE",
+      "signer": "saaya",
+      "pred": "LOVE",
+      "secs": 3.8,
+      "frames": 58,
+      "ms": 4.23
+    },
+    {
+      "path": "./data_seq/MILK/saaya_0.npz",
+      "word": "MILK",
+      "signer": "saaya",
+      "pred": "MILK",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 4.264
+    },
+    {
+      "path": "./data_seq/MILK/saaya_1.npz",
+      "word": "MILK",
+      "signer": "saaya",
+      "pred": "MILK",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.861
+    },
+    {
+      "path": "./data_seq/MILK/saaya_2.npz",
+      "word": "MILK",
+      "signer": "saaya",
+      "pred": "MILK",
+      "secs": 4.067,
+      "frames": 62,
+      "ms": 4.507
+    },
+    {
+      "path": "./data_seq/MY/saaya_0.npz",
+      "word": "MY",
+      "signer": "saaya",
+      "pred": "MY",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 3.138
+    },
+    {
+      "path": "./data_seq/MY/saaya_1.npz",
+      "word": "MY",
+      "signer": "saaya",
+      "pred": "MY",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 3.116
+    },
+    {
+      "path": "./data_seq/MY/saaya_2.npz",
+      "word": "MY",
+      "signer": "saaya",
+      "pred": "MY",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.978
+    },
+    {
+      "path": "./data_seq/NAME/saaya_0.npz",
+      "word": "NAME",
+      "signer": "saaya",
+      "pred": "AMEE",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.424
+    },
+    {
+      "path": "./data_seq/NAME/saaya_1.npz",
+      "word": "NAME",
+      "signer": "saaya",
+      "pred": "AME",
+      "secs": 4.733,
+      "frames": 72,
+      "ms": 5.284
+    },
+    {
+      "path": "./data_seq/NAME/saaya_2.npz",
+      "word": "NAME",
+      "signer": "saaya",
+      "pred": "AME",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 5.62
+    },
+    {
+      "path": "./data_seq/NO/saaya_0.npz",
+      "word": "NO",
+      "signer": "saaya",
+      "pred": "O",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.462
+    },
+    {
+      "path": "./data_seq/NO/saaya_1.npz",
+      "word": "NO",
+      "signer": "saaya",
+      "pred": "O",
+      "secs": 1.8,
+      "frames": 28,
+      "ms": 2.209
+    },
+    {
+      "path": "./data_seq/NO/saaya_2.npz",
+      "word": "NO",
+      "signer": "saaya",
+      "pred": "OO",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.705
+    },
+    {
+      "path": "./data_seq/PIZZA/saaya_0.npz",
+      "word": "PIZZA",
+      "signer": "saaya",
+      "pred": "PGIZZA",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.736
+    },
+    {
+      "path": "./data_seq/PIZZA/saaya_1.npz",
+      "word": "PIZZA",
+      "signer": "saaya",
+      "pred": "PIZZA",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 5.329
+    },
+    {
+      "path": "./data_seq/PIZZA/saaya_2.npz",
+      "word": "PIZZA",
+      "signer": "saaya",
+      "pred": "PIZZA",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 6.17
+    },
+    {
+      "path": "./data_seq/PLEASE/saaya_0.npz",
+      "word": "PLEASE",
+      "signer": "saaya",
+      "pred": "GLEASE",
+      "secs": 6.867,
+      "frames": 104,
+      "ms": 7.404
+    },
+    {
+      "path": "./data_seq/PLEASE/saaya_1.npz",
+      "word": "PLEASE",
+      "signer": "saaya",
+      "pred": "GLEASE",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 6.545
+    },
+    {
+      "path": "./data_seq/PLEASE/saaya_2.npz",
+      "word": "PLEASE",
+      "signer": "saaya",
+      "pred": "PLEASE",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.421
+    },
+    {
+      "path": "./data_seq/QUEEN/saaya_0.npz",
+      "word": "QUEEN",
+      "signer": "saaya",
+      "pred": "QQUEN",
+      "secs": 5.467,
+      "frames": 83,
+      "ms": 6.026
+    },
+    {
+      "path": "./data_seq/QUEEN/saaya_1.npz",
+      "word": "QUEEN",
+      "signer": "saaya",
+      "pred": "GQUEEN",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 5.473
+    },
+    {
+      "path": "./data_seq/QUEEN/saaya_2.npz",
+      "word": "QUEEN",
+      "signer": "saaya",
+      "pred": "GUEN",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.499
+    },
+    {
+      "path": "./data_seq/QUICK/saaya_0.npz",
+      "word": "QUICK",
+      "signer": "saaya",
+      "pred": "QUICK",
+      "secs": 5.333,
+      "frames": 81,
+      "ms": 6.028
+    },
+    {
+      "path": "./data_seq/QUICK/saaya_1.npz",
+      "word": "QUICK",
+      "signer": "saaya",
+      "pred": "QUICK",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.742
+    },
+    {
+      "path": "./data_seq/QUICK/saaya_2.npz",
+      "word": "QUICK",
+      "signer": "saaya",
+      "pred": "QUICK",
+      "secs": 5.333,
+      "frames": 81,
+      "ms": 5.933
+    },
+    {
+      "path": "./data_seq/QUIET/saaya_0.npz",
+      "word": "QUIET",
+      "signer": "saaya",
+      "pred": "QUIET",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 5.51
+    },
+    {
+      "path": "./data_seq/QUIET/saaya_1.npz",
+      "word": "QUIET",
+      "signer": "saaya",
+      "pred": "QQUIET",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 6.264
+    },
+    {
+      "path": "./data_seq/QUIET/saaya_2.npz",
+      "word": "QUIET",
+      "signer": "saaya",
+      "pred": "QGQUIET",
+      "secs": 6.0,
+      "frames": 91,
+      "ms": 6.561
+    },
+    {
+      "path": "./data_seq/QUIZ/saaya_0.npz",
+      "word": "QUIZ",
+      "signer": "saaya",
+      "pred": "QUIZ",
+      "secs": 4.533,
+      "frames": 69,
+      "ms": 5.102
+    },
+    {
+      "path": "./data_seq/QUIZ/saaya_1.npz",
+      "word": "QUIZ",
+      "signer": "saaya",
+      "pred": "QUIZ",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 5.181
+    },
+    {
+      "path": "./data_seq/QUIZ/saaya_2.npz",
+      "word": "QUIZ",
+      "signer": "saaya",
+      "pred": "QQUIZ",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 5.143
+    },
+    {
+      "path": "./data_seq/SCHOOL/saaya_0.npz",
+      "word": "SCHOOL",
+      "signer": "saaya",
+      "pred": "SCHOOL",
+      "secs": 6.2,
+      "frames": 94,
+      "ms": 6.758
+    },
+    {
+      "path": "./data_seq/SCHOOL/saaya_1.npz",
+      "word": "SCHOOL",
+      "signer": "saaya",
+      "pred": "SCHOOL",
+      "secs": 6.267,
+      "frames": 95,
+      "ms": 6.951
+    },
+    {
+      "path": "./data_seq/SCHOOL/saaya_2.npz",
+      "word": "SCHOOL",
+      "signer": "saaya",
+      "pred": "SCHOOL",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.495
+    },
+    {
+      "path": "./data_seq/SIX/saaya_0.npz",
+      "word": "SIX",
+      "signer": "saaya",
+      "pred": "SIX",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 6.208
+    },
+    {
+      "path": "./data_seq/SIX/saaya_1.npz",
+      "word": "SIX",
+      "signer": "saaya",
+      "pred": "IX",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.711
+    },
+    {
+      "path": "./data_seq/SIX/saaya_2.npz",
+      "word": "SIX",
+      "signer": "saaya",
+      "pred": "IX",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.612
+    },
+    {
+      "path": "./data_seq/SORRY/saaya_0.npz",
+      "word": "SORRY",
+      "signer": "saaya",
+      "pred": "SORRY",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 5.357
+    },
+    {
+      "path": "./data_seq/SORRY/saaya_1.npz",
+      "word": "SORRY",
+      "signer": "saaya",
+      "pred": "ORRY",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.896
+    },
+    {
+      "path": "./data_seq/SORRY/saaya_2.npz",
+      "word": "SORRY",
+      "signer": "saaya",
+      "pred": "ORRY",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.429
+    },
+    {
+      "path": "./data_seq/SQUARE/saaya_0.npz",
+      "word": "SQUARE",
+      "signer": "saaya",
+      "pred": "SQUARE",
+      "secs": 6.4,
+      "frames": 97,
+      "ms": 7.244
+    },
+    {
+      "path": "./data_seq/SQUARE/saaya_1.npz",
+      "word": "SQUARE",
+      "signer": "saaya",
+      "pred": "SQUARE",
+      "secs": 6.333,
+      "frames": 96,
+      "ms": 6.897
+    },
+    {
+      "path": "./data_seq/SQUARE/saaya_2.npz",
+      "word": "SQUARE",
+      "signer": "saaya",
+      "pred": "SQUAE",
+      "secs": 7.467,
+      "frames": 113,
+      "ms": 8.031
+    },
+    {
+      "path": "./data_seq/TAXI/saaya_0.npz",
+      "word": "TAXI",
+      "signer": "saaya",
+      "pred": "TAXI",
+      "secs": 4.533,
+      "frames": 69,
+      "ms": 4.788
+    },
+    {
+      "path": "./data_seq/TAXI/saaya_1.npz",
+      "word": "TAXI",
+      "signer": "saaya",
+      "pred": "TAXI",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.485
+    },
+    {
+      "path": "./data_seq/TAXI/saaya_2.npz",
+      "word": "TAXI",
+      "signer": "saaya",
+      "pred": "TAXI",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.269
+    },
+    {
+      "path": "./data_seq/THANKS/saaya_0.npz",
+      "word": "THANKS",
+      "signer": "saaya",
+      "pred": "THANKS",
+      "secs": 9.2,
+      "frames": 139,
+      "ms": 9.172
+    },
+    {
+      "path": "./data_seq/THANKS/saaya_1.npz",
+      "word": "THANKS",
+      "signer": "saaya",
+      "pred": "THANKS",
+      "secs": 7.867,
+      "frames": 119,
+      "ms": 7.961
+    },
+    {
+      "path": "./data_seq/THANKS/saaya_2.npz",
+      "word": "THANKS",
+      "signer": "saaya",
+      "pred": "THANKS",
+      "secs": 7.733,
+      "frames": 117,
+      "ms": 8.088
+    },
+    {
+      "path": "./data_seq/VAN/saaya_0.npz",
+      "word": "VAN",
+      "signer": "saaya",
+      "pred": "VAN",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.408
+    },
+    {
+      "path": "./data_seq/VAN/saaya_1.npz",
+      "word": "VAN",
+      "signer": "saaya",
+      "pred": "VAN",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 4.325
+    },
+    {
+      "path": "./data_seq/VAN/saaya_2.npz",
+      "word": "VAN",
+      "signer": "saaya",
+      "pred": "VAN",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.995
+    },
+    {
+      "path": "./data_seq/VIDEO/saaya_0.npz",
+      "word": "VIDEO",
+      "signer": "saaya",
+      "pred": "VIDEO",
+      "secs": 6.133,
+      "frames": 93,
+      "ms": 6.219
+    },
+    {
+      "path": "./data_seq/VIDEO/saaya_1.npz",
+      "word": "VIDEO",
+      "signer": "saaya",
+      "pred": "VIDEO",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 4.903
+    },
+    {
+      "path": "./data_seq/VIDEO/saaya_2.npz",
+      "word": "VIDEO",
+      "signer": "saaya",
+      "pred": "VIDEO",
+      "secs": 5.333,
+      "frames": 81,
+      "ms": 5.038
+    },
+    {
+      "path": "./data_seq/VOW/saaya_0.npz",
+      "word": "VOW",
+      "signer": "saaya",
+      "pred": "VOW",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.357
+    },
+    {
+      "path": "./data_seq/VOW/saaya_1.npz",
+      "word": "VOW",
+      "signer": "saaya",
+      "pred": "VOW",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.028
+    },
+    {
+      "path": "./data_seq/VOW/saaya_2.npz",
+      "word": "VOW",
+      "signer": "saaya",
+      "pred": "VOW",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 3.04
+    },
+    {
+      "path": "./data_seq/WALK/saaya_0.npz",
+      "word": "WALK",
+      "signer": "saaya",
+      "pred": "WALK",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 4.101
+    },
+    {
+      "path": "./data_seq/WALK/saaya_1.npz",
+      "word": "WALK",
+      "signer": "saaya",
+      "pred": "WALK",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 5.112
+    },
+    {
+      "path": "./data_seq/WALK/saaya_2.npz",
+      "word": "WALK",
+      "signer": "saaya",
+      "pred": "WALK",
+      "secs": 4.333,
+      "frames": 66,
+      "ms": 4.847
+    },
+    {
+      "path": "./data_seq/WATER/saaya_0.npz",
+      "word": "WATER",
+      "signer": "saaya",
+      "pred": "WAKER",
+      "secs": 7.133,
+      "frames": 108,
+      "ms": 7.708
+    },
+    {
+      "path": "./data_seq/WATER/saaya_1.npz",
+      "word": "WATER",
+      "signer": "saaya",
+      "pred": "WATER",
+      "secs": 7.667,
+      "frames": 116,
+      "ms": 8.305
+    },
+    {
+      "path": "./data_seq/WATER/saaya_2.npz",
+      "word": "WATER",
+      "signer": "saaya",
+      "pred": "WATEK",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 6.179
+    },
+    {
+      "path": "./data_seq/WAVE/saaya_0.npz",
+      "word": "WAVE",
+      "signer": "saaya",
+      "pred": "WAVE",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 4.2
+    },
+    {
+      "path": "./data_seq/WAVE/saaya_1.npz",
+      "word": "WAVE",
+      "signer": "saaya",
+      "pred": "WAVE",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.32
+    },
+    {
+      "path": "./data_seq/WAVE/saaya_2.npz",
+      "word": "WAVE",
+      "signer": "saaya",
+      "pred": "WAVEE",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 5.035
+    },
+    {
+      "path": "./data_seq/WEB/saaya_0.npz",
+      "word": "WEB",
+      "signer": "saaya",
+      "pred": "WEEB",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.496
+    },
+    {
+      "path": "./data_seq/WEB/saaya_1.npz",
+      "word": "WEB",
+      "signer": "saaya",
+      "pred": "WEB",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.149
+    },
+    {
+      "path": "./data_seq/WEB/saaya_2.npz",
+      "word": "WEB",
+      "signer": "saaya",
+      "pred": "WEB",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.242
+    },
+    {
+      "path": "./data_seq/WEEKEND/saaya_0.npz",
+      "word": "WEEKEND",
+      "signer": "saaya",
+      "pred": "WEEKEND",
+      "secs": 7.933,
+      "frames": 120,
+      "ms": 8.348
+    },
+    {
+      "path": "./data_seq/WEEKEND/saaya_1.npz",
+      "word": "WEEKEND",
+      "signer": "saaya",
+      "pred": "WEEKEND",
+      "secs": 7.867,
+      "frames": 119,
+      "ms": 7.973
+    },
+    {
+      "path": "./data_seq/WEEKEND/saaya_2.npz",
+      "word": "WEEKEND",
+      "signer": "saaya",
+      "pred": "WEEKEND",
+      "secs": 6.867,
+      "frames": 104,
+      "ms": 7.375
+    },
+    {
+      "path": "./data_seq/YES/saaya_0.npz",
+      "word": "YES",
+      "signer": "saaya",
+      "pred": "YES",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 4.456
+    },
+    {
+      "path": "./data_seq/YES/saaya_1.npz",
+      "word": "YES",
+      "signer": "saaya",
+      "pred": "YES",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.791
+    },
+    {
+      "path": "./data_seq/YES/saaya_2.npz",
+      "word": "YES",
+      "signer": "saaya",
+      "pred": "YES",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 4.085
+    },
+    {
+      "path": "./data_seq/ZERO/saaya_0.npz",
+      "word": "ZERO",
+      "signer": "saaya",
+      "pred": "ZERO",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 5.172
+    },
+    {
+      "path": "./data_seq/ZERO/saaya_1.npz",
+      "word": "ZERO",
+      "signer": "saaya",
+      "pred": "DEROO",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.597
+    },
+    {
+      "path": "./data_seq/ZERO/saaya_2.npz",
+      "word": "ZERO",
+      "signer": "saaya",
+      "pred": "ZEO",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 5.365
+    },
+    {
+      "path": "./data_seq/ZOO/saaya_0.npz",
+      "word": "ZOO",
+      "signer": "saaya",
+      "pred": "ZOOO",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.512
+    },
+    {
+      "path": "./data_seq/ZOO/saaya_1.npz",
+      "word": "ZOO",
+      "signer": "saaya",
+      "pred": "ZOOO",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.467
+    },
+    {
+      "path": "./data_seq/ZOO/saaya_2.npz",
+      "word": "ZOO",
+      "signer": "saaya",
+      "pred": "ZOO",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.757
+    },
+    {
+      "path": "./data_seq/APPLE/thurushi_0.npz",
+      "word": "APPLE",
+      "signer": "thurushi",
+      "pred": "TPLE",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.762
+    },
+    {
+      "path": "./data_seq/APPLE/thurushi_1.npz",
+      "word": "APPLE",
+      "signer": "thurushi",
+      "pred": "PLE",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.061
+    },
+    {
+      "path": "./data_seq/APPLE/thurushi_2.npz",
+      "word": "APPLE",
+      "signer": "thurushi",
+      "pred": "TPLE",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.537
+    },
+    {
+      "path": "./data_seq/BALL/thurushi_0.npz",
+      "word": "BALL",
+      "signer": "thurushi",
+      "pred": "BAL",
+      "secs": 1.533,
+      "frames": 24,
+      "ms": 1.876
+    },
+    {
+      "path": "./data_seq/BALL/thurushi_1.npz",
+      "word": "BALL",
+      "signer": "thurushi",
+      "pred": "BAL",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.142
+    },
+    {
+      "path": "./data_seq/BALL/thurushi_2.npz",
+      "word": "BALL",
+      "signer": "thurushi",
+      "pred": "BALL",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.6
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/thurushi_0.npz",
+      "word": "BIRTHDAY",
+      "signer": "thurushi",
+      "pred": "BIRTHDY",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 6.81
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/thurushi_1.npz",
+      "word": "BIRTHDAY",
+      "signer": "thurushi",
+      "pred": "BIRTHDAY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.666
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/thurushi_2.npz",
+      "word": "BIRTHDAY",
+      "signer": "thurushi",
+      "pred": "BIRTHDA",
+      "secs": 5.467,
+      "frames": 83,
+      "ms": 5.374
+    },
+    {
+      "path": "./data_seq/BOOK/thurushi_0.npz",
+      "word": "BOOK",
+      "signer": "thurushi",
+      "pred": "BORK",
+      "secs": 2.333,
+      "frames": 36,
+      "ms": 2.417
+    },
+    {
+      "path": "./data_seq/BOOK/thurushi_1.npz",
+      "word": "BOOK",
+      "signer": "thurushi",
+      "pred": "BOK",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.033
+    },
+    {
+      "path": "./data_seq/BOOK/thurushi_2.npz",
+      "word": "BOOK",
+      "signer": "thurushi",
+      "pred": "BOR",
+      "secs": 2.333,
+      "frames": 36,
+      "ms": 2.541
+    },
+    {
+      "path": "./data_seq/BOX/thurushi_0.npz",
+      "word": "BOX",
+      "signer": "thurushi",
+      "pred": "BEX",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.833
+    },
+    {
+      "path": "./data_seq/BOX/thurushi_1.npz",
+      "word": "BOX",
+      "signer": "thurushi",
+      "pred": "BEX",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.298
+    },
+    {
+      "path": "./data_seq/BOX/thurushi_2.npz",
+      "word": "BOX",
+      "signer": "thurushi",
+      "pred": "BE",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.763
+    },
+    {
+      "path": "./data_seq/CAT/thurushi_0.npz",
+      "word": "CAT",
+      "signer": "thurushi",
+      "pred": "CT",
+      "secs": 1.667,
+      "frames": 26,
+      "ms": 1.807
+    },
+    {
+      "path": "./data_seq/CAT/thurushi_1.npz",
+      "word": "CAT",
+      "signer": "thurushi",
+      "pred": "CT",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.301
+    },
+    {
+      "path": "./data_seq/CAT/thurushi_2.npz",
+      "word": "CAT",
+      "signer": "thurushi",
+      "pred": "CT",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.126
+    },
+    {
+      "path": "./data_seq/COFFEE/thurushi_0.npz",
+      "word": "COFFEE",
+      "signer": "thurushi",
+      "pred": "COFFE",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.464
+    },
+    {
+      "path": "./data_seq/COFFEE/thurushi_1.npz",
+      "word": "COFFEE",
+      "signer": "thurushi",
+      "pred": "COFFE",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.296
+    },
+    {
+      "path": "./data_seq/COFFEE/thurushi_2.npz",
+      "word": "COFFEE",
+      "signer": "thurushi",
+      "pred": "COFFE",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.026
+    },
+    {
+      "path": "./data_seq/DAD/thurushi_0.npz",
+      "word": "DAD",
+      "signer": "thurushi",
+      "pred": "DTD",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.33
+    },
+    {
+      "path": "./data_seq/DAD/thurushi_1.npz",
+      "word": "DAD",
+      "signer": "thurushi",
+      "pred": "TOXDAD",
+      "secs": 2.067,
+      "frames": 32,
+      "ms": 2.2
+    },
+    {
+      "path": "./data_seq/DAD/thurushi_2.npz",
+      "word": "DAD",
+      "signer": "thurushi",
+      "pred": "DD",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.522
+    },
+    {
+      "path": "./data_seq/DOG/thurushi_0.npz",
+      "word": "DOG",
+      "signer": "thurushi",
+      "pred": "DEG",
+      "secs": 1.467,
+      "frames": 23,
+      "ms": 1.659
+    },
+    {
+      "path": "./data_seq/DOG/thurushi_1.npz",
+      "word": "DOG",
+      "signer": "thurushi",
+      "pred": "DEOG",
+      "secs": 1.8,
+      "frames": 28,
+      "ms": 1.902
+    },
+    {
+      "path": "./data_seq/DOG/thurushi_2.npz",
+      "word": "DOG",
+      "signer": "thurushi",
+      "pred": "DOG",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.003
+    },
+    {
+      "path": "./data_seq/EGG/thurushi_0.npz",
+      "word": "EGG",
+      "signer": "thurushi",
+      "pred": "EG",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.12
+    },
+    {
+      "path": "./data_seq/EGG/thurushi_1.npz",
+      "word": "EGG",
+      "signer": "thurushi",
+      "pred": "EG",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.783
+    },
+    {
+      "path": "./data_seq/EGG/thurushi_2.npz",
+      "word": "EGG",
+      "signer": "thurushi",
+      "pred": "EG",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.059
+    },
+    {
+      "path": "./data_seq/ENJOY/thurushi_0.npz",
+      "word": "ENJOY",
+      "signer": "thurushi",
+      "pred": "ENJOY",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.053
+    },
+    {
+      "path": "./data_seq/ENJOY/thurushi_1.npz",
+      "word": "ENJOY",
+      "signer": "thurushi",
+      "pred": "ENJEY",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 3.858
+    },
+    {
+      "path": "./data_seq/ENJOY/thurushi_2.npz",
+      "word": "ENJOY",
+      "signer": "thurushi",
+      "pred": "ENJOOY",
+      "secs": 4.133,
+      "frames": 63,
+      "ms": 4.047
+    },
+    {
+      "path": "./data_seq/EXTRA/thurushi_0.npz",
+      "word": "EXTRA",
+      "signer": "thurushi",
+      "pred": "ETRS",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.875
+    },
+    {
+      "path": "./data_seq/EXTRA/thurushi_1.npz",
+      "word": "EXTRA",
+      "signer": "thurushi",
+      "pred": "ETRST",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 2.792
+    },
+    {
+      "path": "./data_seq/EXTRA/thurushi_2.npz",
+      "word": "EXTRA",
+      "signer": "thurushi",
+      "pred": "EXTRT",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.036
+    },
+    {
+      "path": "./data_seq/FAMILY/thurushi_0.npz",
+      "word": "FAMILY",
+      "signer": "thurushi",
+      "pred": "FMILY",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.446
+    },
+    {
+      "path": "./data_seq/FAMILY/thurushi_1.npz",
+      "word": "FAMILY",
+      "signer": "thurushi",
+      "pred": "FMILY",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 3.778
+    },
+    {
+      "path": "./data_seq/FAMILY/thurushi_2.npz",
+      "word": "FAMILY",
+      "signer": "thurushi",
+      "pred": "FMILY",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.445
+    },
+    {
+      "path": "./data_seq/FOX/thurushi_0.npz",
+      "word": "FOX",
+      "signer": "thurushi",
+      "pred": "FEX",
+      "secs": 1.4,
+      "frames": 22,
+      "ms": 1.598
+    },
+    {
+      "path": "./data_seq/FOX/thurushi_1.npz",
+      "word": "FOX",
+      "signer": "thurushi",
+      "pred": "FEX",
+      "secs": 1.8,
+      "frames": 28,
+      "ms": 1.926
+    },
+    {
+      "path": "./data_seq/FOX/thurushi_2.npz",
+      "word": "FOX",
+      "signer": "thurushi",
+      "pred": "FEX",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 2.011
+    },
+    {
+      "path": "./data_seq/FRIEND/thurushi_0.npz",
+      "word": "FRIEND",
+      "signer": "thurushi",
+      "pred": "FRIEND",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 5.669
+    },
+    {
+      "path": "./data_seq/FRIEND/thurushi_1.npz",
+      "word": "FRIEND",
+      "signer": "thurushi",
+      "pred": "FRIEND",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 5.066
+    },
+    {
+      "path": "./data_seq/FRIEND/thurushi_2.npz",
+      "word": "FRIEND",
+      "signer": "thurushi",
+      "pred": "FRIEND",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.282
+    },
+    {
+      "path": "./data_seq/FUZZY/thurushi_0.npz",
+      "word": "FUZZY",
+      "signer": "thurushi",
+      "pred": "FZZAY",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.145
+    },
+    {
+      "path": "./data_seq/FUZZY/thurushi_1.npz",
+      "word": "FUZZY",
+      "signer": "thurushi",
+      "pred": "FZZY",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.608
+    },
+    {
+      "path": "./data_seq/FUZZY/thurushi_2.npz",
+      "word": "FUZZY",
+      "signer": "thurushi",
+      "pred": "FUZY",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.651
+    },
+    {
+      "path": "./data_seq/GIFT/thurushi_0.npz",
+      "word": "GIFT",
+      "signer": "thurushi",
+      "pred": "GIFT",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 2.776
+    },
+    {
+      "path": "./data_seq/GIFT/thurushi_1.npz",
+      "word": "GIFT",
+      "signer": "thurushi",
+      "pred": "GIFT",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.615
+    },
+    {
+      "path": "./data_seq/GIFT/thurushi_2.npz",
+      "word": "GIFT",
+      "signer": "thurushi",
+      "pred": "GIFT",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.506
+    },
+    {
+      "path": "./data_seq/GOOD/thurushi_0.npz",
+      "word": "GOOD",
+      "signer": "thurushi",
+      "pred": "GOOD",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.987
+    },
+    {
+      "path": "./data_seq/GOOD/thurushi_1.npz",
+      "word": "GOOD",
+      "signer": "thurushi",
+      "pred": "GOD",
+      "secs": 1.733,
+      "frames": 27,
+      "ms": 1.887
+    },
+    {
+      "path": "./data_seq/GOOD/thurushi_2.npz",
+      "word": "GOOD",
+      "signer": "thurushi",
+      "pred": "GX",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.173
+    },
+    {
+      "path": "./data_seq/GYM/thurushi_0.npz",
+      "word": "GYM",
+      "signer": "thurushi",
+      "pred": "GYM",
+      "secs": 1.8,
+      "frames": 28,
+      "ms": 1.919
+    },
+    {
+      "path": "./data_seq/GYM/thurushi_1.npz",
+      "word": "GYM",
+      "signer": "thurushi",
+      "pred": "GYM",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.939
+    },
+    {
+      "path": "./data_seq/GYM/thurushi_2.npz",
+      "word": "GYM",
+      "signer": "thurushi",
+      "pred": "GYAM",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.07
+    },
+    {
+      "path": "./data_seq/HELLO/thurushi_0.npz",
+      "word": "HELLO",
+      "signer": "thurushi",
+      "pred": "HELO",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.065
+    },
+    {
+      "path": "./data_seq/HELLO/thurushi_1.npz",
+      "word": "HELLO",
+      "signer": "thurushi",
+      "pred": "HELLO",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.133
+    },
+    {
+      "path": "./data_seq/HELLO/thurushi_2.npz",
+      "word": "HELLO",
+      "signer": "thurushi",
+      "pred": "HELO",
+      "secs": 2.267,
+      "frames": 35,
+      "ms": 2.369
+    },
+    {
+      "path": "./data_seq/HI/thurushi_0.npz",
+      "word": "HI",
+      "signer": "thurushi",
+      "pred": "HIY",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.275
+    },
+    {
+      "path": "./data_seq/HI/thurushi_1.npz",
+      "word": "HI",
+      "signer": "thurushi",
+      "pred": "HI",
+      "secs": 1.733,
+      "frames": 27,
+      "ms": 1.877
+    },
+    {
+      "path": "./data_seq/HI/thurushi_2.npz",
+      "word": "HI",
+      "signer": "thurushi",
+      "pred": "HI",
+      "secs": 1.533,
+      "frames": 24,
+      "ms": 1.676
+    },
+    {
+      "path": "./data_seq/JAZZ/thurushi_0.npz",
+      "word": "JAZZ",
+      "signer": "thurushi",
+      "pred": "JAZZ",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.577
+    },
+    {
+      "path": "./data_seq/JAZZ/thurushi_1.npz",
+      "word": "JAZZ",
+      "signer": "thurushi",
+      "pred": "JAZ",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.273
+    },
+    {
+      "path": "./data_seq/JAZZ/thurushi_2.npz",
+      "word": "JAZZ",
+      "signer": "thurushi",
+      "pred": "JAZZ",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.043
+    },
+    {
+      "path": "./data_seq/JOB/thurushi_0.npz",
+      "word": "JOB",
+      "signer": "thurushi",
+      "pred": "JOB",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.118
+    },
+    {
+      "path": "./data_seq/JOB/thurushi_1.npz",
+      "word": "JOB",
+      "signer": "thurushi",
+      "pred": "JOB",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.973
+    },
+    {
+      "path": "./data_seq/JOB/thurushi_2.npz",
+      "word": "JOB",
+      "signer": "thurushi",
+      "pred": "JOB",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.013
+    },
+    {
+      "path": "./data_seq/JUICE/thurushi_0.npz",
+      "word": "JUICE",
+      "signer": "thurushi",
+      "pred": "JUICE",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.479
+    },
+    {
+      "path": "./data_seq/JUICE/thurushi_1.npz",
+      "word": "JUICE",
+      "signer": "thurushi",
+      "pred": "JUIECE",
+      "secs": 4.2,
+      "frames": 64,
+      "ms": 4.046
+    },
+    {
+      "path": "./data_seq/JUICE/thurushi_2.npz",
+      "word": "JUICE",
+      "signer": "thurushi",
+      "pred": "JUICE",
+      "secs": 4.067,
+      "frames": 62,
+      "ms": 3.925
+    },
+    {
+      "path": "./data_seq/JUMP/thurushi_0.npz",
+      "word": "JUMP",
+      "signer": "thurushi",
+      "pred": "JUMP",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.006
+    },
+    {
+      "path": "./data_seq/JUMP/thurushi_1.npz",
+      "word": "JUMP",
+      "signer": "thurushi",
+      "pred": "JUMP",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.696
+    },
+    {
+      "path": "./data_seq/JUMP/thurushi_2.npz",
+      "word": "JUMP",
+      "signer": "thurushi",
+      "pred": "JUMP",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.558
+    },
+    {
+      "path": "./data_seq/KEY/thurushi_0.npz",
+      "word": "KEY",
+      "signer": "thurushi",
+      "pred": "KEY",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.409
+    },
+    {
+      "path": "./data_seq/KEY/thurushi_1.npz",
+      "word": "KEY",
+      "signer": "thurushi",
+      "pred": "XEY",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.94
+    },
+    {
+      "path": "./data_seq/KEY/thurushi_2.npz",
+      "word": "KEY",
+      "signer": "thurushi",
+      "pred": "KEY",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.969
+    },
+    {
+      "path": "./data_seq/LETTER/thurushi_0.npz",
+      "word": "LETTER",
+      "signer": "thurushi",
+      "pred": "LETER",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.196
+    },
+    {
+      "path": "./data_seq/LETTER/thurushi_1.npz",
+      "word": "LETTER",
+      "signer": "thurushi",
+      "pred": "LETER",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.713
+    },
+    {
+      "path": "./data_seq/LETTER/thurushi_2.npz",
+      "word": "LETTER",
+      "signer": "thurushi",
+      "pred": "LETER",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.069
+    },
+    {
+      "path": "./data_seq/LOVE/thurushi_0.npz",
+      "word": "LOVE",
+      "signer": "thurushi",
+      "pred": "LOVE",
+      "secs": 2.067,
+      "frames": 32,
+      "ms": 2.123
+    },
+    {
+      "path": "./data_seq/LOVE/thurushi_1.npz",
+      "word": "LOVE",
+      "signer": "thurushi",
+      "pred": "LOV",
+      "secs": 1.467,
+      "frames": 23,
+      "ms": 1.609
+    },
+    {
+      "path": "./data_seq/LOVE/thurushi_2.npz",
+      "word": "LOVE",
+      "signer": "thurushi",
+      "pred": "LOVE",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.007
+    },
+    {
+      "path": "./data_seq/MILK/thurushi_0.npz",
+      "word": "MILK",
+      "signer": "thurushi",
+      "pred": "MILK",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.157
+    },
+    {
+      "path": "./data_seq/MILK/thurushi_1.npz",
+      "word": "MILK",
+      "signer": "thurushi",
+      "pred": "MILK",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.212
+    },
+    {
+      "path": "./data_seq/MILK/thurushi_2.npz",
+      "word": "MILK",
+      "signer": "thurushi",
+      "pred": "MIL",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.143
+    },
+    {
+      "path": "./data_seq/MY/thurushi_0.npz",
+      "word": "MY",
+      "signer": "thurushi",
+      "pred": "MYAY",
+      "secs": 1.4,
+      "frames": 22,
+      "ms": 1.543
+    },
+    {
+      "path": "./data_seq/MY/thurushi_1.npz",
+      "word": "MY",
+      "signer": "thurushi",
+      "pred": "MAY",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.729
+    },
+    {
+      "path": "./data_seq/MY/thurushi_2.npz",
+      "word": "MY",
+      "signer": "thurushi",
+      "pred": "MY",
+      "secs": 1.533,
+      "frames": 24,
+      "ms": 1.667
+    },
+    {
+      "path": "./data_seq/NAME/thurushi_0.npz",
+      "word": "NAME",
+      "signer": "thurushi",
+      "pred": "TM",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.098
+    },
+    {
+      "path": "./data_seq/NAME/thurushi_1.npz",
+      "word": "NAME",
+      "signer": "thurushi",
+      "pred": "TM",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.434
+    },
+    {
+      "path": "./data_seq/NAME/thurushi_2.npz",
+      "word": "NAME",
+      "signer": "thurushi",
+      "pred": "TM",
+      "secs": 2.067,
+      "frames": 32,
+      "ms": 2.153
+    },
+    {
+      "path": "./data_seq/NO/thurushi_0.npz",
+      "word": "NO",
+      "signer": "thurushi",
+      "pred": "N",
+      "secs": 1.2,
+      "frames": 19,
+      "ms": 1.39
+    },
+    {
+      "path": "./data_seq/NO/thurushi_1.npz",
+      "word": "NO",
+      "signer": "thurushi",
+      "pred": "JN",
+      "secs": 1.2,
+      "frames": 19,
+      "ms": 1.354
+    },
+    {
+      "path": "./data_seq/NO/thurushi_2.npz",
+      "word": "NO",
+      "signer": "thurushi",
+      "pred": "N",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.228
+    },
+    {
+      "path": "./data_seq/PIZZA/thurushi_0.npz",
+      "word": "PIZZA",
+      "signer": "thurushi",
+      "pred": "PIZZA",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.171
+    },
+    {
+      "path": "./data_seq/PIZZA/thurushi_1.npz",
+      "word": "PIZZA",
+      "signer": "thurushi",
+      "pred": "PIZT",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.33
+    },
+    {
+      "path": "./data_seq/PIZZA/thurushi_2.npz",
+      "word": "PIZZA",
+      "signer": "thurushi",
+      "pred": "PIA",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.214
+    },
+    {
+      "path": "./data_seq/PLEASE/thurushi_0.npz",
+      "word": "PLEASE",
+      "signer": "thurushi",
+      "pred": "PLESE",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.032
+    },
+    {
+      "path": "./data_seq/PLEASE/thurushi_1.npz",
+      "word": "PLEASE",
+      "signer": "thurushi",
+      "pred": "PES",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.475
+    },
+    {
+      "path": "./data_seq/PLEASE/thurushi_2.npz",
+      "word": "PLEASE",
+      "signer": "thurushi",
+      "pred": "PLESE",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.356
+    },
+    {
+      "path": "./data_seq/QUEEN/thurushi_0.npz",
+      "word": "QUEEN",
+      "signer": "thurushi",
+      "pred": "QUEN",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.247
+    },
+    {
+      "path": "./data_seq/QUEEN/thurushi_1.npz",
+      "word": "QUEEN",
+      "signer": "thurushi",
+      "pred": "QUEN",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 2.997
+    },
+    {
+      "path": "./data_seq/QUEEN/thurushi_2.npz",
+      "word": "QUEEN",
+      "signer": "thurushi",
+      "pred": "QUEN",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.671
+    },
+    {
+      "path": "./data_seq/QUICK/thurushi_0.npz",
+      "word": "QUICK",
+      "signer": "thurushi",
+      "pred": "QUIEK",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.477
+    },
+    {
+      "path": "./data_seq/QUICK/thurushi_1.npz",
+      "word": "QUICK",
+      "signer": "thurushi",
+      "pred": "QUICH",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.605
+    },
+    {
+      "path": "./data_seq/QUICK/thurushi_2.npz",
+      "word": "QUICK",
+      "signer": "thurushi",
+      "pred": "QUICK",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.579
+    },
+    {
+      "path": "./data_seq/QUIET/thurushi_0.npz",
+      "word": "QUIET",
+      "signer": "thurushi",
+      "pred": "QUIET",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.498
+    },
+    {
+      "path": "./data_seq/QUIET/thurushi_1.npz",
+      "word": "QUIET",
+      "signer": "thurushi",
+      "pred": "QUIET",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.443
+    },
+    {
+      "path": "./data_seq/QUIET/thurushi_2.npz",
+      "word": "QUIET",
+      "signer": "thurushi",
+      "pred": "PUEIT",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.29
+    },
+    {
+      "path": "./data_seq/QUIZ/thurushi_0.npz",
+      "word": "QUIZ",
+      "signer": "thurushi",
+      "pred": "QIZ",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.496
+    },
+    {
+      "path": "./data_seq/QUIZ/thurushi_1.npz",
+      "word": "QUIZ",
+      "signer": "thurushi",
+      "pred": "QIZ",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.093
+    },
+    {
+      "path": "./data_seq/QUIZ/thurushi_2.npz",
+      "word": "QUIZ",
+      "signer": "thurushi",
+      "pred": "QUIZ",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.533
+    },
+    {
+      "path": "./data_seq/SCHOOL/thurushi_0.npz",
+      "word": "SCHOOL",
+      "signer": "thurushi",
+      "pred": "SCHOOL",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 2.982
+    },
+    {
+      "path": "./data_seq/SCHOOL/thurushi_1.npz",
+      "word": "SCHOOL",
+      "signer": "thurushi",
+      "pred": "TCHOL",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 2.967
+    },
+    {
+      "path": "./data_seq/SCHOOL/thurushi_2.npz",
+      "word": "SCHOOL",
+      "signer": "thurushi",
+      "pred": "SCHOOL",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.843
+    },
+    {
+      "path": "./data_seq/SIX/thurushi_0.npz",
+      "word": "SIX",
+      "signer": "thurushi",
+      "pred": "SIEX",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 2.787
+    },
+    {
+      "path": "./data_seq/SIX/thurushi_1.npz",
+      "word": "SIX",
+      "signer": "thurushi",
+      "pred": "SIT",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.282
+    },
+    {
+      "path": "./data_seq/SIX/thurushi_2.npz",
+      "word": "SIX",
+      "signer": "thurushi",
+      "pred": "SIX",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.091
+    },
+    {
+      "path": "./data_seq/SORRY/thurushi_0.npz",
+      "word": "SORRY",
+      "signer": "thurushi",
+      "pred": "SRY",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.871
+    },
+    {
+      "path": "./data_seq/SORRY/thurushi_1.npz",
+      "word": "SORRY",
+      "signer": "thurushi",
+      "pred": "SORRY",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.565
+    },
+    {
+      "path": "./data_seq/SORRY/thurushi_2.npz",
+      "word": "SORRY",
+      "signer": "thurushi",
+      "pred": "RY",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 2.783
+    },
+    {
+      "path": "./data_seq/SQUARE/thurushi_0.npz",
+      "word": "SQUARE",
+      "signer": "thurushi",
+      "pred": "SQUARE",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.259
+    },
+    {
+      "path": "./data_seq/SQUARE/thurushi_1.npz",
+      "word": "SQUARE",
+      "signer": "thurushi",
+      "pred": "SQUSRE",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.459
+    },
+    {
+      "path": "./data_seq/SQUARE/thurushi_2.npz",
+      "word": "SQUARE",
+      "signer": "thurushi",
+      "pred": "SQSTRE",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 2.947
+    },
+    {
+      "path": "./data_seq/TAXI/thurushi_0.npz",
+      "word": "TAXI",
+      "signer": "thurushi",
+      "pred": "TAI",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 1.999
+    },
+    {
+      "path": "./data_seq/TAXI/thurushi_1.npz",
+      "word": "TAXI",
+      "signer": "thurushi",
+      "pred": "I",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.038
+    },
+    {
+      "path": "./data_seq/TAXI/thurushi_2.npz",
+      "word": "TAXI",
+      "signer": "thurushi",
+      "pred": "I",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.465
+    },
+    {
+      "path": "./data_seq/THANKS/thurushi_0.npz",
+      "word": "THANKS",
+      "signer": "thurushi",
+      "pred": "THZ",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.505
+    },
+    {
+      "path": "./data_seq/THANKS/thurushi_1.npz",
+      "word": "THANKS",
+      "signer": "thurushi",
+      "pred": "THT",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 5.512
+    },
+    {
+      "path": "./data_seq/THANKS/thurushi_2.npz",
+      "word": "THANKS",
+      "signer": "thurushi",
+      "pred": "",
+      "secs": 4.533,
+      "frames": 69,
+      "ms": 4.598
+    },
+    {
+      "path": "./data_seq/VAN/thurushi_0.npz",
+      "word": "VAN",
+      "signer": "thurushi",
+      "pred": "VAN",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.974
+    },
+    {
+      "path": "./data_seq/VAN/thurushi_1.npz",
+      "word": "VAN",
+      "signer": "thurushi",
+      "pred": "VAN",
+      "secs": 1.333,
+      "frames": 21,
+      "ms": 1.508
+    },
+    {
+      "path": "./data_seq/VAN/thurushi_2.npz",
+      "word": "VAN",
+      "signer": "thurushi",
+      "pred": "VAN",
+      "secs": 1.667,
+      "frames": 26,
+      "ms": 1.784
+    },
+    {
+      "path": "./data_seq/VIDEO/thurushi_0.npz",
+      "word": "VIDEO",
+      "signer": "thurushi",
+      "pred": "VIDE",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.732
+    },
+    {
+      "path": "./data_seq/VIDEO/thurushi_1.npz",
+      "word": "VIDEO",
+      "signer": "thurushi",
+      "pred": "VIFE",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 2.931
+    },
+    {
+      "path": "./data_seq/VIDEO/thurushi_2.npz",
+      "word": "VIDEO",
+      "signer": "thurushi",
+      "pred": "VIDE",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 2.905
+    },
+    {
+      "path": "./data_seq/VOW/thurushi_0.npz",
+      "word": "VOW",
+      "signer": "thurushi",
+      "pred": "VEOW",
+      "secs": 1.733,
+      "frames": 27,
+      "ms": 1.87
+    },
+    {
+      "path": "./data_seq/VOW/thurushi_1.npz",
+      "word": "VOW",
+      "signer": "thurushi",
+      "pred": "VEW",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.716
+    },
+    {
+      "path": "./data_seq/VOW/thurushi_2.npz",
+      "word": "VOW",
+      "signer": "thurushi",
+      "pred": "VOW",
+      "secs": 1.667,
+      "frames": 26,
+      "ms": 1.8
+    },
+    {
+      "path": "./data_seq/WALK/thurushi_0.npz",
+      "word": "WALK",
+      "signer": "thurushi",
+      "pred": "WAL",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.651
+    },
+    {
+      "path": "./data_seq/WALK/thurushi_1.npz",
+      "word": "WALK",
+      "signer": "thurushi",
+      "pred": "WL",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.717
+    },
+    {
+      "path": "./data_seq/WALK/thurushi_2.npz",
+      "word": "WALK",
+      "signer": "thurushi",
+      "pred": "WAL",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.894
+    },
+    {
+      "path": "./data_seq/WATER/thurushi_0.npz",
+      "word": "WATER",
+      "signer": "thurushi",
+      "pred": "WTER",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.716
+    },
+    {
+      "path": "./data_seq/WATER/thurushi_1.npz",
+      "word": "WATER",
+      "signer": "thurushi",
+      "pred": "WTER",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.067
+    },
+    {
+      "path": "./data_seq/WATER/thurushi_2.npz",
+      "word": "WATER",
+      "signer": "thurushi",
+      "pred": "WTER",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.61
+    },
+    {
+      "path": "./data_seq/WAVE/thurushi_0.npz",
+      "word": "WAVE",
+      "signer": "thurushi",
+      "pred": "WATVE",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.899
+    },
+    {
+      "path": "./data_seq/WAVE/thurushi_1.npz",
+      "word": "WAVE",
+      "signer": "thurushi",
+      "pred": "WATWE",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.526
+    },
+    {
+      "path": "./data_seq/WAVE/thurushi_2.npz",
+      "word": "WAVE",
+      "signer": "thurushi",
+      "pred": "WEVE",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.456
+    },
+    {
+      "path": "./data_seq/WEB/thurushi_0.npz",
+      "word": "WEB",
+      "signer": "thurushi",
+      "pred": "WEB",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.259
+    },
+    {
+      "path": "./data_seq/WEB/thurushi_1.npz",
+      "word": "WEB",
+      "signer": "thurushi",
+      "pred": "WEB",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.997
+    },
+    {
+      "path": "./data_seq/WEB/thurushi_2.npz",
+      "word": "WEB",
+      "signer": "thurushi",
+      "pred": "WEB",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.315
+    },
+    {
+      "path": "./data_seq/WEEKEND/thurushi_0.npz",
+      "word": "WEEKEND",
+      "signer": "thurushi",
+      "pred": "WEKEND",
+      "secs": 4.333,
+      "frames": 66,
+      "ms": 4.264
+    },
+    {
+      "path": "./data_seq/WEEKEND/thurushi_1.npz",
+      "word": "WEEKEND",
+      "signer": "thurushi",
+      "pred": "WEDEND",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 3.887
+    },
+    {
+      "path": "./data_seq/WEEKEND/thurushi_2.npz",
+      "word": "WEEKEND",
+      "signer": "thurushi",
+      "pred": "WEKEND",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 3.872
+    },
+    {
+      "path": "./data_seq/YES/thurushi_0.npz",
+      "word": "YES",
+      "signer": "thurushi",
+      "pred": "YE",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.935
+    },
+    {
+      "path": "./data_seq/YES/thurushi_1.npz",
+      "word": "YES",
+      "signer": "thurushi",
+      "pred": "YYE",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.313
+    },
+    {
+      "path": "./data_seq/YES/thurushi_2.npz",
+      "word": "YES",
+      "signer": "thurushi",
+      "pred": "YES",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.476
+    },
+    {
+      "path": "./data_seq/ZERO/thurushi_0.npz",
+      "word": "ZERO",
+      "signer": "thurushi",
+      "pred": "ZERO",
+      "secs": 2.333,
+      "frames": 36,
+      "ms": 2.43
+    },
+    {
+      "path": "./data_seq/ZERO/thurushi_1.npz",
+      "word": "ZERO",
+      "signer": "thurushi",
+      "pred": "ZERO",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.288
+    },
+    {
+      "path": "./data_seq/ZERO/thurushi_2.npz",
+      "word": "ZERO",
+      "signer": "thurushi",
+      "pred": "ZEREO",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.544
+    },
+    {
+      "path": "./data_seq/ZOO/thurushi_0.npz",
+      "word": "ZOO",
+      "signer": "thurushi",
+      "pred": "ZOO",
+      "secs": 2.333,
+      "frames": 36,
+      "ms": 2.422
+    },
+    {
+      "path": "./data_seq/ZOO/thurushi_1.npz",
+      "word": "ZOO",
+      "signer": "thurushi",
+      "pred": "ZOO",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.986
+    },
+    {
+      "path": "./data_seq/ZOO/thurushi_2.npz",
+      "word": "ZOO",
+      "signer": "thurushi",
+      "pred": "ZOO",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.015
+    }
+  ]
+}

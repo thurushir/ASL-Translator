@@ -1,0 +1,7515 @@
+{
+  "date": "2026-12-01",
+  "n_clips": 495,
+  "signers": [
+    "anna",
+    "saaya",
+    "thurushi"
+  ],
+  "config": {
+    "fps": 15,
+    "hidden": 128,
+    "model": "lstm",
+    "layers": 2,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "batch": 16,
+    "max_epochs": 300,
+    "patience": 30,
+    "val_frac": 0.15,
+    "seed": 0,
+    "overfit": 0,
+    "holdout_words": [],
+    "name": "step10_kaggle4",
+    "speed_aug": true,
+    "speed_min": 0.7,
+    "speed_max": 1.4,
+    "motion": false,
+    "save": true,
+    "pretrain_kaggle": true,
+    "kaggle_test": false,
+    "no_kaggle_train": false,
+    "final": false
+  },
+  "scores": {
+    "anna": {
+      "n": 165,
+      "cer": 0.28936170212765955,
+      "word_acc": 0.18181818181818182,
+      "letter_recall": 0.8297872340425532,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.29533678756476683,
+      "word_acc_no_jz": 0.17777777777777778,
+      "letters": {
+        "A": {
+          "total": 54,
+          "correct": 0.9629629629629629,
+          "mistaken_for": [
+            [
+              "F",
+              1
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "B": {
+          "total": 18,
+          "correct": 0.3333333333333333,
+          "mistaken_for": [
+            [
+              "F",
+              9
+            ],
+            [
+              "O",
+              2
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "C": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "D": {
+          "total": 24,
+          "correct": 0.5833333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "K",
+              3
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "E": {
+          "total": 87,
+          "correct": 0.8275862068965517,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              9
+            ],
+            [
+              "F",
+              5
+            ],
+            [
+              "B",
+              1
+            ]
+          ]
+        },
+        "F": {
+          "total": 21,
+          "correct": 0.9523809523809523,
+          "mistaken_for": [
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "G": {
+          "total": 18,
+          "correct": 0.3333333333333333,
+          "mistaken_for": [
+            [
+              "F",
+              4
+            ],
+            [
+              "E",
+              3
+            ],
+            [
+              "L",
+              3
+            ]
+          ]
+        },
+        "H": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "I": {
+          "total": 42,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "J": {
+          "total": 15,
+          "correct": 0.8,
+          "mistaken_for": [
+            [
+              "F",
+              2
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "K": {
+          "total": 21,
+          "correct": 0.9523809523809523,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "L": {
+          "total": 36,
+          "correct": 0.8888888888888888,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "M": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "N": {
+          "total": 24,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "F",
+              3
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "O": {
+          "total": 63,
+          "correct": 0.8412698412698413,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "C",
+              2
+            ],
+            [
+              "G",
+              2
+            ]
+          ]
+        },
+        "P": {
+          "total": 15,
+          "correct": 0.3333333333333333,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              6
+            ],
+            [
+              "A",
+              2
+            ],
+            [
+              "F",
+              2
+            ]
+          ]
+        },
+        "Q": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "F",
+              1
+            ]
+          ]
+        },
+        "R": {
+          "total": 27,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "S": {
+          "total": 21,
+          "correct": 0.6666666666666666,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "T",
+              3
+            ],
+            [
+              "Y",
+              1
+            ]
+          ]
+        },
+        "T": {
+          "total": 30,
+          "correct": 0.9,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ]
+          ]
+        },
+        "U": {
+          "total": 24,
+          "correct": 0.875,
+          "mistaken_for": [
+            [
+              "Z",
+              2
+            ],
+            [
+              "S",
+              1
+            ]
+          ]
+        },
+        "V": {
+          "total": 15,
+          "correct": 0.6,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              6
+            ]
+          ]
+        },
+        "W": {
+          "total": 18,
+          "correct": 0.2777777777777778,
+          "mistaken_for": [
+            [
+              "F",
+              8
+            ],
+            [
+              "(dropped)",
+              5
+            ]
+          ]
+        },
+        "X": {
+          "total": 15,
+          "correct": 0.8666666666666667,
+          "mistaken_for": [
+            [
+              "D",
+              1
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "Y": {
+          "total": 27,
+          "correct": 0.9629629629629629,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "Z": {
+          "total": 27,
+          "correct": 1.0,
+          "mistaken_for": []
+        }
+      }
+    },
+    "saaya": {
+      "n": 165,
+      "cer": 0.08085106382978724,
+      "word_acc": 0.696969696969697,
+      "letter_recall": 0.9574468085106383,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.08981001727115717,
+      "word_acc_no_jz": 0.6666666666666666,
+      "letters": {
+        "A": {
+          "total": 54,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "B": {
+          "total": 18,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "C": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "D": {
+          "total": 24,
+          "correct": 0.9583333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "E": {
+          "total": 87,
+          "correct": 0.9310344827586207,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "F": {
+          "total": 21,
+          "correct": 0.9523809523809523,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "G": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "H": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "I": {
+          "total": 42,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "J": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "K": {
+          "total": 21,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "L": {
+          "total": 36,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "M": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "N": {
+          "total": 24,
+          "correct": 0.9583333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "O": {
+          "total": 63,
+          "correct": 0.9523809523809523,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "L",
+              1
+            ]
+          ]
+        },
+        "P": {
+          "total": 15,
+          "correct": 0.7333333333333333,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ]
+          ]
+        },
+        "Q": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "P",
+              1
+            ]
+          ]
+        },
+        "R": {
+          "total": 27,
+          "correct": 0.8888888888888888,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ]
+          ]
+        },
+        "S": {
+          "total": 21,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "T": {
+          "total": 30,
+          "correct": 0.8666666666666667,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "S",
+              1
+            ]
+          ]
+        },
+        "U": {
+          "total": 24,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "V": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "K",
+              1
+            ]
+          ]
+        },
+        "W": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "X": {
+          "total": 15,
+          "correct": 0.8666666666666667,
+          "mistaken_for": [
+            [
+              "D",
+              2
+            ]
+          ]
+        },
+        "Y": {
+          "total": 27,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "Z": {
+          "total": 27,
+          "correct": 1.0,
+          "mistaken_for": []
+        }
+      }
+    },
+    "thurushi": {
+      "n": 165,
+      "cer": 0.22127659574468084,
+      "word_acc": 0.3393939393939394,
+      "letter_recall": 0.8368794326241135,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.23488773747841105,
+      "word_acc_no_jz": 0.3111111111111111,
+      "letters": {
+        "A": {
+          "total": 54,
+          "correct": 0.8518518518518519,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "S",
+              1
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "B": {
+          "total": 18,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "C": {
+          "total": 15,
+          "correct": 0.7333333333333333,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "O",
+              1
+            ],
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "D": {
+          "total": 24,
+          "correct": 0.9166666666666666,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ],
+            [
+              "F",
+              1
+            ]
+          ]
+        },
+        "E": {
+          "total": 87,
+          "correct": 0.8620689655172413,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              11
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "F": {
+          "total": 21,
+          "correct": 0.8571428571428571,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ]
+          ]
+        },
+        "G": {
+          "total": 18,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ]
+          ]
+        },
+        "H": {
+          "total": 15,
+          "correct": 0.8666666666666667,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ]
+          ]
+        },
+        "I": {
+          "total": 42,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "J": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "K": {
+          "total": 21,
+          "correct": 0.6190476190476191,
+          "mistaken_for": [
+            [
+              "D",
+              3
+            ],
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "L": {
+          "total": 36,
+          "correct": 0.7222222222222222,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              8
+            ],
+            [
+              "O",
+              2
+            ]
+          ]
+        },
+        "M": {
+          "total": 18,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ]
+          ]
+        },
+        "N": {
+          "total": 24,
+          "correct": 0.8333333333333334,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ]
+          ]
+        },
+        "O": {
+          "total": 63,
+          "correct": 0.7301587301587301,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              11
+            ],
+            [
+              "E",
+              3
+            ],
+            [
+              "Z",
+              2
+            ]
+          ]
+        },
+        "P": {
+          "total": 15,
+          "correct": 0.8,
+          "mistaken_for": [
+            [
+              "L",
+              2
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "Q": {
+          "total": 15,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "R": {
+          "total": 27,
+          "correct": 0.8888888888888888,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "S": {
+          "total": 21,
+          "correct": 0.9047619047619048,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              1
+            ],
+            [
+              "T",
+              1
+            ]
+          ]
+        },
+        "T": {
+          "total": 30,
+          "correct": 0.7666666666666667,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              7
+            ]
+          ]
+        },
+        "U": {
+          "total": 24,
+          "correct": 0.875,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "R",
+              1
+            ]
+          ]
+        },
+        "V": {
+          "total": 15,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "R",
+              1
+            ]
+          ]
+        },
+        "W": {
+          "total": 18,
+          "correct": 0.8888888888888888,
+          "mistaken_for": [
+            [
+              "B",
+              2
+            ]
+          ]
+        },
+        "X": {
+          "total": 15,
+          "correct": 0.2,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              7
+            ],
+            [
+              "E",
+              2
+            ],
+            [
+              "Z",
+              1
+            ]
+          ]
+        },
+        "Y": {
+          "total": 27,
+          "correct": 0.9259259259259259,
+          "mistaken_for": [
+            [
+              "A",
+              2
+            ]
+          ]
+        },
+        "Z": {
+          "total": 27,
+          "correct": 0.8518518518518519,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "A",
+              1
+            ],
+            [
+              "T",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "all": {
+      "n": 495,
+      "cer": 0.1971631205673759,
+      "word_acc": 0.40606060606060607,
+      "letter_recall": 0.8747044917257684,
+      "n_no_jz": 405,
+      "cer_no_jz": 0.206678180771445,
+      "word_acc_no_jz": 0.3851851851851852,
+      "letters": {
+        "A": {
+          "total": 162,
+          "correct": 0.9382716049382716,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "F",
+              1
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "B": {
+          "total": 54,
+          "correct": 0.7222222222222222,
+          "mistaken_for": [
+            [
+              "F",
+              9
+            ],
+            [
+              "(dropped)",
+              3
+            ],
+            [
+              "O",
+              3
+            ]
+          ]
+        },
+        "C": {
+          "total": 45,
+          "correct": 0.9111111111111111,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "O",
+              1
+            ],
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "D": {
+          "total": 72,
+          "correct": 0.8194444444444444,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              7
+            ],
+            [
+              "K",
+              3
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "E": {
+          "total": 261,
+          "correct": 0.8735632183908046,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              25
+            ],
+            [
+              "F",
+              5
+            ],
+            [
+              "O",
+              2
+            ]
+          ]
+        },
+        "F": {
+          "total": 63,
+          "correct": 0.9206349206349206,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "G": {
+          "total": 54,
+          "correct": 0.7222222222222222,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ],
+            [
+              "F",
+              4
+            ],
+            [
+              "E",
+              3
+            ]
+          ]
+        },
+        "H": {
+          "total": 45,
+          "correct": 0.9555555555555556,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ]
+          ]
+        },
+        "I": {
+          "total": 126,
+          "correct": 1.0,
+          "mistaken_for": []
+        },
+        "J": {
+          "total": 45,
+          "correct": 0.9333333333333333,
+          "mistaken_for": [
+            [
+              "F",
+              2
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "K": {
+          "total": 63,
+          "correct": 0.8571428571428571,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ],
+            [
+              "D",
+              3
+            ],
+            [
+              "O",
+              1
+            ]
+          ]
+        },
+        "L": {
+          "total": 108,
+          "correct": 0.8703703703703703,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              11
+            ],
+            [
+              "O",
+              3
+            ]
+          ]
+        },
+        "M": {
+          "total": 54,
+          "correct": 0.9444444444444444,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              3
+            ]
+          ]
+        },
+        "N": {
+          "total": 72,
+          "correct": 0.875,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "F",
+              3
+            ],
+            [
+              "C",
+              1
+            ]
+          ]
+        },
+        "O": {
+          "total": 189,
+          "correct": 0.8412698412698413,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              16
+            ],
+            [
+              "E",
+              3
+            ],
+            [
+              "C",
+              2
+            ]
+          ]
+        },
+        "P": {
+          "total": 45,
+          "correct": 0.6222222222222222,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              11
+            ],
+            [
+              "A",
+              2
+            ],
+            [
+              "L",
+              2
+            ]
+          ]
+        },
+        "Q": {
+          "total": 45,
+          "correct": 0.9555555555555556,
+          "mistaken_for": [
+            [
+              "P",
+              1
+            ],
+            [
+              "F",
+              1
+            ]
+          ]
+        },
+        "R": {
+          "total": 81,
+          "correct": 0.9259259259259259,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "E",
+              1
+            ]
+          ]
+        },
+        "S": {
+          "total": 63,
+          "correct": 0.8571428571428571,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              4
+            ],
+            [
+              "T",
+              4
+            ],
+            [
+              "Y",
+              1
+            ]
+          ]
+        },
+        "T": {
+          "total": 90,
+          "correct": 0.8444444444444444,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              13
+            ],
+            [
+              "S",
+              1
+            ]
+          ]
+        },
+        "U": {
+          "total": 72,
+          "correct": 0.9166666666666666,
+          "mistaken_for": [
+            [
+              "Z",
+              2
+            ],
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "R",
+              1
+            ]
+          ]
+        },
+        "V": {
+          "total": 45,
+          "correct": 0.8222222222222222,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              6
+            ],
+            [
+              "K",
+              1
+            ],
+            [
+              "R",
+              1
+            ]
+          ]
+        },
+        "W": {
+          "total": 54,
+          "correct": 0.7222222222222222,
+          "mistaken_for": [
+            [
+              "F",
+              8
+            ],
+            [
+              "(dropped)",
+              5
+            ],
+            [
+              "B",
+              2
+            ]
+          ]
+        },
+        "X": {
+          "total": 45,
+          "correct": 0.6444444444444445,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              8
+            ],
+            [
+              "D",
+              3
+            ],
+            [
+              "E",
+              2
+            ]
+          ]
+        },
+        "Y": {
+          "total": 81,
+          "correct": 0.9629629629629629,
+          "mistaken_for": [
+            [
+              "A",
+              2
+            ],
+            [
+              "(dropped)",
+              1
+            ]
+          ]
+        },
+        "Z": {
+          "total": 81,
+          "correct": 0.9506172839506173,
+          "mistaken_for": [
+            [
+              "(dropped)",
+              2
+            ],
+            [
+              "A",
+              1
+            ],
+            [
+              "T",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "folds": {
+    "anna": {
+      "params": 601883,
+      "best_epoch": 48,
+      "epochs_run": 78,
+      "best_val_cer": 0.06278026905829596,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.5018,
+          "val_loss": 1.2504,
+          "val_cer": 0.3946
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6175,
+          "val_loss": 0.9077,
+          "val_cer": 0.2735
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.3763,
+          "val_loss": 0.9884,
+          "val_cer": 0.2287
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.2682,
+          "val_loss": 0.9516,
+          "val_cer": 0.1973
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.245,
+          "val_loss": 0.9336,
+          "val_cer": 0.1749
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.1828,
+          "val_loss": 0.9743,
+          "val_cer": 0.1614
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.1522,
+          "val_loss": 0.7341,
+          "val_cer": 0.1525
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.1388,
+          "val_loss": 0.6436,
+          "val_cer": 0.1614
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.1205,
+          "val_loss": 0.6559,
+          "val_cer": 0.1614
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.1065,
+          "val_loss": 0.7437,
+          "val_cer": 0.1435
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.112,
+          "val_loss": 0.7587,
+          "val_cer": 0.1256
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.0985,
+          "val_loss": 0.6404,
+          "val_cer": 0.139
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.082,
+          "val_loss": 0.6559,
+          "val_cer": 0.1256
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.0739,
+          "val_loss": 0.6388,
+          "val_cer": 0.1211
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.0667,
+          "val_loss": 0.6178,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.0603,
+          "val_loss": 0.8174,
+          "val_cer": 0.148
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.0605,
+          "val_loss": 0.6562,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.0602,
+          "val_loss": 0.6876,
+          "val_cer": 0.1345
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.0584,
+          "val_loss": 0.7902,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.0516,
+          "val_loss": 0.7189,
+          "val_cer": 0.1256
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.0515,
+          "val_loss": 0.8666,
+          "val_cer": 0.1211
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.0553,
+          "val_loss": 0.7328,
+          "val_cer": 0.1211
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.0483,
+          "val_loss": 0.7151,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.0462,
+          "val_loss": 0.6308,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.0497,
+          "val_loss": 0.7437,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.0404,
+          "val_loss": 0.666,
+          "val_cer": 0.1076
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.0473,
+          "val_loss": 0.5407,
+          "val_cer": 0.1121
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.0507,
+          "val_loss": 0.6838,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.037,
+          "val_loss": 0.6459,
+          "val_cer": 0.1076
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.0414,
+          "val_loss": 0.6618,
+          "val_cer": 0.1121
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.0369,
+          "val_loss": 0.7418,
+          "val_cer": 0.1076
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.0365,
+          "val_loss": 0.7522,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.0312,
+          "val_loss": 0.6676,
+          "val_cer": 0.1076
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.0296,
+          "val_loss": 0.6282,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.0307,
+          "val_loss": 0.5788,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.0309,
+          "val_loss": 0.5132,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.0274,
+          "val_loss": 0.5242,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 38,
+          "train_loss": 0.025,
+          "val_loss": 0.729,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 39,
+          "train_loss": 0.0234,
+          "val_loss": 0.7424,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 40,
+          "train_loss": 0.0237,
+          "val_loss": 0.825,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 41,
+          "train_loss": 0.0242,
+          "val_loss": 0.4707,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 42,
+          "train_loss": 0.0279,
+          "val_loss": 0.4594,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 43,
+          "train_loss": 0.0206,
+          "val_loss": 0.4519,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 44,
+          "train_loss": 0.0198,
+          "val_loss": 0.6982,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 45,
+          "train_loss": 0.0197,
+          "val_loss": 0.7117,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 46,
+          "train_loss": 0.0215,
+          "val_loss": 0.5864,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 47,
+          "train_loss": 0.0248,
+          "val_loss": 0.583,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 48,
+          "train_loss": 0.023,
+          "val_loss": 0.5101,
+          "val_cer": 0.0628
+        },
+        {
+          "epoch": 49,
+          "train_loss": 0.0183,
+          "val_loss": 0.6272,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 50,
+          "train_loss": 0.0178,
+          "val_loss": 0.5439,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 51,
+          "train_loss": 0.0218,
+          "val_loss": 0.7089,
+          "val_cer": 0.0628
+        },
+        {
+          "epoch": 52,
+          "train_loss": 0.0192,
+          "val_loss": 0.5292,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 53,
+          "train_loss": 0.016,
+          "val_loss": 0.5746,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 54,
+          "train_loss": 0.0161,
+          "val_loss": 0.5261,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 55,
+          "train_loss": 0.0153,
+          "val_loss": 0.5292,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 56,
+          "train_loss": 0.015,
+          "val_loss": 0.5789,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 57,
+          "train_loss": 0.0174,
+          "val_loss": 0.7203,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 58,
+          "train_loss": 0.0141,
+          "val_loss": 0.6985,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 59,
+          "train_loss": 0.0129,
+          "val_loss": 0.6763,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 60,
+          "train_loss": 0.0115,
+          "val_loss": 0.6532,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 61,
+          "train_loss": 0.0095,
+          "val_loss": 0.7347,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 62,
+          "train_loss": 0.0088,
+          "val_loss": 0.8018,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 63,
+          "train_loss": 0.0093,
+          "val_loss": 0.747,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 64,
+          "train_loss": 0.0096,
+          "val_loss": 0.6896,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 65,
+          "train_loss": 0.0119,
+          "val_loss": 0.7721,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 66,
+          "train_loss": 0.0071,
+          "val_loss": 0.7602,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 67,
+          "train_loss": 0.0096,
+          "val_loss": 0.6602,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 68,
+          "train_loss": 0.0093,
+          "val_loss": 0.7355,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 69,
+          "train_loss": 0.0094,
+          "val_loss": 0.7949,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 70,
+          "train_loss": 0.0145,
+          "val_loss": 0.7279,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 71,
+          "train_loss": 0.0149,
+          "val_loss": 0.8788,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 72,
+          "train_loss": 0.0138,
+          "val_loss": 0.7439,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 73,
+          "train_loss": 0.0366,
+          "val_loss": 0.6358,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 74,
+          "train_loss": 0.0362,
+          "val_loss": 0.8023,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 75,
+          "train_loss": 0.0351,
+          "val_loss": 0.7105,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 76,
+          "train_loss": 0.0417,
+          "val_loss": 1.17,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 77,
+          "train_loss": 0.0365,
+          "val_loss": 1.149,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 78,
+          "train_loss": 0.0471,
+          "val_loss": 1.3596,
+          "val_cer": 0.0717
+        }
+      ],
+      "pretrain": {
+        "n_clips": 427,
+        "n_signers": 90,
+        "best_epoch": 49,
+        "epochs_run": 79,
+        "best_val_cer": 0.5036057692307693
+      },
+      "model_file": "./models/step10_kaggle4_anna.pt",
+      "seconds": 465,
+      "train_signers": [
+        "saaya",
+        "thurushi"
+      ],
+      "train_scores": {
+        "n": 330,
+        "cer": 0.023404255319148935,
+        "word_acc": 0.9,
+        "letter_recall": 0.9780141843971631,
+        "n_no_jz": 270,
+        "cer_no_jz": 0.025906735751295335,
+        "word_acc_no_jz": 0.8888888888888888
+      },
+      "junk_start": 0.3212121212121212
+    },
+    "saaya": {
+      "params": 601883,
+      "best_epoch": 61,
+      "epochs_run": 91,
+      "best_val_cer": 0.06278026905829596,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.5238,
+          "val_loss": 1.2025,
+          "val_cer": 0.3857
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7189,
+          "val_loss": 1.3117,
+          "val_cer": 0.296
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.4732,
+          "val_loss": 0.9888,
+          "val_cer": 0.2377
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3736,
+          "val_loss": 1.3118,
+          "val_cer": 0.2063
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.2889,
+          "val_loss": 1.0474,
+          "val_cer": 0.1883
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.2511,
+          "val_loss": 1.0382,
+          "val_cer": 0.1794
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.1951,
+          "val_loss": 1.1677,
+          "val_cer": 0.1794
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.1863,
+          "val_loss": 1.1119,
+          "val_cer": 0.1614
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.1536,
+          "val_loss": 0.9674,
+          "val_cer": 0.1435
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.1518,
+          "val_loss": 1.0161,
+          "val_cer": 0.139
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.1296,
+          "val_loss": 1.1957,
+          "val_cer": 0.139
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.1035,
+          "val_loss": 1.1782,
+          "val_cer": 0.1121
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.1011,
+          "val_loss": 1.1482,
+          "val_cer": 0.1121
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.0885,
+          "val_loss": 1.109,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.0871,
+          "val_loss": 1.1735,
+          "val_cer": 0.1121
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.0822,
+          "val_loss": 1.2097,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.063,
+          "val_loss": 1.2464,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.0646,
+          "val_loss": 1.0624,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.0709,
+          "val_loss": 1.2861,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.0583,
+          "val_loss": 1.069,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.0595,
+          "val_loss": 1.1679,
+          "val_cer": 0.1076
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.0546,
+          "val_loss": 1.1985,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.0616,
+          "val_loss": 1.154,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.069,
+          "val_loss": 1.0778,
+          "val_cer": 0.1076
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.0622,
+          "val_loss": 1.186,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.0483,
+          "val_loss": 0.9827,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.0441,
+          "val_loss": 1.1413,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.0352,
+          "val_loss": 1.1639,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.0335,
+          "val_loss": 1.0864,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.0274,
+          "val_loss": 1.2869,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.0296,
+          "val_loss": 1.3158,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.028,
+          "val_loss": 0.9752,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.0269,
+          "val_loss": 1.0292,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.0365,
+          "val_loss": 1.0071,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.0384,
+          "val_loss": 0.9213,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.0465,
+          "val_loss": 1.1497,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.0288,
+          "val_loss": 1.081,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 38,
+          "train_loss": 0.027,
+          "val_loss": 0.9981,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 39,
+          "train_loss": 0.0289,
+          "val_loss": 0.954,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 40,
+          "train_loss": 0.0303,
+          "val_loss": 0.9859,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 41,
+          "train_loss": 0.034,
+          "val_loss": 0.9257,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 42,
+          "train_loss": 0.0268,
+          "val_loss": 1.1741,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 43,
+          "train_loss": 0.029,
+          "val_loss": 1.2252,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 44,
+          "train_loss": 0.0328,
+          "val_loss": 1.0735,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 45,
+          "train_loss": 0.0252,
+          "val_loss": 1.0894,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 46,
+          "train_loss": 0.0266,
+          "val_loss": 1.3657,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 47,
+          "train_loss": 0.03,
+          "val_loss": 1.1881,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 48,
+          "train_loss": 0.0291,
+          "val_loss": 0.9897,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 49,
+          "train_loss": 0.0232,
+          "val_loss": 1.3599,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 50,
+          "train_loss": 0.0371,
+          "val_loss": 1.1602,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 51,
+          "train_loss": 0.0276,
+          "val_loss": 1.0352,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 52,
+          "train_loss": 0.0184,
+          "val_loss": 1.0716,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 53,
+          "train_loss": 0.0206,
+          "val_loss": 1.3363,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 54,
+          "train_loss": 0.0186,
+          "val_loss": 0.8931,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 55,
+          "train_loss": 0.0246,
+          "val_loss": 1.0494,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 56,
+          "train_loss": 0.0206,
+          "val_loss": 1.1013,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 57,
+          "train_loss": 0.0135,
+          "val_loss": 0.9016,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 58,
+          "train_loss": 0.0129,
+          "val_loss": 1.1844,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 59,
+          "train_loss": 0.0116,
+          "val_loss": 0.9966,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 60,
+          "train_loss": 0.0126,
+          "val_loss": 1.0842,
+          "val_cer": 0.0628
+        },
+        {
+          "epoch": 61,
+          "train_loss": 0.0138,
+          "val_loss": 0.929,
+          "val_cer": 0.0628
+        },
+        {
+          "epoch": 62,
+          "train_loss": 0.0175,
+          "val_loss": 0.8505,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 63,
+          "train_loss": 0.02,
+          "val_loss": 0.9349,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 64,
+          "train_loss": 0.018,
+          "val_loss": 1.1419,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 65,
+          "train_loss": 0.0117,
+          "val_loss": 1.2034,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 66,
+          "train_loss": 0.0104,
+          "val_loss": 0.9457,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 67,
+          "train_loss": 0.0084,
+          "val_loss": 1.0459,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 68,
+          "train_loss": 0.0178,
+          "val_loss": 1.1401,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 69,
+          "train_loss": 0.0214,
+          "val_loss": 0.9317,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 70,
+          "train_loss": 0.0158,
+          "val_loss": 1.1307,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 71,
+          "train_loss": 0.0106,
+          "val_loss": 0.9673,
+          "val_cer": 0.0628
+        },
+        {
+          "epoch": 72,
+          "train_loss": 0.0098,
+          "val_loss": 1.0762,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 73,
+          "train_loss": 0.0078,
+          "val_loss": 1.2134,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 74,
+          "train_loss": 0.0112,
+          "val_loss": 1.1743,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 75,
+          "train_loss": 0.0135,
+          "val_loss": 1.4074,
+          "val_cer": 0.0673
+        },
+        {
+          "epoch": 76,
+          "train_loss": 0.0099,
+          "val_loss": 1.0496,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 77,
+          "train_loss": 0.0138,
+          "val_loss": 0.9897,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 78,
+          "train_loss": 0.0084,
+          "val_loss": 1.1963,
+          "val_cer": 0.0628
+        },
+        {
+          "epoch": 79,
+          "train_loss": 0.0064,
+          "val_loss": 1.1521,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 80,
+          "train_loss": 0.0042,
+          "val_loss": 1.1278,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 81,
+          "train_loss": 0.004,
+          "val_loss": 1.0785,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 82,
+          "train_loss": 0.0087,
+          "val_loss": 1.183,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 83,
+          "train_loss": 0.0086,
+          "val_loss": 1.3196,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 84,
+          "train_loss": 0.0074,
+          "val_loss": 1.3056,
+          "val_cer": 0.0628
+        },
+        {
+          "epoch": 85,
+          "train_loss": 0.0105,
+          "val_loss": 1.0731,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 86,
+          "train_loss": 0.0119,
+          "val_loss": 1.0382,
+          "val_cer": 0.0628
+        },
+        {
+          "epoch": 87,
+          "train_loss": 0.009,
+          "val_loss": 1.1157,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 88,
+          "train_loss": 0.0138,
+          "val_loss": 1.3114,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 89,
+          "train_loss": 0.0058,
+          "val_loss": 1.3629,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 90,
+          "train_loss": 0.0046,
+          "val_loss": 1.3464,
+          "val_cer": 0.0762
+        },
+        {
+          "epoch": 91,
+          "train_loss": 0.0051,
+          "val_loss": 1.3114,
+          "val_cer": 0.0807
+        }
+      ],
+      "pretrain": {
+        "n_clips": 427,
+        "n_signers": 90,
+        "best_epoch": 50,
+        "epochs_run": 80,
+        "best_val_cer": 0.5132211538461539
+      },
+      "model_file": "./models/step10_kaggle4_saaya.pt",
+      "seconds": 491,
+      "train_signers": [
+        "anna",
+        "thurushi"
+      ],
+      "train_scores": {
+        "n": 330,
+        "cer": 0.01276595744680851,
+        "word_acc": 0.9515151515151515,
+        "letter_recall": 0.9900709219858156,
+        "n_no_jz": 270,
+        "cer_no_jz": 0.015544041450777202,
+        "word_acc_no_jz": 0.9407407407407408
+      },
+      "junk_start": 0.030303030303030304
+    },
+    "thurushi": {
+      "params": 601883,
+      "best_epoch": 21,
+      "epochs_run": 51,
+      "best_val_cer": 0.07174887892376682,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.605,
+          "val_loss": 1.1538,
+          "val_cer": 0.3812
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7506,
+          "val_loss": 0.9066,
+          "val_cer": 0.2601
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.4928,
+          "val_loss": 0.6623,
+          "val_cer": 0.2466
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3459,
+          "val_loss": 0.6051,
+          "val_cer": 0.2108
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.2751,
+          "val_loss": 0.7428,
+          "val_cer": 0.1704
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.2477,
+          "val_loss": 0.4469,
+          "val_cer": 0.139
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.2007,
+          "val_loss": 0.8395,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.1597,
+          "val_loss": 0.5985,
+          "val_cer": 0.1211
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.1515,
+          "val_loss": 0.6841,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.1147,
+          "val_loss": 0.6822,
+          "val_cer": 0.1166
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.105,
+          "val_loss": 0.4351,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.0935,
+          "val_loss": 0.5017,
+          "val_cer": 0.1121
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.0932,
+          "val_loss": 0.5124,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.0864,
+          "val_loss": 0.4074,
+          "val_cer": 0.1076
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.0773,
+          "val_loss": 0.8166,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.0662,
+          "val_loss": 0.7502,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.0611,
+          "val_loss": 0.6498,
+          "val_cer": 0.1031
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.0722,
+          "val_loss": 0.6447,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.0635,
+          "val_loss": 0.6103,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.062,
+          "val_loss": 0.4985,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.0682,
+          "val_loss": 0.5116,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.0629,
+          "val_loss": 0.6713,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.0644,
+          "val_loss": 0.4704,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.053,
+          "val_loss": 0.4468,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.0545,
+          "val_loss": 0.6253,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.0574,
+          "val_loss": 0.7797,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.046,
+          "val_loss": 0.7439,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.05,
+          "val_loss": 0.8378,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.0478,
+          "val_loss": 0.9231,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.0478,
+          "val_loss": 0.8386,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 31,
+          "train_loss": 0.0492,
+          "val_loss": 0.5576,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 32,
+          "train_loss": 0.0469,
+          "val_loss": 0.6085,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 33,
+          "train_loss": 0.0407,
+          "val_loss": 0.7043,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 34,
+          "train_loss": 0.0427,
+          "val_loss": 0.8634,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 35,
+          "train_loss": 0.0399,
+          "val_loss": 0.7412,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 36,
+          "train_loss": 0.0397,
+          "val_loss": 1.0436,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 37,
+          "train_loss": 0.0429,
+          "val_loss": 0.8961,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 38,
+          "train_loss": 0.0443,
+          "val_loss": 0.8496,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 39,
+          "train_loss": 0.0436,
+          "val_loss": 1.0459,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 40,
+          "train_loss": 0.037,
+          "val_loss": 1.1835,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 41,
+          "train_loss": 0.0373,
+          "val_loss": 1.157,
+          "val_cer": 0.0807
+        },
+        {
+          "epoch": 42,
+          "train_loss": 0.0322,
+          "val_loss": 1.3071,
+          "val_cer": 0.0942
+        },
+        {
+          "epoch": 43,
+          "train_loss": 0.0321,
+          "val_loss": 1.1495,
+          "val_cer": 0.0717
+        },
+        {
+          "epoch": 44,
+          "train_loss": 0.034,
+          "val_loss": 1.0214,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 45,
+          "train_loss": 0.0287,
+          "val_loss": 1.1882,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 46,
+          "train_loss": 0.0252,
+          "val_loss": 1.246,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 47,
+          "train_loss": 0.0231,
+          "val_loss": 1.4041,
+          "val_cer": 0.0987
+        },
+        {
+          "epoch": 48,
+          "train_loss": 0.0224,
+          "val_loss": 1.3589,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 49,
+          "train_loss": 0.0203,
+          "val_loss": 1.2526,
+          "val_cer": 0.0897
+        },
+        {
+          "epoch": 50,
+          "train_loss": 0.0253,
+          "val_loss": 1.3319,
+          "val_cer": 0.0852
+        },
+        {
+          "epoch": 51,
+          "train_loss": 0.0232,
+          "val_loss": 1.2909,
+          "val_cer": 0.0807
+        }
+      ],
+      "pretrain": {
+        "n_clips": 427,
+        "n_signers": 90,
+        "best_epoch": 81,
+        "epochs_run": 111,
+        "best_val_cer": 0.5036057692307693
+      },
+      "model_file": "./models/step10_kaggle4_thurushi.pt",
+      "seconds": 513,
+      "train_signers": [
+        "anna",
+        "saaya"
+      ],
+      "train_scores": {
+        "n": 330,
+        "cer": 0.04822695035460993,
+        "word_acc": 0.8151515151515152,
+        "letter_recall": 0.9524822695035461,
+        "n_no_jz": 270,
+        "cer_no_jz": 0.05008635578583765,
+        "word_acc_no_jz": 0.8111111111111111
+      },
+      "junk_start": 0.08484848484848485
+    }
+  },
+  "new_words": null,
+  "baseline_b": {
+    "anna": {
+      "n": 165,
+      "cer": 0.4198581560283688,
+      "word_acc": 0.07878787878787878,
+      "letter_recall": 0.649645390070922,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.385146804835924,
+      "word_acc_no_jz": 0.0962962962962963
+    },
+    "saaya": {
+      "n": 165,
+      "cer": 0.39858156028368796,
+      "word_acc": 0.21818181818181817,
+      "letter_recall": 0.6822695035460993,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.33678756476683935,
+      "word_acc_no_jz": 0.26666666666666666
+    },
+    "thurushi": {
+      "n": 165,
+      "cer": 0.2794326241134752,
+      "word_acc": 0.2545454545454545,
+      "letter_recall": 0.7319148936170212,
+      "n_no_jz": 135,
+      "cer_no_jz": 0.2469775474956822,
+      "word_acc_no_jz": 0.3111111111111111
+    },
+    "all": {
+      "n": 495,
+      "cer": 0.3659574468085106,
+      "word_acc": 0.18383838383838383,
+      "letter_recall": 0.6879432624113475,
+      "n_no_jz": 405,
+      "cer_no_jz": 0.3229706390328152,
+      "word_acc_no_jz": 0.22469135802469137
+    }
+  },
+  "examples": {
+    "APPLE": {
+      "anna": "FAPLE",
+      "saaya": "APLE",
+      "thurushi": "APLE"
+    },
+    "BALL": {
+      "anna": "FALL",
+      "saaya": "BALL",
+      "thurushi": "BAL"
+    },
+    "BIRTHDAY": {
+      "anna": "FIRTHDAY",
+      "saaya": "BITHDAY",
+      "thurushi": "BIERTHDSAY"
+    },
+    "BOOK": {
+      "anna": "FOK",
+      "saaya": "BOOK",
+      "thurushi": "BOK"
+    },
+    "BOX": {
+      "anna": "FOOX",
+      "saaya": "OX",
+      "thurushi": "BOZ"
+    },
+    "CAT": {
+      "anna": "CAT",
+      "saaya": "CAT",
+      "thurushi": "CAT"
+    },
+    "COFFEE": {
+      "anna": "FCCOFE",
+      "saaya": "COFO",
+      "thurushi": "COFE"
+    },
+    "DAD": {
+      "anna": "CADK",
+      "saaya": "DAD",
+      "thurushi": "DAD"
+    },
+    "DOG": {
+      "anna": "FOMOG",
+      "saaya": "DOGG",
+      "thurushi": "DEGH"
+    },
+    "EGG": {
+      "anna": "FEG",
+      "saaya": "EGGGG",
+      "thurushi": "EG"
+    },
+    "ENJOY": {
+      "anna": "ENJOY",
+      "saaya": "ENJOY",
+      "thurushi": "ENJOY"
+    },
+    "EXTRA": {
+      "anna": "EXTRA",
+      "saaya": "EDTRA",
+      "thurushi": "ETRA"
+    },
+    "FAMILY": {
+      "anna": "FAMILY",
+      "saaya": "FAMILY",
+      "thurushi": "FAMILY"
+    },
+    "FOX": {
+      "anna": "FOX",
+      "saaya": "FOOX",
+      "thurushi": "FEX"
+    },
+    "FRIEND": {
+      "anna": "FRIEND",
+      "saaya": "FRIEND",
+      "thurushi": "FRIEND"
+    },
+    "FUZZY": {
+      "anna": "FRZZZY",
+      "saaya": "FUZZY",
+      "thurushi": "FRZZAY"
+    },
+    "GIFT": {
+      "anna": "FLIFT",
+      "saaya": "GIFT",
+      "thurushi": "GIFT"
+    },
+    "GOOD": {
+      "anna": "FLOD",
+      "saaya": "GOOD",
+      "thurushi": "GOD"
+    },
+    "GYM": {
+      "anna": "CYM",
+      "saaya": "GYM",
+      "thurushi": "GYM"
+    },
+    "HELLO": {
+      "anna": "HELOY",
+      "saaya": "HELLO",
+      "thurushi": "HEO"
+    },
+    "HI": {
+      "anna": "FHIASW",
+      "saaya": "HI",
+      "thurushi": "HIY"
+    },
+    "JAZZ": {
+      "anna": "FAZZZ",
+      "saaya": "JAZZ",
+      "thurushi": "JAZZ"
+    },
+    "JOB": {
+      "anna": "FJOB",
+      "saaya": "JOB",
+      "thurushi": "JOB"
+    },
+    "JUICE": {
+      "anna": "UICE",
+      "saaya": "JUICE",
+      "thurushi": "JUICOE"
+    },
+    "JUMP": {
+      "anna": "FJUM",
+      "saaya": "JUMP",
+      "thurushi": "JUMP"
+    },
+    "KEY": {
+      "anna": "EY",
+      "saaya": "KEY",
+      "thurushi": "KEY"
+    },
+    "LETTER": {
+      "anna": "LETER",
+      "saaya": "LETER",
+      "thurushi": "LETER"
+    },
+    "LOVE": {
+      "anna": "LOVE",
+      "saaya": "LOVE",
+      "thurushi": "LOVE"
+    },
+    "MILK": {
+      "anna": "FMILK",
+      "saaya": "MILK",
+      "thurushi": "MILK"
+    },
+    "MY": {
+      "anna": "FMY",
+      "saaya": "MY",
+      "thurushi": "MAY"
+    },
+    "NAME": {
+      "anna": "FRNAME",
+      "saaya": "NAMEE",
+      "thurushi": "A"
+    },
+    "NO": {
+      "anna": "FO",
+      "saaya": "NO",
+      "thurushi": "N"
+    },
+    "PIZZA": {
+      "anna": "IZZA",
+      "saaya": "PGIZZA",
+      "thurushi": "PIZZA"
+    },
+    "PLEASE": {
+      "anna": "LEASE",
+      "saaya": "PLEASE",
+      "thurushi": "PLESE"
+    },
+    "QUEEN": {
+      "anna": "QUEN",
+      "saaya": "QUEN",
+      "thurushi": "PQUEN"
+    },
+    "QUICK": {
+      "anna": "QUICK",
+      "saaya": "QUICK",
+      "thurushi": "PQUIEOD"
+    },
+    "QUIET": {
+      "anna": "QUIET",
+      "saaya": "QUIET",
+      "thurushi": "PQUIET"
+    },
+    "QUIZ": {
+      "anna": "FQUIZ",
+      "saaya": "PQUIZ",
+      "thurushi": "PQURIZ"
+    },
+    "SCHOOL": {
+      "anna": "SCHOL",
+      "saaya": "SCHOL",
+      "thurushi": "SCHOL"
+    },
+    "SIX": {
+      "anna": "FSIX",
+      "saaya": "SIX",
+      "thurushi": "SI"
+    },
+    "SORRY": {
+      "anna": "FSORDRY",
+      "saaya": "SORRY",
+      "thurushi": "SOERY"
+    },
+    "SQUARE": {
+      "anna": "FSARE",
+      "saaya": "SQUARE",
+      "thurushi": "SQURARE"
+    },
+    "TAXI": {
+      "anna": "FTAXI",
+      "saaya": "SAXI",
+      "thurushi": "TAI"
+    },
+    "THANKS": {
+      "anna": "FTHANK",
+      "saaya": "THANKS",
+      "thurushi": "THANS"
+    },
+    "VAN": {
+      "anna": "AN",
+      "saaya": "VAN",
+      "thurushi": "VAN"
+    },
+    "VIDEO": {
+      "anna": "VIDKEO",
+      "saaya": "VIDEO",
+      "thurushi": "VIEO"
+    },
+    "VOW": {
+      "anna": "OW",
+      "saaya": "VOW",
+      "thurushi": "VOW"
+    },
+    "WALK": {
+      "anna": "FALK",
+      "saaya": "WALK",
+      "thurushi": "BALK"
+    },
+    "WATER": {
+      "anna": "FATER",
+      "saaya": "WATER",
+      "thurushi": "BATER"
+    },
+    "WAVE": {
+      "anna": "AVE",
+      "saaya": "WAVE",
+      "thurushi": "WARE"
+    },
+    "WEB": {
+      "anna": "FEB",
+      "saaya": "WEB",
+      "thurushi": "WEB"
+    },
+    "WEEKEND": {
+      "anna": "FKENDK",
+      "saaya": "WEKEND",
+      "thurushi": "WEDEND"
+    },
+    "YES": {
+      "anna": "FY",
+      "saaya": "YEAS",
+      "thurushi": "YES"
+    },
+    "ZERO": {
+      "anna": "ZERO",
+      "saaya": "ZERO",
+      "thurushi": "ZZERO"
+    },
+    "ZOO": {
+      "anna": "ZO",
+      "saaya": "ZOO",
+      "thurushi": "ZZO"
+    }
+  },
+  "predictions": [
+    {
+      "path": "./data_seq/APPLE/anna_0.npz",
+      "word": "APPLE",
+      "signer": "anna",
+      "pred": "FAPLE",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 6.711
+    },
+    {
+      "path": "./data_seq/APPLE/anna_1.npz",
+      "word": "APPLE",
+      "signer": "anna",
+      "pred": "APLE",
+      "secs": 5.6,
+      "frames": 85,
+      "ms": 6.215
+    },
+    {
+      "path": "./data_seq/APPLE/anna_2.npz",
+      "word": "APPLE",
+      "signer": "anna",
+      "pred": "CAPE",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.598
+    },
+    {
+      "path": "./data_seq/BALL/anna_0.npz",
+      "word": "BALL",
+      "signer": "anna",
+      "pred": "FALL",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.341
+    },
+    {
+      "path": "./data_seq/BALL/anna_1.npz",
+      "word": "BALL",
+      "signer": "anna",
+      "pred": "FALL",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.911
+    },
+    {
+      "path": "./data_seq/BALL/anna_2.npz",
+      "word": "BALL",
+      "signer": "anna",
+      "pred": "FALL",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.982
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/anna_0.npz",
+      "word": "BIRTHDAY",
+      "signer": "anna",
+      "pred": "FIRTHDAY",
+      "secs": 8.267,
+      "frames": 125,
+      "ms": 8.712
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/anna_1.npz",
+      "word": "BIRTHDAY",
+      "signer": "anna",
+      "pred": "FIRTHAY",
+      "secs": 8.6,
+      "frames": 130,
+      "ms": 8.257
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/anna_2.npz",
+      "word": "BIRTHDAY",
+      "signer": "anna",
+      "pred": "FIRTHAY",
+      "secs": 9.267,
+      "frames": 140,
+      "ms": 8.701
+    },
+    {
+      "path": "./data_seq/BOOK/anna_0.npz",
+      "word": "BOOK",
+      "signer": "anna",
+      "pred": "FOK",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.238
+    },
+    {
+      "path": "./data_seq/BOOK/anna_1.npz",
+      "word": "BOOK",
+      "signer": "anna",
+      "pred": "FOOK",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.648
+    },
+    {
+      "path": "./data_seq/BOOK/anna_2.npz",
+      "word": "BOOK",
+      "signer": "anna",
+      "pred": "FOOK",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.446
+    },
+    {
+      "path": "./data_seq/BOX/anna_0.npz",
+      "word": "BOX",
+      "signer": "anna",
+      "pred": "FOOX",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.188
+    },
+    {
+      "path": "./data_seq/BOX/anna_1.npz",
+      "word": "BOX",
+      "signer": "anna",
+      "pred": "FOOX",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.022
+    },
+    {
+      "path": "./data_seq/BOX/anna_2.npz",
+      "word": "BOX",
+      "signer": "anna",
+      "pred": "FOX",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.105
+    },
+    {
+      "path": "./data_seq/CAT/anna_0.npz",
+      "word": "CAT",
+      "signer": "anna",
+      "pred": "CAT",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.703
+    },
+    {
+      "path": "./data_seq/CAT/anna_1.npz",
+      "word": "CAT",
+      "signer": "anna",
+      "pred": "CAT",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.202
+    },
+    {
+      "path": "./data_seq/CAT/anna_2.npz",
+      "word": "CAT",
+      "signer": "anna",
+      "pred": "CCAT",
+      "secs": 3.8,
+      "frames": 58,
+      "ms": 3.777
+    },
+    {
+      "path": "./data_seq/COFFEE/anna_0.npz",
+      "word": "COFFEE",
+      "signer": "anna",
+      "pred": "FCCOFE",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 4.859
+    },
+    {
+      "path": "./data_seq/COFFEE/anna_1.npz",
+      "word": "COFFEE",
+      "signer": "anna",
+      "pred": "FCOFFE",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 5.518
+    },
+    {
+      "path": "./data_seq/COFFEE/anna_2.npz",
+      "word": "COFFEE",
+      "signer": "anna",
+      "pred": "FCOFFE",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 5.76
+    },
+    {
+      "path": "./data_seq/DAD/anna_0.npz",
+      "word": "DAD",
+      "signer": "anna",
+      "pred": "CADK",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.53
+    },
+    {
+      "path": "./data_seq/DAD/anna_1.npz",
+      "word": "DAD",
+      "signer": "anna",
+      "pred": "ADK",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.236
+    },
+    {
+      "path": "./data_seq/DAD/anna_2.npz",
+      "word": "DAD",
+      "signer": "anna",
+      "pred": "AK",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.708
+    },
+    {
+      "path": "./data_seq/DOG/anna_0.npz",
+      "word": "DOG",
+      "signer": "anna",
+      "pred": "FOMOG",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.868
+    },
+    {
+      "path": "./data_seq/DOG/anna_1.npz",
+      "word": "DOG",
+      "signer": "anna",
+      "pred": "KOG",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.295
+    },
+    {
+      "path": "./data_seq/DOG/anna_2.npz",
+      "word": "DOG",
+      "signer": "anna",
+      "pred": "OG",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.361
+    },
+    {
+      "path": "./data_seq/EGG/anna_0.npz",
+      "word": "EGG",
+      "signer": "anna",
+      "pred": "FEG",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.19
+    },
+    {
+      "path": "./data_seq/EGG/anna_1.npz",
+      "word": "EGG",
+      "signer": "anna",
+      "pred": "FEG",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.75
+    },
+    {
+      "path": "./data_seq/EGG/anna_2.npz",
+      "word": "EGG",
+      "signer": "anna",
+      "pred": "BEG",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.614
+    },
+    {
+      "path": "./data_seq/ENJOY/anna_0.npz",
+      "word": "ENJOY",
+      "signer": "anna",
+      "pred": "ENJOY",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.857
+    },
+    {
+      "path": "./data_seq/ENJOY/anna_1.npz",
+      "word": "ENJOY",
+      "signer": "anna",
+      "pred": "ENJOY",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.731
+    },
+    {
+      "path": "./data_seq/ENJOY/anna_2.npz",
+      "word": "ENJOY",
+      "signer": "anna",
+      "pred": "FENJOY",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.772
+    },
+    {
+      "path": "./data_seq/EXTRA/anna_0.npz",
+      "word": "EXTRA",
+      "signer": "anna",
+      "pred": "EXTRA",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 6.448
+    },
+    {
+      "path": "./data_seq/EXTRA/anna_1.npz",
+      "word": "EXTRA",
+      "signer": "anna",
+      "pred": "FEXTRA",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.776
+    },
+    {
+      "path": "./data_seq/EXTRA/anna_2.npz",
+      "word": "EXTRA",
+      "signer": "anna",
+      "pred": "EXTRA",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 5.521
+    },
+    {
+      "path": "./data_seq/FAMILY/anna_0.npz",
+      "word": "FAMILY",
+      "signer": "anna",
+      "pred": "FAMILY",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.45
+    },
+    {
+      "path": "./data_seq/FAMILY/anna_1.npz",
+      "word": "FAMILY",
+      "signer": "anna",
+      "pred": "FAMILY",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.49
+    },
+    {
+      "path": "./data_seq/FAMILY/anna_2.npz",
+      "word": "FAMILY",
+      "signer": "anna",
+      "pred": "FAMILY",
+      "secs": 6.133,
+      "frames": 93,
+      "ms": 6.888
+    },
+    {
+      "path": "./data_seq/FOX/anna_0.npz",
+      "word": "FOX",
+      "signer": "anna",
+      "pred": "FOX",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.798
+    },
+    {
+      "path": "./data_seq/FOX/anna_1.npz",
+      "word": "FOX",
+      "signer": "anna",
+      "pred": "FOKD",
+      "secs": 3.6,
+      "frames": 55,
+      "ms": 4.065
+    },
+    {
+      "path": "./data_seq/FOX/anna_2.npz",
+      "word": "FOX",
+      "signer": "anna",
+      "pred": "FOX",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.954
+    },
+    {
+      "path": "./data_seq/FRIEND/anna_0.npz",
+      "word": "FRIEND",
+      "signer": "anna",
+      "pred": "FRIEND",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.494
+    },
+    {
+      "path": "./data_seq/FRIEND/anna_1.npz",
+      "word": "FRIEND",
+      "signer": "anna",
+      "pred": "FRIENKND",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 6.67
+    },
+    {
+      "path": "./data_seq/FRIEND/anna_2.npz",
+      "word": "FRIEND",
+      "signer": "anna",
+      "pred": "FRIENK",
+      "secs": 6.933,
+      "frames": 105,
+      "ms": 7.565
+    },
+    {
+      "path": "./data_seq/FUZZY/anna_0.npz",
+      "word": "FUZZY",
+      "signer": "anna",
+      "pred": "FRZZZY",
+      "secs": 6.133,
+      "frames": 93,
+      "ms": 6.67
+    },
+    {
+      "path": "./data_seq/FUZZY/anna_1.npz",
+      "word": "FUZZY",
+      "signer": "anna",
+      "pred": "FUZZY",
+      "secs": 6.4,
+      "frames": 97,
+      "ms": 7.157
+    },
+    {
+      "path": "./data_seq/FUZZY/anna_2.npz",
+      "word": "FUZZY",
+      "signer": "anna",
+      "pred": "FRZZZRY",
+      "secs": 6.467,
+      "frames": 98,
+      "ms": 7.232
+    },
+    {
+      "path": "./data_seq/GIFT/anna_0.npz",
+      "word": "GIFT",
+      "signer": "anna",
+      "pred": "FLIFT",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 5.276
+    },
+    {
+      "path": "./data_seq/GIFT/anna_1.npz",
+      "word": "GIFT",
+      "signer": "anna",
+      "pred": "FIFT",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 6.07
+    },
+    {
+      "path": "./data_seq/GIFT/anna_2.npz",
+      "word": "GIFT",
+      "signer": "anna",
+      "pred": "FIFT",
+      "secs": 4.733,
+      "frames": 72,
+      "ms": 5.543
+    },
+    {
+      "path": "./data_seq/GOOD/anna_0.npz",
+      "word": "GOOD",
+      "signer": "anna",
+      "pred": "FLOD",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.559
+    },
+    {
+      "path": "./data_seq/GOOD/anna_1.npz",
+      "word": "GOOD",
+      "signer": "anna",
+      "pred": "CLGOD",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.872
+    },
+    {
+      "path": "./data_seq/GOOD/anna_2.npz",
+      "word": "GOOD",
+      "signer": "anna",
+      "pred": "FLGOD",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.749
+    },
+    {
+      "path": "./data_seq/GYM/anna_0.npz",
+      "word": "GYM",
+      "signer": "anna",
+      "pred": "CYM",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.84
+    },
+    {
+      "path": "./data_seq/GYM/anna_1.npz",
+      "word": "GYM",
+      "signer": "anna",
+      "pred": "FYM",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 4.209
+    },
+    {
+      "path": "./data_seq/GYM/anna_2.npz",
+      "word": "GYM",
+      "signer": "anna",
+      "pred": "YM",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 4.001
+    },
+    {
+      "path": "./data_seq/HELLO/anna_0.npz",
+      "word": "HELLO",
+      "signer": "anna",
+      "pred": "HELOY",
+      "secs": 4.133,
+      "frames": 63,
+      "ms": 4.419
+    },
+    {
+      "path": "./data_seq/HELLO/anna_1.npz",
+      "word": "HELLO",
+      "signer": "anna",
+      "pred": "HELO",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.364
+    },
+    {
+      "path": "./data_seq/HELLO/anna_2.npz",
+      "word": "HELLO",
+      "signer": "anna",
+      "pred": "HELO",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.354
+    },
+    {
+      "path": "./data_seq/HI/anna_0.npz",
+      "word": "HI",
+      "signer": "anna",
+      "pred": "FHIASW",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.732
+    },
+    {
+      "path": "./data_seq/HI/anna_1.npz",
+      "word": "HI",
+      "signer": "anna",
+      "pred": "CHIX",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.255
+    },
+    {
+      "path": "./data_seq/HI/anna_2.npz",
+      "word": "HI",
+      "signer": "anna",
+      "pred": "HIOS",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 3.065
+    },
+    {
+      "path": "./data_seq/JAZZ/anna_0.npz",
+      "word": "JAZZ",
+      "signer": "anna",
+      "pred": "FAZZZ",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.563
+    },
+    {
+      "path": "./data_seq/JAZZ/anna_1.npz",
+      "word": "JAZZ",
+      "signer": "anna",
+      "pred": "FJAZTZ",
+      "secs": 6.467,
+      "frames": 98,
+      "ms": 7.126
+    },
+    {
+      "path": "./data_seq/JAZZ/anna_2.npz",
+      "word": "JAZZ",
+      "signer": "anna",
+      "pred": "FAZZ",
+      "secs": 6.267,
+      "frames": 95,
+      "ms": 6.681
+    },
+    {
+      "path": "./data_seq/JOB/anna_0.npz",
+      "word": "JOB",
+      "signer": "anna",
+      "pred": "FJOB",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.146
+    },
+    {
+      "path": "./data_seq/JOB/anna_1.npz",
+      "word": "JOB",
+      "signer": "anna",
+      "pred": "FJOB",
+      "secs": 4.133,
+      "frames": 63,
+      "ms": 4.534
+    },
+    {
+      "path": "./data_seq/JOB/anna_2.npz",
+      "word": "JOB",
+      "signer": "anna",
+      "pred": "FJOB",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 3.819
+    },
+    {
+      "path": "./data_seq/JUICE/anna_0.npz",
+      "word": "JUICE",
+      "signer": "anna",
+      "pred": "UICE",
+      "secs": 5.133,
+      "frames": 78,
+      "ms": 5.042
+    },
+    {
+      "path": "./data_seq/JUICE/anna_1.npz",
+      "word": "JUICE",
+      "signer": "anna",
+      "pred": "FJUICE",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 5.356
+    },
+    {
+      "path": "./data_seq/JUICE/anna_2.npz",
+      "word": "JUICE",
+      "signer": "anna",
+      "pred": "FJUICE",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 5.787
+    },
+    {
+      "path": "./data_seq/JUMP/anna_0.npz",
+      "word": "JUMP",
+      "signer": "anna",
+      "pred": "FJUM",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.515
+    },
+    {
+      "path": "./data_seq/JUMP/anna_1.npz",
+      "word": "JUMP",
+      "signer": "anna",
+      "pred": "FJUMP",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 4.67
+    },
+    {
+      "path": "./data_seq/JUMP/anna_2.npz",
+      "word": "JUMP",
+      "signer": "anna",
+      "pred": "FJUM",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.292
+    },
+    {
+      "path": "./data_seq/KEY/anna_0.npz",
+      "word": "KEY",
+      "signer": "anna",
+      "pred": "EY",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.378
+    },
+    {
+      "path": "./data_seq/KEY/anna_1.npz",
+      "word": "KEY",
+      "signer": "anna",
+      "pred": "KEY",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.748
+    },
+    {
+      "path": "./data_seq/KEY/anna_2.npz",
+      "word": "KEY",
+      "signer": "anna",
+      "pred": "KEY",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.64
+    },
+    {
+      "path": "./data_seq/LETTER/anna_0.npz",
+      "word": "LETTER",
+      "signer": "anna",
+      "pred": "LETER",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.57
+    },
+    {
+      "path": "./data_seq/LETTER/anna_1.npz",
+      "word": "LETTER",
+      "signer": "anna",
+      "pred": "LETER",
+      "secs": 6.2,
+      "frames": 94,
+      "ms": 7.044
+    },
+    {
+      "path": "./data_seq/LETTER/anna_2.npz",
+      "word": "LETTER",
+      "signer": "anna",
+      "pred": "LETER",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 7.324
+    },
+    {
+      "path": "./data_seq/LOVE/anna_0.npz",
+      "word": "LOVE",
+      "signer": "anna",
+      "pred": "LOVE",
+      "secs": 3.8,
+      "frames": 58,
+      "ms": 4.21
+    },
+    {
+      "path": "./data_seq/LOVE/anna_1.npz",
+      "word": "LOVE",
+      "signer": "anna",
+      "pred": "LOVE",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 4.442
+    },
+    {
+      "path": "./data_seq/LOVE/anna_2.npz",
+      "word": "LOVE",
+      "signer": "anna",
+      "pred": "LOVE",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.226
+    },
+    {
+      "path": "./data_seq/MILK/anna_0.npz",
+      "word": "MILK",
+      "signer": "anna",
+      "pred": "FMILK",
+      "secs": 4.267,
+      "frames": 65,
+      "ms": 4.377
+    },
+    {
+      "path": "./data_seq/MILK/anna_1.npz",
+      "word": "MILK",
+      "signer": "anna",
+      "pred": "FMILK",
+      "secs": 4.067,
+      "frames": 62,
+      "ms": 4.278
+    },
+    {
+      "path": "./data_seq/MILK/anna_2.npz",
+      "word": "MILK",
+      "signer": "anna",
+      "pred": "FMILK",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 4.36
+    },
+    {
+      "path": "./data_seq/MY/anna_0.npz",
+      "word": "MY",
+      "signer": "anna",
+      "pred": "FMY",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 3.242
+    },
+    {
+      "path": "./data_seq/MY/anna_1.npz",
+      "word": "MY",
+      "signer": "anna",
+      "pred": "FMY",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.929
+    },
+    {
+      "path": "./data_seq/MY/anna_2.npz",
+      "word": "MY",
+      "signer": "anna",
+      "pred": "FMY",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.277
+    },
+    {
+      "path": "./data_seq/NAME/anna_0.npz",
+      "word": "NAME",
+      "signer": "anna",
+      "pred": "FRNAME",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.831
+    },
+    {
+      "path": "./data_seq/NAME/anna_1.npz",
+      "word": "NAME",
+      "signer": "anna",
+      "pred": "FAME",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.815
+    },
+    {
+      "path": "./data_seq/NAME/anna_2.npz",
+      "word": "NAME",
+      "signer": "anna",
+      "pred": "FNAME",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.947
+    },
+    {
+      "path": "./data_seq/NO/anna_0.npz",
+      "word": "NO",
+      "signer": "anna",
+      "pred": "FO",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 2.297
+    },
+    {
+      "path": "./data_seq/NO/anna_1.npz",
+      "word": "NO",
+      "signer": "anna",
+      "pred": "FO",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.719
+    },
+    {
+      "path": "./data_seq/NO/anna_2.npz",
+      "word": "NO",
+      "signer": "anna",
+      "pred": "FOCO",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.829
+    },
+    {
+      "path": "./data_seq/PIZZA/anna_0.npz",
+      "word": "PIZZA",
+      "signer": "anna",
+      "pred": "IZZA",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 6.427
+    },
+    {
+      "path": "./data_seq/PIZZA/anna_1.npz",
+      "word": "PIZZA",
+      "signer": "anna",
+      "pred": "FIZZA",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.944
+    },
+    {
+      "path": "./data_seq/PIZZA/anna_2.npz",
+      "word": "PIZZA",
+      "signer": "anna",
+      "pred": "IZZA",
+      "secs": 6.2,
+      "frames": 94,
+      "ms": 6.741
+    },
+    {
+      "path": "./data_seq/PLEASE/anna_0.npz",
+      "word": "PLEASE",
+      "signer": "anna",
+      "pred": "LEASE",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 6.232
+    },
+    {
+      "path": "./data_seq/PLEASE/anna_1.npz",
+      "word": "PLEASE",
+      "signer": "anna",
+      "pred": "PLEASE",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 6.195
+    },
+    {
+      "path": "./data_seq/PLEASE/anna_2.npz",
+      "word": "PLEASE",
+      "signer": "anna",
+      "pred": "FLEASE",
+      "secs": 5.6,
+      "frames": 85,
+      "ms": 6.174
+    },
+    {
+      "path": "./data_seq/QUEEN/anna_0.npz",
+      "word": "QUEEN",
+      "signer": "anna",
+      "pred": "QUEN",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 5.001
+    },
+    {
+      "path": "./data_seq/QUEEN/anna_1.npz",
+      "word": "QUEEN",
+      "signer": "anna",
+      "pred": "QUEN",
+      "secs": 5.467,
+      "frames": 83,
+      "ms": 5.911
+    },
+    {
+      "path": "./data_seq/QUEEN/anna_2.npz",
+      "word": "QUEEN",
+      "signer": "anna",
+      "pred": "FQUEN",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.571
+    },
+    {
+      "path": "./data_seq/QUICK/anna_0.npz",
+      "word": "QUICK",
+      "signer": "anna",
+      "pred": "QUICK",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.626
+    },
+    {
+      "path": "./data_seq/QUICK/anna_1.npz",
+      "word": "QUICK",
+      "signer": "anna",
+      "pred": "QUICK",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.47
+    },
+    {
+      "path": "./data_seq/QUICK/anna_2.npz",
+      "word": "QUICK",
+      "signer": "anna",
+      "pred": "QUICK",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 5.05
+    },
+    {
+      "path": "./data_seq/QUIET/anna_0.npz",
+      "word": "QUIET",
+      "signer": "anna",
+      "pred": "QUIET",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 4.878
+    },
+    {
+      "path": "./data_seq/QUIET/anna_1.npz",
+      "word": "QUIET",
+      "signer": "anna",
+      "pred": "FQUIET",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 5.287
+    },
+    {
+      "path": "./data_seq/QUIET/anna_2.npz",
+      "word": "QUIET",
+      "signer": "anna",
+      "pred": "QUIET",
+      "secs": 5.133,
+      "frames": 78,
+      "ms": 5.625
+    },
+    {
+      "path": "./data_seq/QUIZ/anna_0.npz",
+      "word": "QUIZ",
+      "signer": "anna",
+      "pred": "FQUIZ",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 5.284
+    },
+    {
+      "path": "./data_seq/QUIZ/anna_1.npz",
+      "word": "QUIZ",
+      "signer": "anna",
+      "pred": "FQUIZ",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 6.209
+    },
+    {
+      "path": "./data_seq/QUIZ/anna_2.npz",
+      "word": "QUIZ",
+      "signer": "anna",
+      "pred": "QUIZZZX",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 6.046
+    },
+    {
+      "path": "./data_seq/SCHOOL/anna_0.npz",
+      "word": "SCHOOL",
+      "signer": "anna",
+      "pred": "SCHOL",
+      "secs": 6.267,
+      "frames": 95,
+      "ms": 6.699
+    },
+    {
+      "path": "./data_seq/SCHOOL/anna_1.npz",
+      "word": "SCHOOL",
+      "signer": "anna",
+      "pred": "SCHCOL",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.507
+    },
+    {
+      "path": "./data_seq/SCHOOL/anna_2.npz",
+      "word": "SCHOOL",
+      "signer": "anna",
+      "pred": "FSCHOOL",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 6.058
+    },
+    {
+      "path": "./data_seq/SIX/anna_0.npz",
+      "word": "SIX",
+      "signer": "anna",
+      "pred": "FSIX",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.467
+    },
+    {
+      "path": "./data_seq/SIX/anna_1.npz",
+      "word": "SIX",
+      "signer": "anna",
+      "pred": "FSIX",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.161
+    },
+    {
+      "path": "./data_seq/SIX/anna_2.npz",
+      "word": "SIX",
+      "signer": "anna",
+      "pred": "FSIX",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.198
+    },
+    {
+      "path": "./data_seq/SORRY/anna_0.npz",
+      "word": "SORRY",
+      "signer": "anna",
+      "pred": "FSORDRY",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.898
+    },
+    {
+      "path": "./data_seq/SORRY/anna_1.npz",
+      "word": "SORRY",
+      "signer": "anna",
+      "pred": "FSORRY",
+      "secs": 4.2,
+      "frames": 64,
+      "ms": 4.495
+    },
+    {
+      "path": "./data_seq/SORRY/anna_2.npz",
+      "word": "SORRY",
+      "signer": "anna",
+      "pred": "FSORRY",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 5.099
+    },
+    {
+      "path": "./data_seq/SQUARE/anna_0.npz",
+      "word": "SQUARE",
+      "signer": "anna",
+      "pred": "FSARE",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 5.413
+    },
+    {
+      "path": "./data_seq/SQUARE/anna_1.npz",
+      "word": "SQUARE",
+      "signer": "anna",
+      "pred": "FSQUARE",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.348
+    },
+    {
+      "path": "./data_seq/SQUARE/anna_2.npz",
+      "word": "SQUARE",
+      "signer": "anna",
+      "pred": "FSQUARE",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 6.381
+    },
+    {
+      "path": "./data_seq/TAXI/anna_0.npz",
+      "word": "TAXI",
+      "signer": "anna",
+      "pred": "FTAXI",
+      "secs": 4.2,
+      "frames": 64,
+      "ms": 4.324
+    },
+    {
+      "path": "./data_seq/TAXI/anna_1.npz",
+      "word": "TAXI",
+      "signer": "anna",
+      "pred": "FTAXI",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 4.638
+    },
+    {
+      "path": "./data_seq/TAXI/anna_2.npz",
+      "word": "TAXI",
+      "signer": "anna",
+      "pred": "TAI",
+      "secs": 4.333,
+      "frames": 66,
+      "ms": 4.327
+    },
+    {
+      "path": "./data_seq/THANKS/anna_0.npz",
+      "word": "THANKS",
+      "signer": "anna",
+      "pred": "FTHANK",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 5.556
+    },
+    {
+      "path": "./data_seq/THANKS/anna_1.npz",
+      "word": "THANKS",
+      "signer": "anna",
+      "pred": "FTHANKT",
+      "secs": 5.6,
+      "frames": 85,
+      "ms": 5.442
+    },
+    {
+      "path": "./data_seq/THANKS/anna_2.npz",
+      "word": "THANKS",
+      "signer": "anna",
+      "pred": "FTHANKT",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 5.36
+    },
+    {
+      "path": "./data_seq/VAN/anna_0.npz",
+      "word": "VAN",
+      "signer": "anna",
+      "pred": "AN",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.927
+    },
+    {
+      "path": "./data_seq/VAN/anna_1.npz",
+      "word": "VAN",
+      "signer": "anna",
+      "pred": "AN",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.076
+    },
+    {
+      "path": "./data_seq/VAN/anna_2.npz",
+      "word": "VAN",
+      "signer": "anna",
+      "pred": "AN",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.931
+    },
+    {
+      "path": "./data_seq/VIDEO/anna_0.npz",
+      "word": "VIDEO",
+      "signer": "anna",
+      "pred": "VIDKEO",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 4.784
+    },
+    {
+      "path": "./data_seq/VIDEO/anna_1.npz",
+      "word": "VIDEO",
+      "signer": "anna",
+      "pred": "IDKEO",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 4.873
+    },
+    {
+      "path": "./data_seq/VIDEO/anna_2.npz",
+      "word": "VIDEO",
+      "signer": "anna",
+      "pred": "IDEO",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 4.55
+    },
+    {
+      "path": "./data_seq/VOW/anna_0.npz",
+      "word": "VOW",
+      "signer": "anna",
+      "pred": "OW",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 2.932
+    },
+    {
+      "path": "./data_seq/VOW/anna_1.npz",
+      "word": "VOW",
+      "signer": "anna",
+      "pred": "VOW",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 2.985
+    },
+    {
+      "path": "./data_seq/VOW/anna_2.npz",
+      "word": "VOW",
+      "signer": "anna",
+      "pred": "VOW",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.479
+    },
+    {
+      "path": "./data_seq/WALK/anna_0.npz",
+      "word": "WALK",
+      "signer": "anna",
+      "pred": "FALK",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 3.966
+    },
+    {
+      "path": "./data_seq/WALK/anna_1.npz",
+      "word": "WALK",
+      "signer": "anna",
+      "pred": "ALK",
+      "secs": 3.6,
+      "frames": 55,
+      "ms": 3.531
+    },
+    {
+      "path": "./data_seq/WALK/anna_2.npz",
+      "word": "WALK",
+      "signer": "anna",
+      "pred": "ALK",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.493
+    },
+    {
+      "path": "./data_seq/WATER/anna_0.npz",
+      "word": "WATER",
+      "signer": "anna",
+      "pred": "FATER",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 4.971
+    },
+    {
+      "path": "./data_seq/WATER/anna_1.npz",
+      "word": "WATER",
+      "signer": "anna",
+      "pred": "FATER",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 5.543
+    },
+    {
+      "path": "./data_seq/WATER/anna_2.npz",
+      "word": "WATER",
+      "signer": "anna",
+      "pred": "FATER",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.764
+    },
+    {
+      "path": "./data_seq/WAVE/anna_0.npz",
+      "word": "WAVE",
+      "signer": "anna",
+      "pred": "AVE",
+      "secs": 3.8,
+      "frames": 58,
+      "ms": 4.068
+    },
+    {
+      "path": "./data_seq/WAVE/anna_1.npz",
+      "word": "WAVE",
+      "signer": "anna",
+      "pred": "FAVE",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 4.566
+    },
+    {
+      "path": "./data_seq/WAVE/anna_2.npz",
+      "word": "WAVE",
+      "signer": "anna",
+      "pred": "WAVE",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 4.468
+    },
+    {
+      "path": "./data_seq/WEB/anna_0.npz",
+      "word": "WEB",
+      "signer": "anna",
+      "pred": "FEB",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.322
+    },
+    {
+      "path": "./data_seq/WEB/anna_1.npz",
+      "word": "WEB",
+      "signer": "anna",
+      "pred": "FEB",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.576
+    },
+    {
+      "path": "./data_seq/WEB/anna_2.npz",
+      "word": "WEB",
+      "signer": "anna",
+      "pred": "FEB",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.237
+    },
+    {
+      "path": "./data_seq/WEEKEND/anna_0.npz",
+      "word": "WEEKEND",
+      "signer": "anna",
+      "pred": "FKENDK",
+      "secs": 7.133,
+      "frames": 108,
+      "ms": 7.724
+    },
+    {
+      "path": "./data_seq/WEEKEND/anna_1.npz",
+      "word": "WEEKEND",
+      "signer": "anna",
+      "pred": "WEKENCOMOD",
+      "secs": 8.867,
+      "frames": 134,
+      "ms": 10.02
+    },
+    {
+      "path": "./data_seq/WEEKEND/anna_2.npz",
+      "word": "WEEKEND",
+      "signer": "anna",
+      "pred": "FKEND",
+      "secs": 8.333,
+      "frames": 126,
+      "ms": 8.813
+    },
+    {
+      "path": "./data_seq/YES/anna_0.npz",
+      "word": "YES",
+      "signer": "anna",
+      "pred": "FY",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.578
+    },
+    {
+      "path": "./data_seq/YES/anna_1.npz",
+      "word": "YES",
+      "signer": "anna",
+      "pred": "FRYET",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.503
+    },
+    {
+      "path": "./data_seq/YES/anna_2.npz",
+      "word": "YES",
+      "signer": "anna",
+      "pred": "FYE",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.275
+    },
+    {
+      "path": "./data_seq/ZERO/anna_0.npz",
+      "word": "ZERO",
+      "signer": "anna",
+      "pred": "ZERO",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 5.12
+    },
+    {
+      "path": "./data_seq/ZERO/anna_1.npz",
+      "word": "ZERO",
+      "signer": "anna",
+      "pred": "ZERO",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 5.133
+    },
+    {
+      "path": "./data_seq/ZERO/anna_2.npz",
+      "word": "ZERO",
+      "signer": "anna",
+      "pred": "ZZERO",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 5.112
+    },
+    {
+      "path": "./data_seq/ZOO/anna_0.npz",
+      "word": "ZOO",
+      "signer": "anna",
+      "pred": "ZO",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.809
+    },
+    {
+      "path": "./data_seq/ZOO/anna_1.npz",
+      "word": "ZOO",
+      "signer": "anna",
+      "pred": "ZOO",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.985
+    },
+    {
+      "path": "./data_seq/ZOO/anna_2.npz",
+      "word": "ZOO",
+      "signer": "anna",
+      "pred": "ZO",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.471
+    },
+    {
+      "path": "./data_seq/APPLE/saaya_0.npz",
+      "word": "APPLE",
+      "signer": "saaya",
+      "pred": "APLE",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 4.94
+    },
+    {
+      "path": "./data_seq/APPLE/saaya_1.npz",
+      "word": "APPLE",
+      "signer": "saaya",
+      "pred": "APLE",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.981
+    },
+    {
+      "path": "./data_seq/APPLE/saaya_2.npz",
+      "word": "APPLE",
+      "signer": "saaya",
+      "pred": "APLE",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 5.065
+    },
+    {
+      "path": "./data_seq/BALL/saaya_0.npz",
+      "word": "BALL",
+      "signer": "saaya",
+      "pred": "BALL",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.756
+    },
+    {
+      "path": "./data_seq/BALL/saaya_1.npz",
+      "word": "BALL",
+      "signer": "saaya",
+      "pred": "BALL",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.962
+    },
+    {
+      "path": "./data_seq/BALL/saaya_2.npz",
+      "word": "BALL",
+      "signer": "saaya",
+      "pred": "BALL",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.551
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/saaya_0.npz",
+      "word": "BIRTHDAY",
+      "signer": "saaya",
+      "pred": "BITHDAY",
+      "secs": 9.067,
+      "frames": 137,
+      "ms": 9.404
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/saaya_1.npz",
+      "word": "BIRTHDAY",
+      "signer": "saaya",
+      "pred": "BITHDAY",
+      "secs": 8.933,
+      "frames": 135,
+      "ms": 8.773
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/saaya_2.npz",
+      "word": "BIRTHDAY",
+      "signer": "saaya",
+      "pred": "BITHDAY",
+      "secs": 9.267,
+      "frames": 140,
+      "ms": 9.027
+    },
+    {
+      "path": "./data_seq/BOOK/saaya_0.npz",
+      "word": "BOOK",
+      "signer": "saaya",
+      "pred": "BOOK",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.731
+    },
+    {
+      "path": "./data_seq/BOOK/saaya_1.npz",
+      "word": "BOOK",
+      "signer": "saaya",
+      "pred": "BOOK",
+      "secs": 4.333,
+      "frames": 66,
+      "ms": 4.368
+    },
+    {
+      "path": "./data_seq/BOOK/saaya_2.npz",
+      "word": "BOOK",
+      "signer": "saaya",
+      "pred": "BOOK",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 4.106
+    },
+    {
+      "path": "./data_seq/BOX/saaya_0.npz",
+      "word": "BOX",
+      "signer": "saaya",
+      "pred": "OX",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.319
+    },
+    {
+      "path": "./data_seq/BOX/saaya_1.npz",
+      "word": "BOX",
+      "signer": "saaya",
+      "pred": "OOX",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.803
+    },
+    {
+      "path": "./data_seq/BOX/saaya_2.npz",
+      "word": "BOX",
+      "signer": "saaya",
+      "pred": "OX",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 4.081
+    },
+    {
+      "path": "./data_seq/CAT/saaya_0.npz",
+      "word": "CAT",
+      "signer": "saaya",
+      "pred": "CAT",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.518
+    },
+    {
+      "path": "./data_seq/CAT/saaya_1.npz",
+      "word": "CAT",
+      "signer": "saaya",
+      "pred": "CAT",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.25
+    },
+    {
+      "path": "./data_seq/CAT/saaya_2.npz",
+      "word": "CAT",
+      "signer": "saaya",
+      "pred": "CAT",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.323
+    },
+    {
+      "path": "./data_seq/COFFEE/saaya_0.npz",
+      "word": "COFFEE",
+      "signer": "saaya",
+      "pred": "COFO",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 5.571
+    },
+    {
+      "path": "./data_seq/COFFEE/saaya_1.npz",
+      "word": "COFFEE",
+      "signer": "saaya",
+      "pred": "COFFEE",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 5.779
+    },
+    {
+      "path": "./data_seq/COFFEE/saaya_2.npz",
+      "word": "COFFEE",
+      "signer": "saaya",
+      "pred": "COFFEE",
+      "secs": 6.267,
+      "frames": 95,
+      "ms": 6.29
+    },
+    {
+      "path": "./data_seq/DAD/saaya_0.npz",
+      "word": "DAD",
+      "signer": "saaya",
+      "pred": "DAD",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.332
+    },
+    {
+      "path": "./data_seq/DAD/saaya_1.npz",
+      "word": "DAD",
+      "signer": "saaya",
+      "pred": "DAD",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 3.722
+    },
+    {
+      "path": "./data_seq/DAD/saaya_2.npz",
+      "word": "DAD",
+      "signer": "saaya",
+      "pred": "DAD",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.686
+    },
+    {
+      "path": "./data_seq/DOG/saaya_0.npz",
+      "word": "DOG",
+      "signer": "saaya",
+      "pred": "DOGG",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.512
+    },
+    {
+      "path": "./data_seq/DOG/saaya_1.npz",
+      "word": "DOG",
+      "signer": "saaya",
+      "pred": "DOGG",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.291
+    },
+    {
+      "path": "./data_seq/DOG/saaya_2.npz",
+      "word": "DOG",
+      "signer": "saaya",
+      "pred": "DOG",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.153
+    },
+    {
+      "path": "./data_seq/EGG/saaya_0.npz",
+      "word": "EGG",
+      "signer": "saaya",
+      "pred": "EGGGG",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.119
+    },
+    {
+      "path": "./data_seq/EGG/saaya_1.npz",
+      "word": "EGG",
+      "signer": "saaya",
+      "pred": "EGGG",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.914
+    },
+    {
+      "path": "./data_seq/EGG/saaya_2.npz",
+      "word": "EGG",
+      "signer": "saaya",
+      "pred": "EGGG",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 2.904
+    },
+    {
+      "path": "./data_seq/ENJOY/saaya_0.npz",
+      "word": "ENJOY",
+      "signer": "saaya",
+      "pred": "ENJOY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.624
+    },
+    {
+      "path": "./data_seq/ENJOY/saaya_1.npz",
+      "word": "ENJOY",
+      "signer": "saaya",
+      "pred": "ENJOY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.586
+    },
+    {
+      "path": "./data_seq/ENJOY/saaya_2.npz",
+      "word": "ENJOY",
+      "signer": "saaya",
+      "pred": "ENJOY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.561
+    },
+    {
+      "path": "./data_seq/EXTRA/saaya_0.npz",
+      "word": "EXTRA",
+      "signer": "saaya",
+      "pred": "EDTRA",
+      "secs": 5.133,
+      "frames": 78,
+      "ms": 5.114
+    },
+    {
+      "path": "./data_seq/EXTRA/saaya_1.npz",
+      "word": "EXTRA",
+      "signer": "saaya",
+      "pred": "EXTRA",
+      "secs": 6.867,
+      "frames": 104,
+      "ms": 6.676
+    },
+    {
+      "path": "./data_seq/EXTRA/saaya_2.npz",
+      "word": "EXTRA",
+      "signer": "saaya",
+      "pred": "EXTARA",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.12
+    },
+    {
+      "path": "./data_seq/FAMILY/saaya_0.npz",
+      "word": "FAMILY",
+      "signer": "saaya",
+      "pred": "FAMILY",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 5.694
+    },
+    {
+      "path": "./data_seq/FAMILY/saaya_1.npz",
+      "word": "FAMILY",
+      "signer": "saaya",
+      "pred": "FAMILY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.58
+    },
+    {
+      "path": "./data_seq/FAMILY/saaya_2.npz",
+      "word": "FAMILY",
+      "signer": "saaya",
+      "pred": "FAMILY",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 5.706
+    },
+    {
+      "path": "./data_seq/FOX/saaya_0.npz",
+      "word": "FOX",
+      "signer": "saaya",
+      "pred": "FOOX",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 3.997
+    },
+    {
+      "path": "./data_seq/FOX/saaya_1.npz",
+      "word": "FOX",
+      "signer": "saaya",
+      "pred": "FOOOX",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 3.797
+    },
+    {
+      "path": "./data_seq/FOX/saaya_2.npz",
+      "word": "FOX",
+      "signer": "saaya",
+      "pred": "FOOD",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.481
+    },
+    {
+      "path": "./data_seq/FRIEND/saaya_0.npz",
+      "word": "FRIEND",
+      "signer": "saaya",
+      "pred": "FRIEND",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 6.585
+    },
+    {
+      "path": "./data_seq/FRIEND/saaya_1.npz",
+      "word": "FRIEND",
+      "signer": "saaya",
+      "pred": "FRIEND",
+      "secs": 5.467,
+      "frames": 83,
+      "ms": 5.339
+    },
+    {
+      "path": "./data_seq/FRIEND/saaya_2.npz",
+      "word": "FRIEND",
+      "signer": "saaya",
+      "pred": "FRIEND",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 6.343
+    },
+    {
+      "path": "./data_seq/FUZZY/saaya_0.npz",
+      "word": "FUZZY",
+      "signer": "saaya",
+      "pred": "FUZZY",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 5.72
+    },
+    {
+      "path": "./data_seq/FUZZY/saaya_1.npz",
+      "word": "FUZZY",
+      "signer": "saaya",
+      "pred": "FUZZY",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.237
+    },
+    {
+      "path": "./data_seq/FUZZY/saaya_2.npz",
+      "word": "FUZZY",
+      "signer": "saaya",
+      "pred": "FKUZZY",
+      "secs": 6.467,
+      "frames": 98,
+      "ms": 6.25
+    },
+    {
+      "path": "./data_seq/GIFT/saaya_0.npz",
+      "word": "GIFT",
+      "signer": "saaya",
+      "pred": "GIFT",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.408
+    },
+    {
+      "path": "./data_seq/GIFT/saaya_1.npz",
+      "word": "GIFT",
+      "signer": "saaya",
+      "pred": "GIFT",
+      "secs": 4.533,
+      "frames": 69,
+      "ms": 4.557
+    },
+    {
+      "path": "./data_seq/GIFT/saaya_2.npz",
+      "word": "GIFT",
+      "signer": "saaya",
+      "pred": "GIFT",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 4.593
+    },
+    {
+      "path": "./data_seq/GOOD/saaya_0.npz",
+      "word": "GOOD",
+      "signer": "saaya",
+      "pred": "GOOD",
+      "secs": 3.6,
+      "frames": 55,
+      "ms": 3.638
+    },
+    {
+      "path": "./data_seq/GOOD/saaya_1.npz",
+      "word": "GOOD",
+      "signer": "saaya",
+      "pred": "GOOD",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.44
+    },
+    {
+      "path": "./data_seq/GOOD/saaya_2.npz",
+      "word": "GOOD",
+      "signer": "saaya",
+      "pred": "GOOD",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.344
+    },
+    {
+      "path": "./data_seq/GYM/saaya_0.npz",
+      "word": "GYM",
+      "signer": "saaya",
+      "pred": "GYM",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.417
+    },
+    {
+      "path": "./data_seq/GYM/saaya_1.npz",
+      "word": "GYM",
+      "signer": "saaya",
+      "pred": "GYM",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.229
+    },
+    {
+      "path": "./data_seq/GYM/saaya_2.npz",
+      "word": "GYM",
+      "signer": "saaya",
+      "pred": "GYM",
+      "secs": 3.6,
+      "frames": 55,
+      "ms": 3.691
+    },
+    {
+      "path": "./data_seq/HELLO/saaya_0.npz",
+      "word": "HELLO",
+      "signer": "saaya",
+      "pred": "HELLO",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 5.062
+    },
+    {
+      "path": "./data_seq/HELLO/saaya_1.npz",
+      "word": "HELLO",
+      "signer": "saaya",
+      "pred": "HELLO",
+      "secs": 4.733,
+      "frames": 72,
+      "ms": 4.769
+    },
+    {
+      "path": "./data_seq/HELLO/saaya_2.npz",
+      "word": "HELLO",
+      "signer": "saaya",
+      "pred": "HELLO",
+      "secs": 5.133,
+      "frames": 78,
+      "ms": 4.978
+    },
+    {
+      "path": "./data_seq/HI/saaya_0.npz",
+      "word": "HI",
+      "signer": "saaya",
+      "pred": "HI",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 4.407
+    },
+    {
+      "path": "./data_seq/HI/saaya_1.npz",
+      "word": "HI",
+      "signer": "saaya",
+      "pred": "HI",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.293
+    },
+    {
+      "path": "./data_seq/HI/saaya_2.npz",
+      "word": "HI",
+      "signer": "saaya",
+      "pred": "HI",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.648
+    },
+    {
+      "path": "./data_seq/JAZZ/saaya_0.npz",
+      "word": "JAZZ",
+      "signer": "saaya",
+      "pred": "JAZZ",
+      "secs": 4.133,
+      "frames": 63,
+      "ms": 4.05
+    },
+    {
+      "path": "./data_seq/JAZZ/saaya_1.npz",
+      "word": "JAZZ",
+      "signer": "saaya",
+      "pred": "JAZZ",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 4.416
+    },
+    {
+      "path": "./data_seq/JAZZ/saaya_2.npz",
+      "word": "JAZZ",
+      "signer": "saaya",
+      "pred": "JAZZ",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 4.451
+    },
+    {
+      "path": "./data_seq/JOB/saaya_0.npz",
+      "word": "JOB",
+      "signer": "saaya",
+      "pred": "JOB",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.256
+    },
+    {
+      "path": "./data_seq/JOB/saaya_1.npz",
+      "word": "JOB",
+      "signer": "saaya",
+      "pred": "JOB",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.046
+    },
+    {
+      "path": "./data_seq/JOB/saaya_2.npz",
+      "word": "JOB",
+      "signer": "saaya",
+      "pred": "JOB",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.323
+    },
+    {
+      "path": "./data_seq/JUICE/saaya_0.npz",
+      "word": "JUICE",
+      "signer": "saaya",
+      "pred": "JUICE",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.264
+    },
+    {
+      "path": "./data_seq/JUICE/saaya_1.npz",
+      "word": "JUICE",
+      "signer": "saaya",
+      "pred": "JUICE",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 4.934
+    },
+    {
+      "path": "./data_seq/JUICE/saaya_2.npz",
+      "word": "JUICE",
+      "signer": "saaya",
+      "pred": "JUICE",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 4.746
+    },
+    {
+      "path": "./data_seq/JUMP/saaya_0.npz",
+      "word": "JUMP",
+      "signer": "saaya",
+      "pred": "JUMP",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 4.854
+    },
+    {
+      "path": "./data_seq/JUMP/saaya_1.npz",
+      "word": "JUMP",
+      "signer": "saaya",
+      "pred": "JUMGP",
+      "secs": 5.267,
+      "frames": 80,
+      "ms": 5.162
+    },
+    {
+      "path": "./data_seq/JUMP/saaya_2.npz",
+      "word": "JUMP",
+      "signer": "saaya",
+      "pred": "JUMP",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 4.664
+    },
+    {
+      "path": "./data_seq/KEY/saaya_0.npz",
+      "word": "KEY",
+      "signer": "saaya",
+      "pred": "KEY",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.735
+    },
+    {
+      "path": "./data_seq/KEY/saaya_1.npz",
+      "word": "KEY",
+      "signer": "saaya",
+      "pred": "KEY",
+      "secs": 2.267,
+      "frames": 35,
+      "ms": 2.43
+    },
+    {
+      "path": "./data_seq/KEY/saaya_2.npz",
+      "word": "KEY",
+      "signer": "saaya",
+      "pred": "KEY",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.482
+    },
+    {
+      "path": "./data_seq/LETTER/saaya_0.npz",
+      "word": "LETTER",
+      "signer": "saaya",
+      "pred": "LETER",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 6.54
+    },
+    {
+      "path": "./data_seq/LETTER/saaya_1.npz",
+      "word": "LETTER",
+      "signer": "saaya",
+      "pred": "LETER",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 5.875
+    },
+    {
+      "path": "./data_seq/LETTER/saaya_2.npz",
+      "word": "LETTER",
+      "signer": "saaya",
+      "pred": "LETER",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 6.538
+    },
+    {
+      "path": "./data_seq/LOVE/saaya_0.npz",
+      "word": "LOVE",
+      "signer": "saaya",
+      "pred": "LOVE",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.088
+    },
+    {
+      "path": "./data_seq/LOVE/saaya_1.npz",
+      "word": "LOVE",
+      "signer": "saaya",
+      "pred": "LOVE",
+      "secs": 4.067,
+      "frames": 62,
+      "ms": 3.986
+    },
+    {
+      "path": "./data_seq/LOVE/saaya_2.npz",
+      "word": "LOVE",
+      "signer": "saaya",
+      "pred": "LOVE",
+      "secs": 3.8,
+      "frames": 58,
+      "ms": 3.801
+    },
+    {
+      "path": "./data_seq/MILK/saaya_0.npz",
+      "word": "MILK",
+      "signer": "saaya",
+      "pred": "MILK",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 3.831
+    },
+    {
+      "path": "./data_seq/MILK/saaya_1.npz",
+      "word": "MILK",
+      "signer": "saaya",
+      "pred": "MILK",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.464
+    },
+    {
+      "path": "./data_seq/MILK/saaya_2.npz",
+      "word": "MILK",
+      "signer": "saaya",
+      "pred": "MILK",
+      "secs": 4.067,
+      "frames": 62,
+      "ms": 4.18
+    },
+    {
+      "path": "./data_seq/MY/saaya_0.npz",
+      "word": "MY",
+      "signer": "saaya",
+      "pred": "MY",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.732
+    },
+    {
+      "path": "./data_seq/MY/saaya_1.npz",
+      "word": "MY",
+      "signer": "saaya",
+      "pred": "MY",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.674
+    },
+    {
+      "path": "./data_seq/MY/saaya_2.npz",
+      "word": "MY",
+      "signer": "saaya",
+      "pred": "MY",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.763
+    },
+    {
+      "path": "./data_seq/NAME/saaya_0.npz",
+      "word": "NAME",
+      "signer": "saaya",
+      "pred": "NAMEE",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 5.723
+    },
+    {
+      "path": "./data_seq/NAME/saaya_1.npz",
+      "word": "NAME",
+      "signer": "saaya",
+      "pred": "AME",
+      "secs": 4.733,
+      "frames": 72,
+      "ms": 4.714
+    },
+    {
+      "path": "./data_seq/NAME/saaya_2.npz",
+      "word": "NAME",
+      "signer": "saaya",
+      "pred": "NAME",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 4.934
+    },
+    {
+      "path": "./data_seq/NO/saaya_0.npz",
+      "word": "NO",
+      "signer": "saaya",
+      "pred": "NO",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.125
+    },
+    {
+      "path": "./data_seq/NO/saaya_1.npz",
+      "word": "NO",
+      "signer": "saaya",
+      "pred": "NO",
+      "secs": 1.8,
+      "frames": 28,
+      "ms": 1.975
+    },
+    {
+      "path": "./data_seq/NO/saaya_2.npz",
+      "word": "NO",
+      "signer": "saaya",
+      "pred": "MNOO",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.352
+    },
+    {
+      "path": "./data_seq/PIZZA/saaya_0.npz",
+      "word": "PIZZA",
+      "signer": "saaya",
+      "pred": "PGIZZA",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.029
+    },
+    {
+      "path": "./data_seq/PIZZA/saaya_1.npz",
+      "word": "PIZZA",
+      "signer": "saaya",
+      "pred": "PIZZA",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 4.628
+    },
+    {
+      "path": "./data_seq/PIZZA/saaya_2.npz",
+      "word": "PIZZA",
+      "signer": "saaya",
+      "pred": "PIZZA",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 5.47
+    },
+    {
+      "path": "./data_seq/PLEASE/saaya_0.npz",
+      "word": "PLEASE",
+      "signer": "saaya",
+      "pred": "PLEASE",
+      "secs": 6.867,
+      "frames": 104,
+      "ms": 6.632
+    },
+    {
+      "path": "./data_seq/PLEASE/saaya_1.npz",
+      "word": "PLEASE",
+      "signer": "saaya",
+      "pred": "PLEASE",
+      "secs": 6.067,
+      "frames": 92,
+      "ms": 5.869
+    },
+    {
+      "path": "./data_seq/PLEASE/saaya_2.npz",
+      "word": "PLEASE",
+      "signer": "saaya",
+      "pred": "LEASE",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 5.798
+    },
+    {
+      "path": "./data_seq/QUEEN/saaya_0.npz",
+      "word": "QUEEN",
+      "signer": "saaya",
+      "pred": "QUEN",
+      "secs": 5.467,
+      "frames": 83,
+      "ms": 5.376
+    },
+    {
+      "path": "./data_seq/QUEEN/saaya_1.npz",
+      "word": "QUEEN",
+      "signer": "saaya",
+      "pred": "PQUEEN",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 4.848
+    },
+    {
+      "path": "./data_seq/QUEEN/saaya_2.npz",
+      "word": "QUEEN",
+      "signer": "saaya",
+      "pred": "PUEN",
+      "secs": 5.933,
+      "frames": 90,
+      "ms": 5.765
+    },
+    {
+      "path": "./data_seq/QUICK/saaya_0.npz",
+      "word": "QUICK",
+      "signer": "saaya",
+      "pred": "QUICK",
+      "secs": 5.333,
+      "frames": 81,
+      "ms": 5.327
+    },
+    {
+      "path": "./data_seq/QUICK/saaya_1.npz",
+      "word": "QUICK",
+      "signer": "saaya",
+      "pred": "QUICK",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.048
+    },
+    {
+      "path": "./data_seq/QUICK/saaya_2.npz",
+      "word": "QUICK",
+      "signer": "saaya",
+      "pred": "PQUICK",
+      "secs": 5.333,
+      "frames": 81,
+      "ms": 5.168
+    },
+    {
+      "path": "./data_seq/QUIET/saaya_0.npz",
+      "word": "QUIET",
+      "signer": "saaya",
+      "pred": "QUIET",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 4.867
+    },
+    {
+      "path": "./data_seq/QUIET/saaya_1.npz",
+      "word": "QUIET",
+      "signer": "saaya",
+      "pred": "QUIET",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 5.381
+    },
+    {
+      "path": "./data_seq/QUIET/saaya_2.npz",
+      "word": "QUIET",
+      "signer": "saaya",
+      "pred": "QUIET",
+      "secs": 6.0,
+      "frames": 91,
+      "ms": 5.838
+    },
+    {
+      "path": "./data_seq/QUIZ/saaya_0.npz",
+      "word": "QUIZ",
+      "signer": "saaya",
+      "pred": "PQUIZ",
+      "secs": 4.533,
+      "frames": 69,
+      "ms": 4.474
+    },
+    {
+      "path": "./data_seq/QUIZ/saaya_1.npz",
+      "word": "QUIZ",
+      "signer": "saaya",
+      "pred": "QUIZ",
+      "secs": 4.667,
+      "frames": 71,
+      "ms": 4.668
+    },
+    {
+      "path": "./data_seq/QUIZ/saaya_2.npz",
+      "word": "QUIZ",
+      "signer": "saaya",
+      "pred": "QUIZ",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 4.35
+    },
+    {
+      "path": "./data_seq/SCHOOL/saaya_0.npz",
+      "word": "SCHOOL",
+      "signer": "saaya",
+      "pred": "SCHOL",
+      "secs": 6.2,
+      "frames": 94,
+      "ms": 6.033
+    },
+    {
+      "path": "./data_seq/SCHOOL/saaya_1.npz",
+      "word": "SCHOOL",
+      "signer": "saaya",
+      "pred": "SCHOLL",
+      "secs": 6.267,
+      "frames": 95,
+      "ms": 6.06
+    },
+    {
+      "path": "./data_seq/SCHOOL/saaya_2.npz",
+      "word": "SCHOOL",
+      "signer": "saaya",
+      "pred": "SCHOL",
+      "secs": 5.867,
+      "frames": 89,
+      "ms": 5.707
+    },
+    {
+      "path": "./data_seq/SIX/saaya_0.npz",
+      "word": "SIX",
+      "signer": "saaya",
+      "pred": "SIX",
+      "secs": 5.667,
+      "frames": 86,
+      "ms": 5.524
+    },
+    {
+      "path": "./data_seq/SIX/saaya_1.npz",
+      "word": "SIX",
+      "signer": "saaya",
+      "pred": "SIX",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.294
+    },
+    {
+      "path": "./data_seq/SIX/saaya_2.npz",
+      "word": "SIX",
+      "signer": "saaya",
+      "pred": "SIX",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.241
+    },
+    {
+      "path": "./data_seq/SORRY/saaya_0.npz",
+      "word": "SORRY",
+      "signer": "saaya",
+      "pred": "SORRY",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 4.777
+    },
+    {
+      "path": "./data_seq/SORRY/saaya_1.npz",
+      "word": "SORRY",
+      "signer": "saaya",
+      "pred": "SOORRY",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.31
+    },
+    {
+      "path": "./data_seq/SORRY/saaya_2.npz",
+      "word": "SORRY",
+      "signer": "saaya",
+      "pred": "SORRY",
+      "secs": 5.8,
+      "frames": 88,
+      "ms": 5.585
+    },
+    {
+      "path": "./data_seq/SQUARE/saaya_0.npz",
+      "word": "SQUARE",
+      "signer": "saaya",
+      "pred": "SQUARE",
+      "secs": 6.4,
+      "frames": 97,
+      "ms": 6.097
+    },
+    {
+      "path": "./data_seq/SQUARE/saaya_1.npz",
+      "word": "SQUARE",
+      "signer": "saaya",
+      "pred": "SQUARE",
+      "secs": 6.333,
+      "frames": 96,
+      "ms": 6.005
+    },
+    {
+      "path": "./data_seq/SQUARE/saaya_2.npz",
+      "word": "SQUARE",
+      "signer": "saaya",
+      "pred": "SQUARVE",
+      "secs": 7.467,
+      "frames": 113,
+      "ms": 7.016
+    },
+    {
+      "path": "./data_seq/TAXI/saaya_0.npz",
+      "word": "TAXI",
+      "signer": "saaya",
+      "pred": "SAXI",
+      "secs": 4.533,
+      "frames": 69,
+      "ms": 4.546
+    },
+    {
+      "path": "./data_seq/TAXI/saaya_1.npz",
+      "word": "TAXI",
+      "signer": "saaya",
+      "pred": "TAXI",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.412
+    },
+    {
+      "path": "./data_seq/TAXI/saaya_2.npz",
+      "word": "TAXI",
+      "signer": "saaya",
+      "pred": "TAXI",
+      "secs": 5.2,
+      "frames": 79,
+      "ms": 5.038
+    },
+    {
+      "path": "./data_seq/THANKS/saaya_0.npz",
+      "word": "THANKS",
+      "signer": "saaya",
+      "pred": "THANKS",
+      "secs": 9.2,
+      "frames": 139,
+      "ms": 8.801
+    },
+    {
+      "path": "./data_seq/THANKS/saaya_1.npz",
+      "word": "THANKS",
+      "signer": "saaya",
+      "pred": "THANKS",
+      "secs": 7.867,
+      "frames": 119,
+      "ms": 7.414
+    },
+    {
+      "path": "./data_seq/THANKS/saaya_2.npz",
+      "word": "THANKS",
+      "signer": "saaya",
+      "pred": "THANKS",
+      "secs": 7.733,
+      "frames": 117,
+      "ms": 7.612
+    },
+    {
+      "path": "./data_seq/VAN/saaya_0.npz",
+      "word": "VAN",
+      "signer": "saaya",
+      "pred": "VAN",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.098
+    },
+    {
+      "path": "./data_seq/VAN/saaya_1.npz",
+      "word": "VAN",
+      "signer": "saaya",
+      "pred": "KVAN",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 3.933
+    },
+    {
+      "path": "./data_seq/VAN/saaya_2.npz",
+      "word": "VAN",
+      "signer": "saaya",
+      "pred": "VAN",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.775
+    },
+    {
+      "path": "./data_seq/VIDEO/saaya_0.npz",
+      "word": "VIDEO",
+      "signer": "saaya",
+      "pred": "VIDEO",
+      "secs": 6.133,
+      "frames": 93,
+      "ms": 6.037
+    },
+    {
+      "path": "./data_seq/VIDEO/saaya_1.npz",
+      "word": "VIDEO",
+      "signer": "saaya",
+      "pred": "VIEO",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.01
+    },
+    {
+      "path": "./data_seq/VIDEO/saaya_2.npz",
+      "word": "VIDEO",
+      "signer": "saaya",
+      "pred": "VIDEOO",
+      "secs": 5.333,
+      "frames": 81,
+      "ms": 5.242
+    },
+    {
+      "path": "./data_seq/VOW/saaya_0.npz",
+      "word": "VOW",
+      "signer": "saaya",
+      "pred": "VOW",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.326
+    },
+    {
+      "path": "./data_seq/VOW/saaya_1.npz",
+      "word": "VOW",
+      "signer": "saaya",
+      "pred": "VOW",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.955
+    },
+    {
+      "path": "./data_seq/VOW/saaya_2.npz",
+      "word": "VOW",
+      "signer": "saaya",
+      "pred": "VOW",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.764
+    },
+    {
+      "path": "./data_seq/WALK/saaya_0.npz",
+      "word": "WALK",
+      "signer": "saaya",
+      "pred": "WALK",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.619
+    },
+    {
+      "path": "./data_seq/WALK/saaya_1.npz",
+      "word": "WALK",
+      "signer": "saaya",
+      "pred": "WALK",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 4.701
+    },
+    {
+      "path": "./data_seq/WALK/saaya_2.npz",
+      "word": "WALK",
+      "signer": "saaya",
+      "pred": "WALK",
+      "secs": 4.333,
+      "frames": 66,
+      "ms": 4.317
+    },
+    {
+      "path": "./data_seq/WATER/saaya_0.npz",
+      "word": "WATER",
+      "signer": "saaya",
+      "pred": "WATER",
+      "secs": 7.133,
+      "frames": 108,
+      "ms": 6.863
+    },
+    {
+      "path": "./data_seq/WATER/saaya_1.npz",
+      "word": "WATER",
+      "signer": "saaya",
+      "pred": "WATER",
+      "secs": 7.667,
+      "frames": 116,
+      "ms": 7.322
+    },
+    {
+      "path": "./data_seq/WATER/saaya_2.npz",
+      "word": "WATER",
+      "signer": "saaya",
+      "pred": "WATERK",
+      "secs": 5.533,
+      "frames": 84,
+      "ms": 5.475
+    },
+    {
+      "path": "./data_seq/WAVE/saaya_0.npz",
+      "word": "WAVE",
+      "signer": "saaya",
+      "pred": "WAVE",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 3.714
+    },
+    {
+      "path": "./data_seq/WAVE/saaya_1.npz",
+      "word": "WAVE",
+      "signer": "saaya",
+      "pred": "WAVE",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 3.779
+    },
+    {
+      "path": "./data_seq/WAVE/saaya_2.npz",
+      "word": "WAVE",
+      "signer": "saaya",
+      "pred": "WAKE",
+      "secs": 4.4,
+      "frames": 67,
+      "ms": 4.414
+    },
+    {
+      "path": "./data_seq/WEB/saaya_0.npz",
+      "word": "WEB",
+      "signer": "saaya",
+      "pred": "WEB",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.099
+    },
+    {
+      "path": "./data_seq/WEB/saaya_1.npz",
+      "word": "WEB",
+      "signer": "saaya",
+      "pred": "WEB",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 3.084
+    },
+    {
+      "path": "./data_seq/WEB/saaya_2.npz",
+      "word": "WEB",
+      "signer": "saaya",
+      "pred": "WEB",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 3.844
+    },
+    {
+      "path": "./data_seq/WEEKEND/saaya_0.npz",
+      "word": "WEEKEND",
+      "signer": "saaya",
+      "pred": "WEKEND",
+      "secs": 7.933,
+      "frames": 120,
+      "ms": 7.904
+    },
+    {
+      "path": "./data_seq/WEEKEND/saaya_1.npz",
+      "word": "WEEKEND",
+      "signer": "saaya",
+      "pred": "WEEKEND",
+      "secs": 7.867,
+      "frames": 119,
+      "ms": 7.653
+    },
+    {
+      "path": "./data_seq/WEEKEND/saaya_2.npz",
+      "word": "WEEKEND",
+      "signer": "saaya",
+      "pred": "WEKEND",
+      "secs": 6.867,
+      "frames": 104,
+      "ms": 6.776
+    },
+    {
+      "path": "./data_seq/YES/saaya_0.npz",
+      "word": "YES",
+      "signer": "saaya",
+      "pred": "YEAS",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 4.004
+    },
+    {
+      "path": "./data_seq/YES/saaya_1.npz",
+      "word": "YES",
+      "signer": "saaya",
+      "pred": "YES",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.578
+    },
+    {
+      "path": "./data_seq/YES/saaya_2.npz",
+      "word": "YES",
+      "signer": "saaya",
+      "pred": "YES",
+      "secs": 3.733,
+      "frames": 57,
+      "ms": 3.768
+    },
+    {
+      "path": "./data_seq/ZERO/saaya_0.npz",
+      "word": "ZERO",
+      "signer": "saaya",
+      "pred": "ZERO",
+      "secs": 4.6,
+      "frames": 70,
+      "ms": 4.622
+    },
+    {
+      "path": "./data_seq/ZERO/saaya_1.npz",
+      "word": "ZERO",
+      "signer": "saaya",
+      "pred": "ZERO",
+      "secs": 5.067,
+      "frames": 77,
+      "ms": 5.029
+    },
+    {
+      "path": "./data_seq/ZERO/saaya_2.npz",
+      "word": "ZERO",
+      "signer": "saaya",
+      "pred": "ZERO",
+      "secs": 4.8,
+      "frames": 73,
+      "ms": 4.776
+    },
+    {
+      "path": "./data_seq/ZOO/saaya_0.npz",
+      "word": "ZOO",
+      "signer": "saaya",
+      "pred": "ZOO",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.205
+    },
+    {
+      "path": "./data_seq/ZOO/saaya_1.npz",
+      "word": "ZOO",
+      "signer": "saaya",
+      "pred": "ZOO",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.009
+    },
+    {
+      "path": "./data_seq/ZOO/saaya_2.npz",
+      "word": "ZOO",
+      "signer": "saaya",
+      "pred": "ZOOO",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.325
+    },
+    {
+      "path": "./data_seq/APPLE/thurushi_0.npz",
+      "word": "APPLE",
+      "signer": "thurushi",
+      "pred": "APLE",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.778
+    },
+    {
+      "path": "./data_seq/APPLE/thurushi_1.npz",
+      "word": "APPLE",
+      "signer": "thurushi",
+      "pred": "APLOE",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 2.996
+    },
+    {
+      "path": "./data_seq/APPLE/thurushi_2.npz",
+      "word": "APPLE",
+      "signer": "thurushi",
+      "pred": "PLOE",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.923
+    },
+    {
+      "path": "./data_seq/BALL/thurushi_0.npz",
+      "word": "BALL",
+      "signer": "thurushi",
+      "pred": "BAL",
+      "secs": 1.533,
+      "frames": 24,
+      "ms": 2.568
+    },
+    {
+      "path": "./data_seq/BALL/thurushi_1.npz",
+      "word": "BALL",
+      "signer": "thurushi",
+      "pred": "BAL",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.485
+    },
+    {
+      "path": "./data_seq/BALL/thurushi_2.npz",
+      "word": "BALL",
+      "signer": "thurushi",
+      "pred": "BAL",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.621
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/thurushi_0.npz",
+      "word": "BIRTHDAY",
+      "signer": "thurushi",
+      "pred": "BIERTHDSAY",
+      "secs": 6.733,
+      "frames": 102,
+      "ms": 6.64
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/thurushi_1.npz",
+      "word": "BIRTHDAY",
+      "signer": "thurushi",
+      "pred": "BIRTHDAY",
+      "secs": 5.733,
+      "frames": 87,
+      "ms": 5.596
+    },
+    {
+      "path": "./data_seq/BIRTHDAY/thurushi_2.npz",
+      "word": "BIRTHDAY",
+      "signer": "thurushi",
+      "pred": "BIRTHDAY",
+      "secs": 5.467,
+      "frames": 83,
+      "ms": 5.396
+    },
+    {
+      "path": "./data_seq/BOOK/thurushi_0.npz",
+      "word": "BOOK",
+      "signer": "thurushi",
+      "pred": "BOK",
+      "secs": 2.333,
+      "frames": 36,
+      "ms": 2.878
+    },
+    {
+      "path": "./data_seq/BOOK/thurushi_1.npz",
+      "word": "BOOK",
+      "signer": "thurushi",
+      "pred": "BODK",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.131
+    },
+    {
+      "path": "./data_seq/BOOK/thurushi_2.npz",
+      "word": "BOOK",
+      "signer": "thurushi",
+      "pred": "BOK",
+      "secs": 2.333,
+      "frames": 36,
+      "ms": 2.405
+    },
+    {
+      "path": "./data_seq/BOX/thurushi_0.npz",
+      "word": "BOX",
+      "signer": "thurushi",
+      "pred": "BOZ",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.735
+    },
+    {
+      "path": "./data_seq/BOX/thurushi_1.npz",
+      "word": "BOX",
+      "signer": "thurushi",
+      "pred": "BO",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.288
+    },
+    {
+      "path": "./data_seq/BOX/thurushi_2.npz",
+      "word": "BOX",
+      "signer": "thurushi",
+      "pred": "BOE",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.758
+    },
+    {
+      "path": "./data_seq/CAT/thurushi_0.npz",
+      "word": "CAT",
+      "signer": "thurushi",
+      "pred": "CAT",
+      "secs": 1.667,
+      "frames": 26,
+      "ms": 1.808
+    },
+    {
+      "path": "./data_seq/CAT/thurushi_1.npz",
+      "word": "CAT",
+      "signer": "thurushi",
+      "pred": "CA",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.258
+    },
+    {
+      "path": "./data_seq/CAT/thurushi_2.npz",
+      "word": "CAT",
+      "signer": "thurushi",
+      "pred": "CAT",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.1
+    },
+    {
+      "path": "./data_seq/COFFEE/thurushi_0.npz",
+      "word": "COFFEE",
+      "signer": "thurushi",
+      "pred": "COFE",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.708
+    },
+    {
+      "path": "./data_seq/COFFEE/thurushi_1.npz",
+      "word": "COFFEE",
+      "signer": "thurushi",
+      "pred": "COFE",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.311
+    },
+    {
+      "path": "./data_seq/COFFEE/thurushi_2.npz",
+      "word": "COFFEE",
+      "signer": "thurushi",
+      "pred": "COFE",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.028
+    },
+    {
+      "path": "./data_seq/DAD/thurushi_0.npz",
+      "word": "DAD",
+      "signer": "thurushi",
+      "pred": "DAD",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.291
+    },
+    {
+      "path": "./data_seq/DAD/thurushi_1.npz",
+      "word": "DAD",
+      "signer": "thurushi",
+      "pred": "ODAD",
+      "secs": 2.067,
+      "frames": 32,
+      "ms": 2.187
+    },
+    {
+      "path": "./data_seq/DAD/thurushi_2.npz",
+      "word": "DAD",
+      "signer": "thurushi",
+      "pred": "DAD",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.555
+    },
+    {
+      "path": "./data_seq/DOG/thurushi_0.npz",
+      "word": "DOG",
+      "signer": "thurushi",
+      "pred": "DEGH",
+      "secs": 1.467,
+      "frames": 23,
+      "ms": 1.637
+    },
+    {
+      "path": "./data_seq/DOG/thurushi_1.npz",
+      "word": "DOG",
+      "signer": "thurushi",
+      "pred": "DOGH",
+      "secs": 1.8,
+      "frames": 28,
+      "ms": 1.914
+    },
+    {
+      "path": "./data_seq/DOG/thurushi_2.npz",
+      "word": "DOG",
+      "signer": "thurushi",
+      "pred": "DOG",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.022
+    },
+    {
+      "path": "./data_seq/EGG/thurushi_0.npz",
+      "word": "EGG",
+      "signer": "thurushi",
+      "pred": "EG",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.065
+    },
+    {
+      "path": "./data_seq/EGG/thurushi_1.npz",
+      "word": "EGG",
+      "signer": "thurushi",
+      "pred": "EG",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.736
+    },
+    {
+      "path": "./data_seq/EGG/thurushi_2.npz",
+      "word": "EGG",
+      "signer": "thurushi",
+      "pred": "EG",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.031
+    },
+    {
+      "path": "./data_seq/ENJOY/thurushi_0.npz",
+      "word": "ENJOY",
+      "signer": "thurushi",
+      "pred": "ENJOY",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.049
+    },
+    {
+      "path": "./data_seq/ENJOY/thurushi_1.npz",
+      "word": "ENJOY",
+      "signer": "thurushi",
+      "pred": "ENJOY",
+      "secs": 4.0,
+      "frames": 61,
+      "ms": 3.841
+    },
+    {
+      "path": "./data_seq/ENJOY/thurushi_2.npz",
+      "word": "ENJOY",
+      "signer": "thurushi",
+      "pred": "ENJOY",
+      "secs": 4.133,
+      "frames": 63,
+      "ms": 3.967
+    },
+    {
+      "path": "./data_seq/EXTRA/thurushi_0.npz",
+      "word": "EXTRA",
+      "signer": "thurushi",
+      "pred": "ETRA",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.842
+    },
+    {
+      "path": "./data_seq/EXTRA/thurushi_1.npz",
+      "word": "EXTRA",
+      "signer": "thurushi",
+      "pred": "ETRS",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 2.727
+    },
+    {
+      "path": "./data_seq/EXTRA/thurushi_2.npz",
+      "word": "EXTRA",
+      "signer": "thurushi",
+      "pred": "ETTRA",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.03
+    },
+    {
+      "path": "./data_seq/FAMILY/thurushi_0.npz",
+      "word": "FAMILY",
+      "signer": "thurushi",
+      "pred": "FAMILY",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.427
+    },
+    {
+      "path": "./data_seq/FAMILY/thurushi_1.npz",
+      "word": "FAMILY",
+      "signer": "thurushi",
+      "pred": "FAMILY",
+      "secs": 3.867,
+      "frames": 59,
+      "ms": 4.021
+    },
+    {
+      "path": "./data_seq/FAMILY/thurushi_2.npz",
+      "word": "FAMILY",
+      "signer": "thurushi",
+      "pred": "FAMILY",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.389
+    },
+    {
+      "path": "./data_seq/FOX/thurushi_0.npz",
+      "word": "FOX",
+      "signer": "thurushi",
+      "pred": "FEX",
+      "secs": 1.4,
+      "frames": 22,
+      "ms": 1.558
+    },
+    {
+      "path": "./data_seq/FOX/thurushi_1.npz",
+      "word": "FOX",
+      "signer": "thurushi",
+      "pred": "FEOX",
+      "secs": 1.8,
+      "frames": 28,
+      "ms": 1.935
+    },
+    {
+      "path": "./data_seq/FOX/thurushi_2.npz",
+      "word": "FOX",
+      "signer": "thurushi",
+      "pred": "FEZO",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.968
+    },
+    {
+      "path": "./data_seq/FRIEND/thurushi_0.npz",
+      "word": "FRIEND",
+      "signer": "thurushi",
+      "pred": "FRIEND",
+      "secs": 5.0,
+      "frames": 76,
+      "ms": 4.848
+    },
+    {
+      "path": "./data_seq/FRIEND/thurushi_1.npz",
+      "word": "FRIEND",
+      "signer": "thurushi",
+      "pred": "FRIEND",
+      "secs": 4.867,
+      "frames": 74,
+      "ms": 4.735
+    },
+    {
+      "path": "./data_seq/FRIEND/thurushi_2.npz",
+      "word": "FRIEND",
+      "signer": "thurushi",
+      "pred": "FRIEND",
+      "secs": 5.4,
+      "frames": 82,
+      "ms": 5.134
+    },
+    {
+      "path": "./data_seq/FUZZY/thurushi_0.npz",
+      "word": "FUZZY",
+      "signer": "thurushi",
+      "pred": "FRZZAY",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.09
+    },
+    {
+      "path": "./data_seq/FUZZY/thurushi_1.npz",
+      "word": "FUZZY",
+      "signer": "thurushi",
+      "pred": "FZAY",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.797
+    },
+    {
+      "path": "./data_seq/FUZZY/thurushi_2.npz",
+      "word": "FUZZY",
+      "signer": "thurushi",
+      "pred": "FZZY",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.624
+    },
+    {
+      "path": "./data_seq/GIFT/thurushi_0.npz",
+      "word": "GIFT",
+      "signer": "thurushi",
+      "pred": "GIFT",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 2.773
+    },
+    {
+      "path": "./data_seq/GIFT/thurushi_1.npz",
+      "word": "GIFT",
+      "signer": "thurushi",
+      "pred": "GIFT",
+      "secs": 3.467,
+      "frames": 53,
+      "ms": 3.386
+    },
+    {
+      "path": "./data_seq/GIFT/thurushi_2.npz",
+      "word": "GIFT",
+      "signer": "thurushi",
+      "pred": "GIFT",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.432
+    },
+    {
+      "path": "./data_seq/GOOD/thurushi_0.npz",
+      "word": "GOOD",
+      "signer": "thurushi",
+      "pred": "GOD",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.953
+    },
+    {
+      "path": "./data_seq/GOOD/thurushi_1.npz",
+      "word": "GOOD",
+      "signer": "thurushi",
+      "pred": "GOD",
+      "secs": 1.733,
+      "frames": 27,
+      "ms": 1.855
+    },
+    {
+      "path": "./data_seq/GOOD/thurushi_2.npz",
+      "word": "GOOD",
+      "signer": "thurushi",
+      "pred": "GOD",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.085
+    },
+    {
+      "path": "./data_seq/GYM/thurushi_0.npz",
+      "word": "GYM",
+      "signer": "thurushi",
+      "pred": "GYM",
+      "secs": 1.8,
+      "frames": 28,
+      "ms": 1.928
+    },
+    {
+      "path": "./data_seq/GYM/thurushi_1.npz",
+      "word": "GYM",
+      "signer": "thurushi",
+      "pred": "GAYM",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.957
+    },
+    {
+      "path": "./data_seq/GYM/thurushi_2.npz",
+      "word": "GYM",
+      "signer": "thurushi",
+      "pred": "GAM",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.026
+    },
+    {
+      "path": "./data_seq/HELLO/thurushi_0.npz",
+      "word": "HELLO",
+      "signer": "thurushi",
+      "pred": "HEO",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 2.953
+    },
+    {
+      "path": "./data_seq/HELLO/thurushi_1.npz",
+      "word": "HELLO",
+      "signer": "thurushi",
+      "pred": "HELO",
+      "secs": 3.133,
+      "frames": 48,
+      "ms": 3.066
+    },
+    {
+      "path": "./data_seq/HELLO/thurushi_2.npz",
+      "word": "HELLO",
+      "signer": "thurushi",
+      "pred": "HELO",
+      "secs": 2.267,
+      "frames": 35,
+      "ms": 2.632
+    },
+    {
+      "path": "./data_seq/HI/thurushi_0.npz",
+      "word": "HI",
+      "signer": "thurushi",
+      "pred": "HIY",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.214
+    },
+    {
+      "path": "./data_seq/HI/thurushi_1.npz",
+      "word": "HI",
+      "signer": "thurushi",
+      "pred": "HI",
+      "secs": 1.733,
+      "frames": 27,
+      "ms": 1.844
+    },
+    {
+      "path": "./data_seq/HI/thurushi_2.npz",
+      "word": "HI",
+      "signer": "thurushi",
+      "pred": "HI",
+      "secs": 1.533,
+      "frames": 24,
+      "ms": 1.661
+    },
+    {
+      "path": "./data_seq/JAZZ/thurushi_0.npz",
+      "word": "JAZZ",
+      "signer": "thurushi",
+      "pred": "JAZZ",
+      "secs": 3.667,
+      "frames": 56,
+      "ms": 3.562
+    },
+    {
+      "path": "./data_seq/JAZZ/thurushi_1.npz",
+      "word": "JAZZ",
+      "signer": "thurushi",
+      "pred": "JAZZ",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.37
+    },
+    {
+      "path": "./data_seq/JAZZ/thurushi_2.npz",
+      "word": "JAZZ",
+      "signer": "thurushi",
+      "pred": "JAZZ",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.039
+    },
+    {
+      "path": "./data_seq/JOB/thurushi_0.npz",
+      "word": "JOB",
+      "signer": "thurushi",
+      "pred": "JOB",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.057
+    },
+    {
+      "path": "./data_seq/JOB/thurushi_1.npz",
+      "word": "JOB",
+      "signer": "thurushi",
+      "pred": "JOB",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.984
+    },
+    {
+      "path": "./data_seq/JOB/thurushi_2.npz",
+      "word": "JOB",
+      "signer": "thurushi",
+      "pred": "JOB",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.005
+    },
+    {
+      "path": "./data_seq/JUICE/thurushi_0.npz",
+      "word": "JUICE",
+      "signer": "thurushi",
+      "pred": "JUICOE",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.454
+    },
+    {
+      "path": "./data_seq/JUICE/thurushi_1.npz",
+      "word": "JUICE",
+      "signer": "thurushi",
+      "pred": "JUIE",
+      "secs": 4.2,
+      "frames": 64,
+      "ms": 4.085
+    },
+    {
+      "path": "./data_seq/JUICE/thurushi_2.npz",
+      "word": "JUICE",
+      "signer": "thurushi",
+      "pred": "IJUICE",
+      "secs": 4.067,
+      "frames": 62,
+      "ms": 3.925
+    },
+    {
+      "path": "./data_seq/JUMP/thurushi_0.npz",
+      "word": "JUMP",
+      "signer": "thurushi",
+      "pred": "JUMP",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 3.199
+    },
+    {
+      "path": "./data_seq/JUMP/thurushi_1.npz",
+      "word": "JUMP",
+      "signer": "thurushi",
+      "pred": "JUMP",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.669
+    },
+    {
+      "path": "./data_seq/JUMP/thurushi_2.npz",
+      "word": "JUMP",
+      "signer": "thurushi",
+      "pred": "JUMP",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.566
+    },
+    {
+      "path": "./data_seq/KEY/thurushi_0.npz",
+      "word": "KEY",
+      "signer": "thurushi",
+      "pred": "KEY",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.411
+    },
+    {
+      "path": "./data_seq/KEY/thurushi_1.npz",
+      "word": "KEY",
+      "signer": "thurushi",
+      "pred": "KTEY",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.935
+    },
+    {
+      "path": "./data_seq/KEY/thurushi_2.npz",
+      "word": "KEY",
+      "signer": "thurushi",
+      "pred": "KEY",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.967
+    },
+    {
+      "path": "./data_seq/LETTER/thurushi_0.npz",
+      "word": "LETTER",
+      "signer": "thurushi",
+      "pred": "LETER",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.462
+    },
+    {
+      "path": "./data_seq/LETTER/thurushi_1.npz",
+      "word": "LETTER",
+      "signer": "thurushi",
+      "pred": "LETER",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.657
+    },
+    {
+      "path": "./data_seq/LETTER/thurushi_2.npz",
+      "word": "LETTER",
+      "signer": "thurushi",
+      "pred": "LETOR",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 2.981
+    },
+    {
+      "path": "./data_seq/LOVE/thurushi_0.npz",
+      "word": "LOVE",
+      "signer": "thurushi",
+      "pred": "LOVE",
+      "secs": 2.067,
+      "frames": 32,
+      "ms": 2.095
+    },
+    {
+      "path": "./data_seq/LOVE/thurushi_1.npz",
+      "word": "LOVE",
+      "signer": "thurushi",
+      "pred": "LOV",
+      "secs": 1.467,
+      "frames": 23,
+      "ms": 1.582
+    },
+    {
+      "path": "./data_seq/LOVE/thurushi_2.npz",
+      "word": "LOVE",
+      "signer": "thurushi",
+      "pred": "LOVE",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 1.978
+    },
+    {
+      "path": "./data_seq/MILK/thurushi_0.npz",
+      "word": "MILK",
+      "signer": "thurushi",
+      "pred": "MILK",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.148
+    },
+    {
+      "path": "./data_seq/MILK/thurushi_1.npz",
+      "word": "MILK",
+      "signer": "thurushi",
+      "pred": "MILK",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.181
+    },
+    {
+      "path": "./data_seq/MILK/thurushi_2.npz",
+      "word": "MILK",
+      "signer": "thurushi",
+      "pred": "MILK",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.114
+    },
+    {
+      "path": "./data_seq/MY/thurushi_0.npz",
+      "word": "MY",
+      "signer": "thurushi",
+      "pred": "MAY",
+      "secs": 1.4,
+      "frames": 22,
+      "ms": 1.545
+    },
+    {
+      "path": "./data_seq/MY/thurushi_1.npz",
+      "word": "MY",
+      "signer": "thurushi",
+      "pred": "MAY",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.725
+    },
+    {
+      "path": "./data_seq/MY/thurushi_2.npz",
+      "word": "MY",
+      "signer": "thurushi",
+      "pred": "MYA",
+      "secs": 1.533,
+      "frames": 24,
+      "ms": 1.667
+    },
+    {
+      "path": "./data_seq/NAME/thurushi_0.npz",
+      "word": "NAME",
+      "signer": "thurushi",
+      "pred": "A",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.077
+    },
+    {
+      "path": "./data_seq/NAME/thurushi_1.npz",
+      "word": "NAME",
+      "signer": "thurushi",
+      "pred": "AE",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.693
+    },
+    {
+      "path": "./data_seq/NAME/thurushi_2.npz",
+      "word": "NAME",
+      "signer": "thurushi",
+      "pred": "MNAE",
+      "secs": 2.067,
+      "frames": 32,
+      "ms": 2.16
+    },
+    {
+      "path": "./data_seq/NO/thurushi_0.npz",
+      "word": "NO",
+      "signer": "thurushi",
+      "pred": "N",
+      "secs": 1.2,
+      "frames": 19,
+      "ms": 1.368
+    },
+    {
+      "path": "./data_seq/NO/thurushi_1.npz",
+      "word": "NO",
+      "signer": "thurushi",
+      "pred": "O",
+      "secs": 1.2,
+      "frames": 19,
+      "ms": 1.356
+    },
+    {
+      "path": "./data_seq/NO/thurushi_2.npz",
+      "word": "NO",
+      "signer": "thurushi",
+      "pred": "E",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.195
+    },
+    {
+      "path": "./data_seq/PIZZA/thurushi_0.npz",
+      "word": "PIZZA",
+      "signer": "thurushi",
+      "pred": "PIZZA",
+      "secs": 3.2,
+      "frames": 49,
+      "ms": 3.134
+    },
+    {
+      "path": "./data_seq/PIZZA/thurushi_1.npz",
+      "word": "PIZZA",
+      "signer": "thurushi",
+      "pred": "PIZA",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.239
+    },
+    {
+      "path": "./data_seq/PIZZA/thurushi_2.npz",
+      "word": "PIZZA",
+      "signer": "thurushi",
+      "pred": "PITA",
+      "secs": 3.267,
+      "frames": 50,
+      "ms": 3.401
+    },
+    {
+      "path": "./data_seq/PLEASE/thurushi_0.npz",
+      "word": "PLEASE",
+      "signer": "thurushi",
+      "pred": "PLESE",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.007
+    },
+    {
+      "path": "./data_seq/PLEASE/thurushi_1.npz",
+      "word": "PLEASE",
+      "signer": "thurushi",
+      "pred": "PLOEOSE",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.398
+    },
+    {
+      "path": "./data_seq/PLEASE/thurushi_2.npz",
+      "word": "PLEASE",
+      "signer": "thurushi",
+      "pred": "PLESE",
+      "secs": 3.4,
+      "frames": 52,
+      "ms": 3.304
+    },
+    {
+      "path": "./data_seq/QUEEN/thurushi_0.npz",
+      "word": "QUEEN",
+      "signer": "thurushi",
+      "pred": "PQUEN",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.287
+    },
+    {
+      "path": "./data_seq/QUEEN/thurushi_1.npz",
+      "word": "QUEEN",
+      "signer": "thurushi",
+      "pred": "QUEN",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 2.962
+    },
+    {
+      "path": "./data_seq/QUEEN/thurushi_2.npz",
+      "word": "QUEEN",
+      "signer": "thurushi",
+      "pred": "PQUEN",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.663
+    },
+    {
+      "path": "./data_seq/QUICK/thurushi_0.npz",
+      "word": "QUICK",
+      "signer": "thurushi",
+      "pred": "PQUIEOD",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.45
+    },
+    {
+      "path": "./data_seq/QUICK/thurushi_1.npz",
+      "word": "QUICK",
+      "signer": "thurushi",
+      "pred": "QUICO",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.621
+    },
+    {
+      "path": "./data_seq/QUICK/thurushi_2.npz",
+      "word": "QUICK",
+      "signer": "thurushi",
+      "pred": "PQUIEK",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.554
+    },
+    {
+      "path": "./data_seq/QUIET/thurushi_0.npz",
+      "word": "QUIET",
+      "signer": "thurushi",
+      "pred": "PQUIET",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.509
+    },
+    {
+      "path": "./data_seq/QUIET/thurushi_1.npz",
+      "word": "QUIET",
+      "signer": "thurushi",
+      "pred": "QUIET",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.441
+    },
+    {
+      "path": "./data_seq/QUIET/thurushi_2.npz",
+      "word": "QUIET",
+      "signer": "thurushi",
+      "pred": "PQURIET",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.264
+    },
+    {
+      "path": "./data_seq/QUIZ/thurushi_0.npz",
+      "word": "QUIZ",
+      "signer": "thurushi",
+      "pred": "PQURIZ",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.507
+    },
+    {
+      "path": "./data_seq/QUIZ/thurushi_1.npz",
+      "word": "QUIZ",
+      "signer": "thurushi",
+      "pred": "PQUIZ",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.073
+    },
+    {
+      "path": "./data_seq/QUIZ/thurushi_2.npz",
+      "word": "QUIZ",
+      "signer": "thurushi",
+      "pred": "PQUIZ",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.51
+    },
+    {
+      "path": "./data_seq/SCHOOL/thurushi_0.npz",
+      "word": "SCHOOL",
+      "signer": "thurushi",
+      "pred": "SCHOL",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 2.908
+    },
+    {
+      "path": "./data_seq/SCHOOL/thurushi_1.npz",
+      "word": "SCHOOL",
+      "signer": "thurushi",
+      "pred": "SHOL",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 2.965
+    },
+    {
+      "path": "./data_seq/SCHOOL/thurushi_2.npz",
+      "word": "SCHOOL",
+      "signer": "thurushi",
+      "pred": "SCHOL",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 3.102
+    },
+    {
+      "path": "./data_seq/SIX/thurushi_0.npz",
+      "word": "SIX",
+      "signer": "thurushi",
+      "pred": "SI",
+      "secs": 2.733,
+      "frames": 42,
+      "ms": 2.754
+    },
+    {
+      "path": "./data_seq/SIX/thurushi_1.npz",
+      "word": "SIX",
+      "signer": "thurushi",
+      "pred": "SITE",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.268
+    },
+    {
+      "path": "./data_seq/SIX/thurushi_2.npz",
+      "word": "SIX",
+      "signer": "thurushi",
+      "pred": "SIX",
+      "secs": 2.0,
+      "frames": 31,
+      "ms": 2.093
+    },
+    {
+      "path": "./data_seq/SORRY/thurushi_0.npz",
+      "word": "SORRY",
+      "signer": "thurushi",
+      "pred": "SOERY",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.857
+    },
+    {
+      "path": "./data_seq/SORRY/thurushi_1.npz",
+      "word": "SORRY",
+      "signer": "thurushi",
+      "pred": "SORY",
+      "secs": 2.533,
+      "frames": 39,
+      "ms": 2.574
+    },
+    {
+      "path": "./data_seq/SORRY/thurushi_2.npz",
+      "word": "SORRY",
+      "signer": "thurushi",
+      "pred": "SORY",
+      "secs": 2.8,
+      "frames": 43,
+      "ms": 2.784
+    },
+    {
+      "path": "./data_seq/SQUARE/thurushi_0.npz",
+      "word": "SQUARE",
+      "signer": "thurushi",
+      "pred": "SQURARE",
+      "secs": 3.333,
+      "frames": 51,
+      "ms": 3.257
+    },
+    {
+      "path": "./data_seq/SQUARE/thurushi_1.npz",
+      "word": "SQUARE",
+      "signer": "thurushi",
+      "pred": "SQURAROSE",
+      "secs": 3.533,
+      "frames": 54,
+      "ms": 3.44
+    },
+    {
+      "path": "./data_seq/SQUARE/thurushi_2.npz",
+      "word": "SQUARE",
+      "signer": "thurushi",
+      "pred": "SQURARE",
+      "secs": 3.0,
+      "frames": 46,
+      "ms": 2.942
+    },
+    {
+      "path": "./data_seq/TAXI/thurushi_0.npz",
+      "word": "TAXI",
+      "signer": "thurushi",
+      "pred": "TAI",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.016
+    },
+    {
+      "path": "./data_seq/TAXI/thurushi_1.npz",
+      "word": "TAXI",
+      "signer": "thurushi",
+      "pred": "I",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.007
+    },
+    {
+      "path": "./data_seq/TAXI/thurushi_2.npz",
+      "word": "TAXI",
+      "signer": "thurushi",
+      "pred": "I",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.445
+    },
+    {
+      "path": "./data_seq/THANKS/thurushi_0.npz",
+      "word": "THANKS",
+      "signer": "thurushi",
+      "pred": "THANS",
+      "secs": 4.467,
+      "frames": 68,
+      "ms": 4.529
+    },
+    {
+      "path": "./data_seq/THANKS/thurushi_1.npz",
+      "word": "THANKS",
+      "signer": "thurushi",
+      "pred": "TAN",
+      "secs": 4.933,
+      "frames": 75,
+      "ms": 4.89
+    },
+    {
+      "path": "./data_seq/THANKS/thurushi_2.npz",
+      "word": "THANKS",
+      "signer": "thurushi",
+      "pred": "ANT",
+      "secs": 4.533,
+      "frames": 69,
+      "ms": 4.423
+    },
+    {
+      "path": "./data_seq/VAN/thurushi_0.npz",
+      "word": "VAN",
+      "signer": "thurushi",
+      "pred": "VAN",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.942
+    },
+    {
+      "path": "./data_seq/VAN/thurushi_1.npz",
+      "word": "VAN",
+      "signer": "thurushi",
+      "pred": "VAN",
+      "secs": 1.333,
+      "frames": 21,
+      "ms": 1.511
+    },
+    {
+      "path": "./data_seq/VAN/thurushi_2.npz",
+      "word": "VAN",
+      "signer": "thurushi",
+      "pred": "VAN",
+      "secs": 1.667,
+      "frames": 26,
+      "ms": 1.758
+    },
+    {
+      "path": "./data_seq/VIDEO/thurushi_0.npz",
+      "word": "VIDEO",
+      "signer": "thurushi",
+      "pred": "VIEO",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.688
+    },
+    {
+      "path": "./data_seq/VIDEO/thurushi_1.npz",
+      "word": "VIDEO",
+      "signer": "thurushi",
+      "pred": "VIFEO",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 2.881
+    },
+    {
+      "path": "./data_seq/VIDEO/thurushi_2.npz",
+      "word": "VIDEO",
+      "signer": "thurushi",
+      "pred": "VIDEO",
+      "secs": 2.933,
+      "frames": 45,
+      "ms": 3.212
+    },
+    {
+      "path": "./data_seq/VOW/thurushi_0.npz",
+      "word": "VOW",
+      "signer": "thurushi",
+      "pred": "VOW",
+      "secs": 1.733,
+      "frames": 27,
+      "ms": 1.827
+    },
+    {
+      "path": "./data_seq/VOW/thurushi_1.npz",
+      "word": "VOW",
+      "signer": "thurushi",
+      "pred": "VOW",
+      "secs": 1.6,
+      "frames": 25,
+      "ms": 1.742
+    },
+    {
+      "path": "./data_seq/VOW/thurushi_2.npz",
+      "word": "VOW",
+      "signer": "thurushi",
+      "pred": "VOW",
+      "secs": 1.667,
+      "frames": 26,
+      "ms": 1.754
+    },
+    {
+      "path": "./data_seq/WALK/thurushi_0.npz",
+      "word": "WALK",
+      "signer": "thurushi",
+      "pred": "BALK",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.618
+    },
+    {
+      "path": "./data_seq/WALK/thurushi_1.npz",
+      "word": "WALK",
+      "signer": "thurushi",
+      "pred": "WAK",
+      "secs": 2.667,
+      "frames": 41,
+      "ms": 2.683
+    },
+    {
+      "path": "./data_seq/WALK/thurushi_2.npz",
+      "word": "WALK",
+      "signer": "thurushi",
+      "pred": "WALK",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.829
+    },
+    {
+      "path": "./data_seq/WATER/thurushi_0.npz",
+      "word": "WATER",
+      "signer": "thurushi",
+      "pred": "BATER",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.838
+    },
+    {
+      "path": "./data_seq/WATER/thurushi_1.npz",
+      "word": "WATER",
+      "signer": "thurushi",
+      "pred": "WATNTER",
+      "secs": 3.067,
+      "frames": 47,
+      "ms": 3.04
+    },
+    {
+      "path": "./data_seq/WATER/thurushi_2.npz",
+      "word": "WATER",
+      "signer": "thurushi",
+      "pred": "WATER",
+      "secs": 2.6,
+      "frames": 40,
+      "ms": 2.577
+    },
+    {
+      "path": "./data_seq/WAVE/thurushi_0.npz",
+      "word": "WAVE",
+      "signer": "thurushi",
+      "pred": "WARE",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.864
+    },
+    {
+      "path": "./data_seq/WAVE/thurushi_1.npz",
+      "word": "WAVE",
+      "signer": "thurushi",
+      "pred": "WAVE",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.481
+    },
+    {
+      "path": "./data_seq/WAVE/thurushi_2.npz",
+      "word": "WAVE",
+      "signer": "thurushi",
+      "pred": "WEVE",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.444
+    },
+    {
+      "path": "./data_seq/WEB/thurushi_0.npz",
+      "word": "WEB",
+      "signer": "thurushi",
+      "pred": "WEB",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.189
+    },
+    {
+      "path": "./data_seq/WEB/thurushi_1.npz",
+      "word": "WEB",
+      "signer": "thurushi",
+      "pred": "WEB",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.988
+    },
+    {
+      "path": "./data_seq/WEB/thurushi_2.npz",
+      "word": "WEB",
+      "signer": "thurushi",
+      "pred": "WEB",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.265
+    },
+    {
+      "path": "./data_seq/WEEKEND/thurushi_0.npz",
+      "word": "WEEKEND",
+      "signer": "thurushi",
+      "pred": "WEDEND",
+      "secs": 4.333,
+      "frames": 66,
+      "ms": 4.234
+    },
+    {
+      "path": "./data_seq/WEEKEND/thurushi_1.npz",
+      "word": "WEEKEND",
+      "signer": "thurushi",
+      "pred": "WEDEND",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 3.815
+    },
+    {
+      "path": "./data_seq/WEEKEND/thurushi_2.npz",
+      "word": "WEEKEND",
+      "signer": "thurushi",
+      "pred": "WEGEND",
+      "secs": 3.933,
+      "frames": 60,
+      "ms": 4.097
+    },
+    {
+      "path": "./data_seq/YES/thurushi_0.npz",
+      "word": "YES",
+      "signer": "thurushi",
+      "pred": "YES",
+      "secs": 2.867,
+      "frames": 44,
+      "ms": 2.901
+    },
+    {
+      "path": "./data_seq/YES/thurushi_1.npz",
+      "word": "YES",
+      "signer": "thurushi",
+      "pred": "AES",
+      "secs": 2.133,
+      "frames": 33,
+      "ms": 2.393
+    },
+    {
+      "path": "./data_seq/YES/thurushi_2.npz",
+      "word": "YES",
+      "signer": "thurushi",
+      "pred": "YOES",
+      "secs": 2.4,
+      "frames": 37,
+      "ms": 2.482
+    },
+    {
+      "path": "./data_seq/ZERO/thurushi_0.npz",
+      "word": "ZERO",
+      "signer": "thurushi",
+      "pred": "ZZERO",
+      "secs": 2.333,
+      "frames": 36,
+      "ms": 2.414
+    },
+    {
+      "path": "./data_seq/ZERO/thurushi_1.npz",
+      "word": "ZERO",
+      "signer": "thurushi",
+      "pred": "ZZERO",
+      "secs": 2.2,
+      "frames": 34,
+      "ms": 2.315
+    },
+    {
+      "path": "./data_seq/ZERO/thurushi_2.npz",
+      "word": "ZERO",
+      "signer": "thurushi",
+      "pred": "ZERO",
+      "secs": 2.467,
+      "frames": 38,
+      "ms": 2.523
+    },
+    {
+      "path": "./data_seq/ZOO/thurushi_0.npz",
+      "word": "ZOO",
+      "signer": "thurushi",
+      "pred": "ZZO",
+      "secs": 2.333,
+      "frames": 36,
+      "ms": 2.425
+    },
+    {
+      "path": "./data_seq/ZOO/thurushi_1.npz",
+      "word": "ZOO",
+      "signer": "thurushi",
+      "pred": "ZO",
+      "secs": 1.867,
+      "frames": 29,
+      "ms": 1.987
+    },
+    {
+      "path": "./data_seq/ZOO/thurushi_2.npz",
+      "word": "ZOO",
+      "signer": "thurushi",
+      "pred": "ZO",
+      "secs": 1.933,
+      "frames": 30,
+      "ms": 2.074
+    }
+  ]
+}

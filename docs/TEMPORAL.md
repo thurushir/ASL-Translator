@@ -240,7 +240,7 @@ far: 2 files, `1019715464` and `1021040628`.
 
 | File / option | What it does |
 |---|---|
-| `kaggle_data.py` | Converts Kaggle recordings into our `Clip` format. `python kaggle_data.py` prints a summary. Rules below. |
+| `kaggle_data.py` | Converts Kaggle recordings into our `Clip` format. `python kaggle_data.py` prints a summary. Rules below. Caches converted clips (Step 10). |
 | `train_ctc.py --pretrain-kaggle` | Each fold first trains on all Kaggle clips (stopping on 15% of the Kaggle signers), then fine-tunes on ours exactly as before. Feature scaling comes from our training clips only. Also works with `--final` and `--holdout-words`. |
 | `train_ctc.py --kaggle-test` | One model on all our clips + 70% of the Kaggle signers, scored on the other 30% (signer split, fixed seed 0). `--no-kaggle-train`: same test, trained on our clips only. |
 | `compare_runs.py` | Runs with no baseline rows (Kaggle test) are allowed. |
@@ -363,11 +363,54 @@ Thurushi's laptop reproduces Saaya's runs exactly (no-Kaggle seeds 0–2: 20.7 /
 - Not done: final models with Kaggle (cancelled: Kaggle is not a clear gain here), the live check of `--lm` (Thurushi),
   the word step on unseen Kaggle signers' names, outside signers.
 
+## Step 10: settling Kaggle, final models, live app defaults (done, Anna)
+
+**Clip cache.** Each Kaggle `.parquet` is about 1.5 GB, but its usable clips are about 5 MB. `kaggle_data.load_kaggle()`
+now saves each file's converted clips to `data_kaggle/clips/<file_id>.npz` the first time it reads the file, and reads
+the cache after that. So: download one file, run `python kaggle_data.py`, then the `.parquet` can be deleted. A cache made
+under different conversion rules is never used (it is rebuilt, or loading stops if the `.parquet` is gone). Checked on
+the 2 real files: identical clips, every field. Tests: 8 more in `test_kaggle_data.py`.
+
+**Plan, fixed before any runs** (`results/` will hold `step10_*`):
+- Files: the next 2 after ours in sorted file-id order: `1098899348`, `1099408314` (4 files in total; first planned as 5, cut to 4 for download time before any Kaggle runs).
+- No Kaggle, seeds 0-2: `train_ctc.py --speed-aug --save --name step10_nokaggle` (`_seed1`, `_seed2`). Kaggle, 4 files,
+  seeds 0-2: `--pretrain-kaggle --speed-aug --save --name step10_kaggle4`. All on Anna's laptop. Then `lm_decode.py` on each.
+- Decision: main measure is beam search + language model CER, all held-out signers, mean of 3 seeds. Kaggle goes in
+  the final models only if it wins on every seed or by more than the no-Kaggle spread; otherwise no Kaggle.
+
+**Result (`results/step10_kaggle_decision.md`): Kaggle with 4 files wins on every seed.** Beam search + language model:
+**12.3% CER** (12.0 / 13.3 / 11.7%) vs 19.2% without Kaggle (15.7 / 21.7 / 20.2%); words fully right 65.5% vs 53.3%.
+Greedy: 20.2% vs 23.8%, also better on every seed and with a much smaller spread. Every signer improves, Anna included
+(24.9% -> 16.4% with the language model). By the fixed rule, the final models use Kaggle pretraining with these 4 files.
+The no-Kaggle runs reproduce Anna's earlier runs exactly (20.8 / 26.6 / 24.2%). Note: plain beam search without the language
+model is slightly worse than greedy on the Kaggle models (about 22% vs 20%); the language model is what turns the Kaggle
+model's extra candidates into a gain, so the app should always use the two together.
+
+**Final models:** `python train_ctc.py --final --pretrain-kaggle --speed-aug --name step10` (also `--seed 1 --name step10_seed1`,
+`--seed 2 --name step10_seed2`) -> `models/step10_final.pt`, `step10_seed1_final.pt`, `step10_seed2_final.pt` (Kaggle 427 clips /
+90 signers, then all three of us; 10 to 18 min each; validation CER 1.3% to 1.4%, same signers, not a fair score).
+
+**Live app (`predict_live_ctc.py`) now defaults to the best system:** `models/step10_final.pt` with the letter language model
+on (`--no-lm` starts with it off, `l` toggles, the old `--lm` flag still works). Its setting is now weight 1.5, bonus 1.5:
+the lowest CER over all three of us on the 3 Kaggle runs (11.8%; Step 8's 1.5 / 3.0 gives 12.3% there, no language
+model 22.4%; the top settings are within half a point). Fixed before any outside-signer test. `--time`: about 9 ms per word
+with the language model (median; plain beam search is slower here, about 60 ms, because the language-model search skips
+unlikely letters). For an honest live test of yourself: `--model models/step10_kaggle4_<yourname>.pt`.
+
+### How to verify (Step 10)
+```bash
+python test_kaggle_data.py; python test_predict_live_ctc.py     # PASS (cache tests; live-app defaults)
+python kaggle_data.py                                           # 4 files from cache: 427 clips, 90 signers
+cat results/step10_kaggle_decision.md                           # the decision table
+python predict_live_ctc.py --time                               # ms per word with step10_final.pt
+python predict_live_ctc.py                                      # live: step10_final.pt + language model
+```
+
 ## Decisions carried forward
 - **Baseline is frozen.** Do not tune the static model; B is the reference.
-- **Best model:** LSTM + speed augmentation. Motion features and the Transformer stay in the code, off, as measured negative results.
+- **Best model:** LSTM + speed augmentation + Kaggle pretraining (4 files), decoded with beam search + letter language model. Motion features and the Transformer stay in the code, off, as measured negative results.
 - **Every setting is fixed before it is tested**, chosen with validation data from the training signers, never with a held-out or outside signer's scores. Judge changes on 3 runs.
-- **Kaggle pretraining (2 files):** a clear gain on Anna's laptop (21.3% vs 23.8%) and on unseen Kaggle signers (56.0% vs 83.0%), but not a clear gain on Thurushi's laptop in Step 9 (22.6% vs 23.5%, worse on one run; no change on new words). Decide with more files before the final models use it.
+- **Kaggle pretraining is in (Step 10):** with 4 files it wins on every seed, 12.3% vs 19.2% CER with the language model (greedy 20.2% vs 23.8%), on one laptop. With 2 files it was borderline; more Kaggle data was the difference. Final models: `models/step10*_final.pt`.
 - **Best decoding: beam search + letter language model** (Step 8). The word-frequency step is reported both ways (with and without our 55 words); without them it changes nothing.
 - **Outside signers are scored once**, on the final models, after everything else.
 - **Word-list decoding is reported next to plain decoding, never instead of it.**
