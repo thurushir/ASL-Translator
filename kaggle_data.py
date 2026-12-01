@@ -9,7 +9,12 @@ train.csv (which phrase each recording is, and who signed it) and one or more tr
   clean_phrase("sheree henson")  -> "SHEREEHENSON"; None if the phrase has digits or symbols
   sequence_to_clip(...)          -> one recording as a dataset.Clip, or None if it can't be used
   load_file(path, labels)        -> every usable recording in one .parquet file
-  load_kaggle()                  -> every usable recording in every downloaded file
+  load_kaggle()                  -> every usable recording in every downloaded file (cached, see below)
+
+Clip cache (Step 10): each .parquet file is about 1.5 GB, but its usable clips are a few MB. The first time a file
+is read, load_kaggle() saves its converted clips to data_kaggle/clips/<file_id>.npz; after that the cache is read
+instead, so the .parquet can be deleted to save disk space. A cache made under different conversion rules
+(CACHE_RULES) is never used: it is rebuilt from the .parquet, or, if that is gone, loading stops with an error.
 
 Conversion rules, fixed before any training results (see the Step 7 feasibility check):
   - phrases with letters and spaces only; spaces dropped (our model has no space output)
@@ -33,6 +38,8 @@ import features as F
 KAGGLE_DIR = "./data_kaggle"
 ASPECT_STRETCH = 3.16  # (16/9)^2: portrait phone video vs our 16:9 landscape webcams
 KAGGLE_FPS = 30.0      # assumed; speed augmentation covers the uncertainty
+CACHE_SUBDIR = "clips"
+CACHE_RULES = np.array([2, ASPECT_STRETCH, KAGGLE_FPS])  # cache format version + conversion settings
 HAND_COLUMNS = [f"{axis}_{h}_hand_{i}" for h in ("right", "left") for axis in "xyz" for i in range(F.NUM_LANDMARKS)]
 
 
@@ -98,16 +105,77 @@ def load_file(path, labels):
     return clips
 
 
-def load_kaggle(root=KAGGLE_DIR):
-    """Every usable recording in every downloaded .parquet file under root (or root/train_landmarks/)."""
-    labels = pd.read_csv(os.path.join(root, "train.csv"))
-    files = sorted(os.path.join(d, f) for d in (root, os.path.join(root, "train_landmarks")) if os.path.isdir(d)
-                   for f in os.listdir(d) if f.endswith(".parquet"))
-    return [c for path in files for c in load_file(path, labels)]
+def save_cache(clips, path):
+    """Saves converted clips to one .npz (plain arrays only, no pickle). Frames of all clips are stacked."""
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    tmp = path + ".tmp.npz"
+    np.savez_compressed(
+        tmp, rules=CACHE_RULES,
+        paths=np.array([c.path for c in clips], dtype=str), words=np.array([c.word for c in clips], dtype=str),
+        signers=np.array([c.signer for c in clips], dtype=str), fps=np.array([c.fps for c in clips], dtype=np.float64),
+        lengths=np.array([len(c.mask) for c in clips], dtype=np.int64),
+        features=np.concatenate([c.features for c in clips]) if clips else np.zeros((0, F.FEATURE_SIZE)),
+        mask=np.concatenate([c.mask for c in clips]) if clips else np.zeros(0, dtype=bool),
+        timestamps=np.concatenate([c.timestamps for c in clips]) if clips else np.zeros(0),
+        landmarks=np.concatenate([c.landmarks for c in clips]) if clips else np.zeros((0, F.NUM_LANDMARKS, 3)))
+    os.replace(tmp, path)  # never leave a half-written cache behind
+
+
+def load_cache(path):
+    """Clips saved by save_cache, or None if the cache was made under different conversion rules."""
+    with np.load(path, allow_pickle=False) as z:
+        if z["rules"].shape != CACHE_RULES.shape or not np.array_equal(z["rules"], CACHE_RULES):
+            return None
+        ends = np.cumsum(z["lengths"])
+        starts = ends - z["lengths"]
+        parts = {k: z[k] for k in ("features", "mask", "timestamps", "landmarks")}
+        return [D.Clip(path=str(p), word=str(w), signer=str(s), labels=D.encode(str(w)),
+                       features=parts["features"][a:b], mask=parts["mask"][a:b],
+                       timestamps=parts["timestamps"][a:b], fps=float(f), landmarks=parts["landmarks"][a:b])
+                for p, w, s, f, a, b in zip(z["paths"], z["words"], z["signers"], z["fps"], starts, ends)]
+
+
+def kaggle_files(root=KAGGLE_DIR):
+    """{file_id: path to its .parquet, or None if only its cache is left}."""
+    found = {}
+    for d in (root, os.path.join(root, "train_landmarks")):
+        if os.path.isdir(d):
+            for f in os.listdir(d):
+                if f.endswith(".parquet"):
+                    found[int(f[:-len(".parquet")])] = os.path.join(d, f)
+    cache = os.path.join(root, CACHE_SUBDIR)
+    if os.path.isdir(cache):
+        for f in os.listdir(cache):
+            if f.endswith(".npz") and f[:-4].isdigit():
+                found.setdefault(int(f[:-4]), None)
+    return dict(sorted(found.items()))
+
+
+def load_kaggle(root=KAGGLE_DIR, log=None):
+    """Every usable recording in every downloaded (or cached) file under root. Writes caches as it goes."""
+    labels = None
+    clips = []
+    for file_id, path in kaggle_files(root).items():
+        cache = os.path.join(root, CACHE_SUBDIR, f"{file_id}.npz")
+        got = load_cache(cache) if os.path.exists(cache) else None
+        if got is None:
+            if path is None:
+                raise SystemExit(f"{cache} was made with different conversion rules and {file_id}.parquet is gone: "
+                                 f"download it again into {root}/")
+            if labels is None:
+                labels = pd.read_csv(os.path.join(root, "train.csv"))
+            got = load_file(path, labels)
+            save_cache(got, cache)
+            if log:
+                log(f"{file_id}: converted {len(got)} clips, cached to {cache} (the .parquet can now be deleted)")
+        elif log:
+            log(f"{file_id}: {len(got)} clips from {cache}")
+        clips += got
+    return clips
 
 
 if __name__ == "__main__":
-    clips = load_kaggle()
+    clips = load_kaggle(log=print)
     ours = D.load_clips()
     print(f"Kaggle: {len(clips)} usable recordings, {len(D.signers(clips))} signers, "
           f"{len({c.word for c in clips})} different phrases")

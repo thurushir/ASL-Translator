@@ -117,4 +117,39 @@ with tempfile.TemporaryDirectory() as root:
     results.append(check("folder: no Kaggle signer looks like one of ours",
                          any(not c.signer.startswith("kaggle_") for c in every), False))
 
+    # --- Step 10: clip cache (so the 1.5 GB .parquet files can be deleted after converting) ---
+    def same(a, b):
+        return (len(a) == len(b) and all(
+            x.path == y.path and x.word == y.word and x.signer == y.signer and x.labels == y.labels
+            and x.fps == y.fps and np.array_equal(x.features, y.features) and np.array_equal(x.mask, y.mask)
+            and np.array_equal(x.timestamps, y.timestamps)
+            and np.array_equal(x.landmarks, y.landmarks, equal_nan=True) for x, y in zip(a, b)))
+
+    cache_dir = os.path.join(root, K.CACHE_SUBDIR)
+    results.append(check("cache: one file per downloaded .parquet after loading",
+                         sorted(os.listdir(cache_dir)), ["111.npz", "222.npz"]))
+    results.append(check("cache: reading it gives exactly the converted clips",
+                         same(K.load_cache(os.path.join(cache_dir, "111.npz")), clips), True))
+    os.remove(os.path.join(root, "111.parquet"))
+    results.append(check("cache: a deleted .parquet is still found through its cache",
+                         list(K.kaggle_files(root)), [111, 222]))
+    results.append(check("cache: loading after deleting the .parquet gives the same clips",
+                         same(K.load_kaggle(root), every), True))
+    real_rules = K.CACHE_RULES
+    K.CACHE_RULES = real_rules + np.array([0, 1, 0])  # pretend the stretch rule changed
+    results.append(check("cache: made under other rules -> not used", K.load_cache(os.path.join(cache_dir, "222.npz")), None))
+    try:
+        K.load_kaggle(root)
+        results.append(check("cache: other rules and no .parquet to rebuild from -> stops", "no error", "SystemExit"))
+    except SystemExit:
+        results.append(check("cache: other rules and no .parquet to rebuild from -> stops", "SystemExit", "SystemExit"))
+    os.remove(os.path.join(cache_dir, "111.npz"))  # rebuild 222 under the new rules from its .parquet
+    rebuilt = K.load_kaggle(root)
+    results.append(check("cache: other rules -> rebuilt from the .parquet and re-cached under the new rules",
+                         ([c.word for c in rebuilt], K.load_cache(os.path.join(cache_dir, "222.npz")) is not None),
+                         (["YES"], True)))
+    K.CACHE_RULES = real_rules
+    K.save_cache([], os.path.join(root, "empty.npz"))
+    results.append(check("cache: a file with no usable clips round-trips", K.load_cache(os.path.join(root, "empty.npz")), []))
+
 print("\nPASS: all kaggle_data tests passed" if all(results) else "\nFAIL: some kaggle_data tests failed")

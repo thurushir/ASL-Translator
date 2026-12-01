@@ -186,4 +186,16 @@ results.append(check("timing: one number per word for each decoder", {k: len(v) 
                      {"beam": 2, "beam + language model": 2}))
 results.append(check("timing: all times are positive milliseconds", all(x > 0 for v in t.values() for x in v), True))
 
+# --- Step 10: the live app defaults to the best system (Kaggle-pretrained final model + language model on) ---
+import predict_live_ctc as PL
+d = PL.parse_args([])
+results.append(check("default model is the Step 10 final model", d.model, "models/step10_final.pt"))
+results.append(check("language model on by default", PL.wants_lm(d), True))
+results.append(check("--no-lm starts without it", PL.wants_lm(PL.parse_args(["--no-lm"])), False))
+results.append(check("old --lm flag still accepted (and still on)", PL.wants_lm(PL.parse_args(["--lm"])), True))
+results.append(check("--time always loads it (compares with and without)", PL.wants_lm(PL.parse_args(["--time", "--no-lm"])), True))
+results.append(check("live setting is the one picked on the Kaggle runs", (PL.LM_WEIGHT, PL.LM_BONUS), (1.5, 1.5)))
+results.append(check("a session uses that setting unless told otherwise",
+                     (LiveSession(FakeRecognizer([]), lm=tiny_lm).lm_weight, LiveSession(FakeRecognizer([]), lm=tiny_lm).lm_bonus), (1.5, 1.5)))
+
 print("\nPASS: all predict_live_ctc tests passed" if all(results) else "\nFAIL: some predict_live_ctc tests failed")

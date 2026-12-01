@@ -1,18 +1,20 @@
 """
 Live fingerspelling with the temporal model (LSTM + CTC). predict_live.py (the static model) is unchanged.
 
-Run: python predict_live_ctc.py [--model models/<name>.pt] [--word-list] [--lm]
+Run: python predict_live_ctc.py [--model models/<name>.pt] [--word-list] [--no-lm]
   Fingerspell a word, then drop your hand (or press space): after 1 s the word appears in the text bar.
   The model reads the whole word at once, so words appear when you finish them, not letter by letter.
   The overlay shows the word from beam search, its confidence and the next two guesses.
 Keys: space = end the word now, backspace = delete last word, c = clear,
       w = show/hide the closest word from word_list.txt (off by default), h = show/hide the on-screen guide,
-      l = letter language model on/off (with --lm; Step 9), q = quit.
+      l = letter language model (spelling model) on/off, q = quit.
 
 The word-list line only ever picks one of our 55 practice words, so it can't spell a new word (a name, say);
 the text bar always keeps the model's own spelling.
-Default model: models/step6_final.pt (trained on all three of us). For an honest test of yourself, use a model
-that never trained on you: --model models/step6_check_<yourname>.pt (trained on the other two signers).
+Default (Step 10, the best system): models/step10_final.pt (Kaggle pretraining, then all three of us) with the
+letter language model on (models/char_lm.json: python lm.py build). --no-lm starts with it off.
+For an honest test of yourself, use a model that never trained on you:
+--model models/step10_kaggle4_<yourname>.pt (Kaggle + the other two signers).
 """
 import argparse
 import time
@@ -20,9 +22,11 @@ import decode as DE
 import lm_decode as LD
 from live_ctc import WordBuilder, Recognizer
 
-DEFAULT_MODEL = "models/step6_final.pt"
+DEFAULT_MODEL = "models/step10_final.pt"
 WORD_LIST = "word_list.txt"
-LM_WEIGHT, LM_BONUS = 1.5, 3.0  # Step 8: the language-model setting that was best across all three of us
+# Step 10: the setting with the lowest CER over all three of us on the 3 Kaggle-pretrained runs (step10_lm_kaggle4*:
+# 11.8%; Step 8's 1.5, 3.0 gives 12.3% there). Fixed before any outside-signer test.
+LM_WEIGHT, LM_BONUS = 1.5, 1.5
 HOW_LINES = [  # top-right box of the on-screen guide (h hides both boxes)
     "1. Fingerspell a whole word",
     "2. Drop your hand: it appears in 1 s",
@@ -124,22 +128,33 @@ def time_decoding(recognizer, clips, lm, weight=LM_WEIGHT, bonus=LM_BONUS):
     return out
 
 
+def parse_args(argv=None):
+    """Command-line options (a function so the defaults can be tested)."""
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--model", default=DEFAULT_MODEL, help=f"saved model (default {DEFAULT_MODEL})")
+    p.add_argument("--word-list", action="store_true", help="start with the closest-known-word line shown (w toggles)")
+    p.add_argument("--no-lm", action="store_true",
+                   help="start with the letter language model off (it is on by default; l toggles it)")
+    p.add_argument("--lm", action="store_true", help=argparse.SUPPRESS)  # old flag (Step 9): now the default
+    p.add_argument("--time", action="store_true",
+                   help="no webcam: replay every recorded clip and report ms per word with and without the language model")
+    return p.parse_args(argv)
+
+
+def wants_lm(args):
+    """The letter language model is loaded unless --no-lm (and always for --time, which compares with and without)."""
+    return not args.no_lm or args.time
+
+
 def main():
     import cv2
     import hand_utils as h
     import features as F
     from collect_sequences import load_word_list
 
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--model", default=DEFAULT_MODEL, help=f"saved model (default {DEFAULT_MODEL})")
-    p.add_argument("--word-list", action="store_true", help="start with the closest-known-word line shown (w toggles)")
-    p.add_argument("--lm", action="store_true",
-                   help="decode with the letter language model (models/char_lm.json, python lm.py build); l toggles it")
-    p.add_argument("--time", action="store_true",
-                   help="no webcam: replay every recorded clip and report ms per word with and without the language model")
-    args = p.parse_args()
+    args = parse_args()
     lm = None
-    if args.lm or args.time:
+    if wants_lm(args):
         import lm as LM
         lm = LM.CharLM.load()
     if args.time:
