@@ -406,6 +406,23 @@ python predict_live_ctc.py --time                               # ms per word wi
 python predict_live_ctc.py                                      # live: step10_final.pt + language model
 ```
 
+## Step 11: outside signers (tools ready; not run yet)
+
+| File / option | What it does |
+|---|---|
+| `collect_sequences.py --dir data_outside` | Saves clips in another folder (default still `data_seq/`). Refuses a team member's name outside `data_seq/`. |
+| `word_list_outside.txt` | The 15 test words, fixed before any recording: 10 from our list (HELLO, YES, THANKS, BOOK, COFFEE, JAZZ, QUIZ, FAMILY, WATER, MY) and 5 new (HOUSE, PHONE, CAKE, BEACH, SMILE: not in our list or in any Kaggle phrase we trained on). |
+| `score_outside.py` | `--check`: lists what's recorded, scores nothing. Without it: decodes every clip with the 3 final models (greedy, beam, beam + language model at 1.5 / 1.5) and writes `results/step11_outside.md/.json`: mean and range over the models, per person, known vs new words. Refuses to overwrite, so it's scored once. |
+| `test_score_outside.py` | 24 tests (fake clips, a tiny model). |
+
+One clip per word (`--takes 1`) keeps each session to about 5 to 10 minutes:
+```bash
+python collect_sequences.py --signer <name> --list word_list_outside.txt --takes 1 --dir data_outside
+python score_outside.py --check     # who and what is recorded
+python score_outside.py             # once, after everyone: results/step11_outside.md
+```
+`data_outside/` is ignored by git. Full instructions: the shared "SignSense: Outside-signer test" doc.
+
 ## Decisions carried forward
 - **Baseline is frozen.** Do not tune the static model; B is the reference.
 - **Best model:** LSTM + speed augmentation + Kaggle pretraining (4 files), decoded with beam search + letter language model. Motion features and the Transformer stay in the code, off, as measured negative results.
