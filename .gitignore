@@ -45,3 +45,6 @@ Notebooks/.ipynb_checkpoints/
 
 # Kaggle ASL fingerspelling data (large, downloaded separately; Step 7)
 data_kaggle/
+
+# Outside signers' clips (Step 11): never committed, never trained on
+data_outside/

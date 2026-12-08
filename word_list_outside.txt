@@ -1,0 +1,19 @@
+# Outside-signer test (Step 11): one clip per word, fixed before anyone was recorded.
+#   python collect_sequences.py --signer <name> --list word_list_outside.txt --takes 1 --dir data_outside
+# 10 words from our own list (the model trained on them, from the three of us)
+HELLO
+YES
+THANKS
+BOOK
+COFFEE
+JAZZ
+QUIZ
+FAMILY
+WATER
+MY
+# 5 new words: not in word_list.txt and not inside any Kaggle phrase we trained on
+HOUSE
+PHONE
+CAKE
+BEACH
+SMILE
