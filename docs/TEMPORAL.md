@@ -411,11 +411,11 @@ python predict_live_ctc.py                                      # live: step10_f
 | File / option | What it does |
 |---|---|
 | `collect_sequences.py --dir data_outside` | Saves clips in another folder (default still `data_seq/`). Refuses a team member's name outside `data_seq/`. |
-| `word_list_outside.txt` | The 15 test words, fixed before any recording: 10 from our list (HELLO, YES, THANKS, BOOK, COFFEE, JAZZ, QUIZ, FAMILY, WATER, MY) and 5 new (HOUSE, PHONE, CAKE, BEACH, SMILE: not in our list or in any Kaggle phrase we trained on). |
-| `score_outside.py` | `--check`: lists what's recorded, scores nothing. Without it: decodes every clip with the 3 final models (greedy, beam, beam + language model at 1.5 / 1.5) and writes `results/step11_outside.md/.json`: mean and range over the models, per person, known vs new words. Refuses to overwrite, so it's scored once. |
-| `test_score_outside.py` | 24 tests (fake clips, a tiny model). |
+| `word_list_outside.txt` | The 50 test words, fixed before any recording and chosen by letters and length only, never by a score: 25 known words from our list and 25 new words (not in our list and not inside any of the 425 Kaggle phrases we trained on). Each half covers A-Z and has J/Z, Q, X and double letters; mean length 4.5 vs 4.8 letters. |
+| `score_outside.py` | `--check`: lists what's recorded, scores nothing. Without it: decodes every clip with the 3 final models (greedy, beam, beam + language model at 1.5 / 1.5) and writes `results/step11_outside.md/.json`: mean and range over the models, per person, known vs new words. Refuses to overwrite, so it's scored once. Next to it, our own held-out-signer score on the same known words, from the saved Step 10 predictions (`step10_lm_kaggle4*`): 12.1% with the language model on the 25 known words, vs 12.3% on all 55. |
+| `test_score_outside.py` | 32 tests (fake clips, a tiny model; checks the word list's letter coverage, the Kaggle overlap where the cache exists, and that the held-out comparison reproduces Step 10's 12.3%). |
 
-One clip per word (`--takes 1`) keeps each session to about 5 to 10 minutes:
+One clip per word (`--takes 1`) instead of our 3 keeps each session to about 15 minutes:
 ```bash
 python collect_sequences.py --signer <name> --list word_list_outside.txt --takes 1 --dir data_outside
 python score_outside.py --check     # who and what is recorded

@@ -49,7 +49,7 @@ ASL-Translator/
 ├── predict_live_ctc.py # Live app for the temporal model (default: step10_final.pt + language model)
 ├── kaggle_data.py # Converts Kaggle fingerspelling recordings into our clip format (Step 7)
 ├── score_outside.py # Scores the final models once on outside signers (Step 11)
-├── word_list_outside.txt # The 15 words outside signers record (one clip each)
+├── word_list_outside.txt # The 50 words outside signers record (25 of ours + 25 new, one clip each)
 ├── lm.py # Letter language model (Step 8)
 ├── lm_decode.py # Beam search + letter language model, and its evaluation (Step 8)
 ├── wordlm.py # Word-frequency re-ranking on top of the language model (Step 9)

@@ -10,7 +10,8 @@ with greedy decoding, plain beam search, and beam search + the letter language m
 (predict_live_ctc.LM_WEIGHT / LM_BONUS, fixed in Step 10 before this test). Scores are reported as the mean and
 range over the 3 models, for all clips, per outside signer, and for known words (in word_list.txt, so the model
 trained on them from us) vs new words (never trained on). Clips are scored as recorded, the same way as every
-held-out-signer number in results/.
+held-out-signer number in results/. Next to them: our own held-out-signer score (Step 10, results/step10_lm_kaggle4*,
+3 runs) on the same known words, so outside and held-out compare like for like.
 
 Scored once: it refuses to overwrite results/<out>.json, so nothing can be tuned on these people afterwards.
 Tests: python test_score_outside.py
@@ -28,6 +29,31 @@ FINAL_MODELS = ["models/step10_final.pt", "models/step10_seed1_final.pt", "model
 OUTSIDE_WORDS = "word_list_outside.txt"
 METHODS = ("Greedy", "Beam search", "Beam search + language model")
 RESULTS_DIR = "./results"
+# Step 10's held-out-signer runs (Kaggle 4 files, 3 seeds): the 12.3% reference. Their prediction keys per method.
+HELDOUT_RUNS = ["step10_lm_kaggle4", "step10_lm_kaggle4_seed1", "step10_lm_kaggle4_seed2"]
+HELDOUT_KEYS = {"Greedy": "greedy", "Beam search": "beam", "Beam search + language model": "beam_lm"}
+
+
+def heldout_on_words(words, runs=HELDOUT_RUNS, results_dir=RESULTS_DIR):
+    """
+    Our held-out-signer score (each of us scored by a model trained without us) on only these words, from the saved
+    predictions of the Step 10 runs: {method: {"cer": [per run], "cer_mean", "cer_min", "cer_max", "word_acc_mean", "n"}}.
+    None if a run's file is missing. The language model rows use each fold's setting chosen in Step 10.
+    """
+    loaded = []
+    for r in runs:
+        path = os.path.join(results_dir, f"{r}.json")
+        if not os.path.exists(path):
+            return None
+        with open(path) as f:
+            loaded.append([q for q in json.load(f)["predictions"] if q["word"] in words])
+    out = {}
+    for m, key in HELDOUT_KEYS.items():
+        per = [M.score([q["word"] for q in run], [q[key] for q in run]) for run in loaded]
+        cer = [s_["cer"] for s_ in per]
+        out[m] = {"cer": cer, "cer_mean": float(np.mean(cer)), "cer_min": min(cer), "cer_max": max(cer),
+                  "word_acc_mean": float(np.mean([s_["word_acc"] for s_ in per])), "n": len(loaded[0])}
+    return out
 
 
 def check_clips(clips, outside_words):
@@ -118,6 +144,7 @@ def run(root=OUTSIDE_DIR, out="step11_outside", models=FINAL_MODELS, lm_path=Non
            "lm_setting": [PL.LM_WEIGHT, PL.LM_BONUS], "n_clips": len(clips), "signers": sorted(set(signers)),
            "known_words": sorted(known & set(truths)), "new_words": sorted(set(truths) - known),
            "scores": summarize(truths, signers, known, preds),
+           "heldout_same_words": heldout_on_words(known & set(truths), results_dir=results_dir),
            "predictions": [{"path": c.path, "word": c.word, "signer": c.signer,
                             "hand_pct": float(c.mask.mean()),
                             **{f"{m} ({os.path.basename(p)})": preds[p][m][i] for p in models for m in METHODS}}
@@ -151,7 +178,19 @@ def write_markdown(res, path):
         L_.append(f"| {m} | **{pct(a['cer_mean'])}** ({pct(a['cer_min'])}-{pct(a['cer_max'])}) "
                   f"| {pct(a['word_acc_mean'])} | {kn} | {nw} |")
     L_ += ["", f"Known words ({len(res['known_words'])}): {', '.join(res['known_words'])}. "
-           f"New words ({len(res['new_words'])}): {', '.join(res['new_words'])}.", "",
+           f"New words ({len(res['new_words'])}): {', '.join(res['new_words'])}.", ""]
+    ho = res.get("heldout_same_words")
+    if ho:
+        L_ += ["## Compared with our held-out signers, same known words", "",
+               f"Held-out signer = each of the three of us scored by a model trained without us (Step 10, 3 runs, "
+               f"{ho[lm_m]['n']} clips of the same {len(res['known_words'])} known words). "
+               "Its language-model row uses each fold's Step 10 setting.", "",
+               "| Decoding | Held-out signers: CER | Outside signers, known words: CER |", "|---|---|---|"]
+        for m in METHODS:
+            kn = pct(sc[m]["known words"]["cer_mean"]) if "known words" in sc[m] else "-"
+            L_.append(f"| {m} | {pct(ho[m]['cer_mean'])} ({pct(ho[m]['cer_min'])}-{pct(ho[m]['cer_max'])}) | {kn} |")
+        L_.append("")
+    L_ += [
            "## By person and word group (beam search + language model)", "",
            "| Group | Clips | CER (range over models) | Words fully right |", "|---|---|---|---|"]
     for g in groups:

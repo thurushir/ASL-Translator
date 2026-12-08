@@ -1,19 +1,57 @@
 # Outside-signer test (Step 11): one clip per word, fixed before anyone was recorded.
 #   python collect_sequences.py --signer <name> --list word_list_outside.txt --takes 1 --dir data_outside
-# 10 words from our own list (the model trained on them, from the three of us)
+# Chosen by letters and length only, never by any score. Each half covers every letter A-Z.
+# 25 known words, from our own list (word_list.txt: the model trained on them, but only from the three of us).
+# J/Z motion letters, Q and X, double letters, 2 to 8 letters.
 HELLO
 YES
+NO
 THANKS
+PLEASE
+GYM
 BOOK
 COFFEE
+APPLE
+SCHOOL
 JAZZ
+PIZZA
 QUIZ
+JUMP
+JUICE
+QUEEN
+FOX
+TAXI
+VIDEO
+LOVE
+KEY
+MILK
+WEB
 FAMILY
-WATER
-MY
-# 5 new words: not in word_list.txt and not inside any Kaggle phrase we trained on
+BIRTHDAY
+# 25 new words: not in word_list.txt and not inside any of the 425 Kaggle phrases we trained on.
+# Same mix: J/Z, Q, X, double letters, 3 to 6 letters.
 HOUSE
 PHONE
 CAKE
 BEACH
 SMILE
+HAPPY
+TREE
+FISH
+CUP
+CHAIR
+FROG
+SEVEN
+WINDOW
+JOKE
+ZEBRA
+PUZZLE
+QUILT
+RELAX
+KITTEN
+DOOR
+TRAIN
+MONEY
+BREAD
+COOKIE
+MOVIE
