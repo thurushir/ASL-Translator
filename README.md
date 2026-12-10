@@ -46,7 +46,7 @@ ASL-Translator/
 ├── evaluate.py # CER by word length/speed, confusion matrix, timing
 ├── live_ctc.py # Live word cutting + model prediction (no webcam code)
 ├── decode.py # Beam search, word-list decoding, confidence
-├── predict_live_ctc.py # Live app for the temporal model (default: step10_final.pt + language model)
+├── predict_live_ctc.py # Live app for the temporal model (default: step10_final.pt + language model; p = spelling so far)
 ├── kaggle_data.py # Converts Kaggle fingerspelling recordings into our clip format (Step 7)
 ├── score_outside.py # Scores the final models once on outside signers (Step 11)
 ├── word_list_outside.txt # The 50 words outside signers record (25 of ours + 25 new, one clip each)

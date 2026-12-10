@@ -423,6 +423,27 @@ python score_outside.py             # once, after everyone: results/step11_outsi
 ```
 `data_outside/` is ignored by git. Full instructions: the shared "SignSense: Outside-signer test" doc.
 
+## Live app: spelling so far (`p`)
+
+The app used to show a word only once it was finished, because the model is bidirectional (each frame's guess
+uses the frames after it). The `p` key (or `--so-far`) adds a "So far:" line while you sign: every 0.25 s the
+same model reads the frames so far and shows its greedy spelling, with the newest letter large: the letter it
+thinks you're signing now. That letter can still change, since the model hasn't seen what follows it. The word
+in the text bar is still decided from the whole word, as before, so results and scores are unchanged.
+
+| File | What changed |
+|---|---|
+| `live_ctc.py` | `WordBuilder.partial()`: the word so far as a clip, without ending it (`finish()` now uses it). |
+| `predict_live_ctc.py` | `LiveSession.show_so_far` / `so_far` / `current_letter` / `toggle_so_far()`, key `p`, `--so-far`, the "So far" line, the guide and the Keys box. Off by default. |
+| `test_live_ctc.py`, `test_predict_live_ctc.py` | +4 and +13 checks: same clip as `finish()`, updates every 0.25 s and not every frame, cleared when the word ends, the final word unchanged. |
+
+About 4 to 5 ms per update with `step10_kaggle4_anna.pt` (replaying recorded clips: BIRTHDAY grows F, FI, FIR ... ;
+the leading F is the model's, the offline results show it too).
+```bash
+python test_live_ctc.py; python test_predict_live_ctc.py   # PASS
+python predict_live_ctc.py --so-far                        # live, spelling so far on (p toggles)
+```
+
 ## Decisions carried forward
 - **Baseline is frozen.** Do not tune the static model; B is the reference.
 - **Best model:** LSTM + speed augmentation + Kaggle pretraining (4 files), decoded with beam search + letter language model. Motion features and the Transformer stay in the code, off, as measured negative results.

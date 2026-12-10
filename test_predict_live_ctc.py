@@ -123,7 +123,7 @@ results.append(check("h hides the guide", s.show_help, False))
 results.append(check("'how it works' box is short (fits top right)", 2 <= len(HOW_LINES) <= 6, True))
 keys = key_lines(LiveSession(FakeRecognizer([])))
 results.append(check("keys box: one key per line, every key the app uses",
-                     [line.split()[0] for line in keys], ["space", "backspace", "c", "w", "l", "h", "q"]))
+                     [line.split()[0] for line in keys], ["space", "backspace", "c", "w", "l", "p", "h", "q"]))
 s = LiveSession(FakeRecognizer([]))
 results.append(check("keys box shows the practice-word list is off",
                      any("practice" in line and "OFF" in line for line in key_lines(s)), True))
@@ -197,5 +197,45 @@ results.append(check("--time always loads it (compares with and without)", PL.wa
 results.append(check("live setting is the one picked on the Kaggle runs", (PL.LM_WEIGHT, PL.LM_BONUS), (1.5, 1.5)))
 results.append(check("a session uses that setting unless told otherwise",
                      (LiveSession(FakeRecognizer([]), lm=tiny_lm).lm_weight, LiveSession(FakeRecognizer([]), lm=tiny_lm).lm_bonus), (1.5, 1.5)))
+
+# --- "spelling so far" (p): the same model on the frames so far, a few times a second ---
+class GrowingRecognizer:
+    """Spells more of HELLO the more frames it is given (one letter per 5 frames), and counts its calls."""
+    def __init__(self):
+        self.calls = []
+
+    def log_probs(self, clip):
+        self.calls.append(len(clip.mask))
+        return sharp_output("HELLO"[:max(1, len(clip.mask) // 5)])
+
+
+g = GrowingRecognizer()
+s = LiveSession(g)
+feed(s, "H" * 20)
+results.append(check("so far: off by default, so the model isn't run mid-word", (s.so_far, g.calls), ("", [])))
+results.append(check("so far: --so-far starts it on", (PL.parse_args([]).so_far, PL.parse_args(["--so-far"]).so_far), (False, True)))
+
+g = GrowingRecognizer()
+s = LiveSession(g, show_so_far=True)
+feed(s, "H" * 4)
+results.append(check("so far: nothing until the hand has been seen 5 frames", (s.so_far, g.calls), ("", [])))
+feed(s, "H" * 16, start=4 / 30)
+results.append(check("so far: updated every 0.25 s, not every frame (frames 5 and 13 of 20)", g.calls, [5, 13]))
+results.append(check("so far: spelling and the current letter", (s.so_far, s.current_letter), ("HE", "E")))
+results.append(check("so far: the text bar is unchanged while signing", s.text, ""))
+feed(s, "." * 31, start=20 / 30)
+results.append(check("so far: the finished word is still read from the whole word", (s.text, g.calls[-1]), ("HELL", 20)))
+results.append(check("so far: cleared once the word ends", (s.so_far, s.current_letter), ("", "")))
+
+g = GrowingRecognizer()
+s = LiveSession(g, show_so_far=True)
+feed(s, "H" * 10)
+s.end_word()
+results.append(check("so far: space (end word now) clears it too", (s.so_far, s.text), ("", "HE")))
+s.toggle_so_far()
+results.append(check("p turns it off", (s.show_so_far, "spelling so far: OFF" in "\n".join(key_lines(s))), (False, True)))
+s.toggle_so_far()
+results.append(check("p turns it back on", (s.show_so_far, "spelling so far: ON" in "\n".join(key_lines(s))), (True, True)))
+results.append(check("the guide mentions p", any("p = " in line for line in HOW_LINES), True))
 
 print("\nPASS: all predict_live_ctc tests passed" if all(results) else "\nFAIL: some predict_live_ctc tests failed")

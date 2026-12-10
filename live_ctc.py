@@ -5,11 +5,13 @@ recorded clips (test_live_ctc.py); predict_live_ctc.py connects it to the camera
 
   WordBuilder   add(points or None, time) per frame -> a finished word clip once the hand has been gone
                 END_AFTER seconds (or finish() on a key press). Same format as dataset.load_clip().
+                partial() -> the word so far, without ending it (the live "spelling so far" line).
   Recognizer    clip -> resample to the model's fps -> standardized inputs -> per-frame log-probs -> word.
                 Recognizer.load("models/<name>.pt") uses the standardization numbers saved with the model.
 
-The model is bidirectional (every frame looks at the frames after it), so it can only answer once the word
-has ended: the delay a user feels is END_AFTER, not the model (about 2 ms per word).
+The model is bidirectional (every frame looks at the frames after it), so its real answer comes once the word
+has ended: the delay a user feels is END_AFTER, not the model (about 2 ms per word). The "spelling so far" line
+runs the same model on the frames so far; its newest letter has no frames after it yet, so it can still change.
 """
 import numpy as np
 import torch
@@ -54,11 +56,19 @@ class WordBuilder:
 
     def finish(self):
         """Ends the current word now (end of the gap, or a key press). Returns its Clip, or None."""
+        clip = self.partial()
+        self._reset()
+        return clip
+
+    def partial(self):
+        """
+        The word signed so far as a Clip, without ending it (for the live "spelling so far" line), or None if
+        there are fewer than min_hand_frames hand frames yet. Built exactly the way finish() builds the word.
+        """
         if not self._points:
             return None
         lm, ts = np.array(self._points), np.array(self._times)
         hand = ~np.isnan(lm[:, 0, 0])
-        self._reset()
         if hand.sum() < self.min_hand_frames:
             return None
         last = np.flatnonzero(hand)[-1]

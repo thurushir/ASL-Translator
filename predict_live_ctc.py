@@ -1,13 +1,16 @@
 """
 Live fingerspelling with the temporal model (LSTM + CTC). predict_live.py (the static model) is unchanged.
 
-Run: python predict_live_ctc.py [--model models/<name>.pt] [--word-list] [--no-lm]
+Run: python predict_live_ctc.py [--model models/<name>.pt] [--word-list] [--no-lm] [--so-far]
   Fingerspell a word, then drop your hand (or press space): after 1 s the word appears in the text bar.
   The model reads the whole word at once, so words appear when you finish them, not letter by letter.
   The overlay shows the word from beam search, its confidence and the next two guesses.
+  "Spelling so far" mode (p, or --so-far): while you sign, the same model reads the frames so far a few times a
+  second and shows its spelling, with the letter it thinks you're signing now. That newest letter can change: the
+  model hasn't seen what comes after it yet. The word in the text bar is still decided once the word ends.
 Keys: space = end the word now, backspace = delete last word, c = clear,
       w = show/hide the closest word from word_list.txt (off by default), h = show/hide the on-screen guide,
-      l = letter language model (spelling model) on/off, q = quit.
+      l = letter language model (spelling model) on/off, p = spelling so far on/off (off by default), q = quit.
 
 The word-list line only ever picks one of our 55 practice words, so it can't spell a new word (a name, say);
 the text bar always keeps the model's own spelling.
@@ -18,8 +21,10 @@ For an honest test of yourself, use a model that never trained on you:
 """
 import argparse
 import time
+import torch
 import decode as DE
 import lm_decode as LD
+import model_ctc as MC
 from live_ctc import WordBuilder, Recognizer
 
 DEFAULT_MODEL = "models/step10_final.pt"
@@ -27,11 +32,13 @@ WORD_LIST = "word_list.txt"
 # Step 10: the setting with the lowest CER over all three of us on the 3 Kaggle-pretrained runs (step10_lm_kaggle4*:
 # 11.8%; Step 8's 1.5, 3.0 gives 12.3% there). Fixed before any outside-signer test.
 LM_WEIGHT, LM_BONUS = 1.5, 1.5
+SO_FAR_EVERY = 0.25  # seconds between "spelling so far" updates (each is one model run, about 2 ms)
 HOW_LINES = [  # top-right box of the on-screen guide (h hides both boxes)
     "1. Fingerspell a whole word",
     "2. Drop your hand: it appears in 1 s",
     "% = how sure the model is",
     "Other guesses = next most likely spellings",
+    "p = see the spelling so far as you sign",
 ]
 
 
@@ -42,6 +49,7 @@ def key_lines(session):
             "c           clear all",
             f"w           practice words: {'ON' if session.show_word_list else 'OFF'}",
             f"l           spelling model: {'not loaded' if session.lm is None else 'ON' if session.lm_on else 'OFF'}",
+            f"p           spelling so far: {'ON' if session.show_so_far else 'OFF'}",
             "h           hide this guide",
             "q           quit"]
 
@@ -50,7 +58,7 @@ class LiveSession:
     """Webcam frames in, text and overlay out. Free of camera code so it can be tested (test_predict_live_ctc.py)."""
 
     def __init__(self, recognizer, builder=None, on_word=None, words=None, show_word_list=False, lm=None,
-                 lm_weight=LM_WEIGHT, lm_bonus=LM_BONUS):
+                 lm_weight=LM_WEIGHT, lm_bonus=LM_BONUS, show_so_far=False, so_far_every=SO_FAR_EVERY):
         self.recognizer = recognizer
         self.lm, self.lm_on = lm, lm is not None  # Step 9: letter language model (lm.py); starts on when given
         self.lm_weight, self.lm_bonus = lm_weight, lm_bonus
@@ -59,6 +67,8 @@ class LiveSession:
         self.words = list(words or [])
         self.show_word_list = show_word_list
         self.show_help = True
+        self.show_so_far, self.so_far_every = show_so_far, so_far_every
+        self.so_far, self._so_far_at = "", None  # spelling of the word in progress, and when it was last updated
         self.text = ""
         self._clear_overlay()
 
@@ -69,11 +79,38 @@ class LiveSession:
     def signing(self):
         return self.builder.in_word
 
+    @property
+    def current_letter(self):
+        """The letter the model thinks is being signed now: the last letter of the spelling so far."""
+        return self.so_far[-1:]
+
     def on_frame(self, points, now):
         self._add(self.builder.add(points, now))
+        self._update_so_far(now)
 
     def end_word(self):
         self._add(self.builder.finish())
+        self._update_so_far(None)
+
+    def _update_so_far(self, now):
+        """
+        p mode: every so_far_every seconds while a word is being signed, read the frames so far with the same model
+        (greedy: the most likely letter per frame, no spelling model). Cleared when no word is in progress.
+        """
+        if not (self.show_so_far and self.builder.in_word):
+            self.so_far, self._so_far_at = "", None
+            return
+        if self._so_far_at is not None and now - self._so_far_at < self.so_far_every:
+            return
+        clip = self.builder.partial()
+        if clip is not None:
+            self.so_far = MC.greedy_decode(torch.from_numpy(self.recognizer.log_probs(clip)))
+            self._so_far_at = now
+
+    def toggle_so_far(self):
+        """p key: spelling so far on/off."""
+        self.show_so_far = not self.show_so_far
+        self.so_far, self._so_far_at = "", None
 
     def _add(self, clip):
         if clip is None:
@@ -135,6 +172,7 @@ def parse_args(argv=None):
     p.add_argument("--word-list", action="store_true", help="start with the closest-known-word line shown (w toggles)")
     p.add_argument("--no-lm", action="store_true",
                    help="start with the letter language model off (it is on by default; l toggles it)")
+    p.add_argument("--so-far", action="store_true", help="start with the spelling-so-far line shown (p toggles)")
     p.add_argument("--lm", action="store_true", help=argparse.SUPPRESS)  # old flag (Step 9): now the default
     p.add_argument("--time", action="store_true",
                    help="no webcam: replay every recorded clip and report ms per word with and without the language model")
@@ -177,7 +215,7 @@ def main():
         print(f"[{time.time() - start:6.1f}s] {word or '(nothing)':<12} ({frames} frames){extra}")
 
     session = LiveSession(Recognizer.load(args.model), on_word=log, words=load_word_list(WORD_LIST),
-                          show_word_list=args.word_list, lm=lm)
+                          show_word_list=args.word_list, lm=lm, show_so_far=args.so_far)
     font = cv2.FONT_HERSHEY_TRIPLEX
 
     def conf_color(c):  # BGR: green when sure, orange, red when unsure
@@ -215,6 +253,11 @@ def main():
         status, color = (("Signing...", (0, 0, 255)) if session.signing
                          else ("Fingerspell a word, then drop your hand", (0, 200, 0)))
         cv2.putText(frame, status, (20, 40), font, 0.8, color, 2, cv2.LINE_AA)
+        if session.show_so_far and session.so_far:  # the word so far, with the newest letter large
+            label = f"So far: {session.so_far[:-1]}"
+            cv2.putText(frame, label, (20, 230), font, 1.0, (255, 255, 0), 2, cv2.LINE_AA)
+            x = 20 + cv2.getTextSize(label, font, 1.0, 2)[0][0] + 10
+            cv2.putText(frame, session.current_letter, (x, 240), font, 2.0, (0, 255, 255), 3, cv2.LINE_AA)
         if session.last_word:
             cv2.putText(frame, f"Model spelled: {session.last_word}  {session.confidence:.0%} sure", (20, 90), font,
                         1.1, conf_color(session.confidence), 2, cv2.LINE_AA)
@@ -244,10 +287,13 @@ def main():
             session.toggle_help()
         elif key == ord("l"):
             session.toggle_lm()
+        elif key == ord("p"):
+            session.toggle_so_far()
         return False
 
     print(f"Model: {args.model}\nKeys: space = end word, backspace = delete word, c = clear, "
-          f"w = practice-word list on/off, l = spelling model on/off, h = guide on/off, q = quit.\n")
+          f"w = practice-word list on/off, l = spelling model on/off, p = spelling so far on/off, "
+          f"h = guide on/off, q = quit.\n")
     h.start_video(h.init_hands(static_mode=False), process_frame, handle_key)
     session.end_word()
     if session.text:

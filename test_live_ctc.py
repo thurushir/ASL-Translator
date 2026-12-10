@@ -80,6 +80,18 @@ results.append(check("in_word is True while a word is being built", b.in_word, T
 b.finish()
 results.append(check("in_word is False after finish()", b.in_word, False))
 
+# --- partial(): the word so far, for the live "spelling so far" line ---
+b = L.WordBuilder()
+feed(b, "HHH")
+results.append(check("partial: nothing before 5 hand frames", b.partial(), None))
+feed(b, "HHHHHHH..", start=200.0)
+part = b.partial()
+results.append(check("partial: the hand frames so far, trailing no-hand frames trimmed", len(part.mask), 10))
+results.append(check("partial: doesn't end the word", b.in_word, True))
+whole = b.finish()
+results.append(check("partial: same clip as finish() would give at that moment",
+                     (len(whole.mask), bool(np.allclose(np.nan_to_num(whole.features), np.nan_to_num(part.features)))), (10, True)))
+
 # --- Recognizer + replay: a recorded clip fed frame by frame gives exactly the offline prediction ---
 torch.manual_seed(0)
 model = MC.make_model("lstm", MC.INPUT_SIZE, hidden=16, layers=2, dropout=0.0).eval()  # untrained is fine:
