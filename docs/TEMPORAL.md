@@ -406,7 +406,7 @@ python predict_live_ctc.py --time                               # ms per word wi
 python predict_live_ctc.py                                      # live: step10_final.pt + language model
 ```
 
-## Step 11: outside signers (tools ready; not run yet)
+## Step 11: outside signers (done: 18.3% CER on 3 new people)
 
 | File / option | What it does |
 |---|---|
@@ -422,6 +422,29 @@ python score_outside.py --check     # who and what is recorded
 python score_outside.py             # once, after everyone: results/step11_outside.md
 ```
 `data_outside/` is ignored by git. Full instructions: the shared "SignSense: Outside-signer test" doc.
+
+### Result (Step 11)
+Three people outside the team (Emily, May, Riya), 50 words each, one clip per word: 150 clips, scored once with the
+3 final models (`results/step11_outside_all.md/.json`). Mean over the 3 models, range in brackets.
+
+| Decoding | CER, all 50 words | Words fully right | Known words (25) | New words (25) |
+|---|---|---|---|---|
+| Greedy | 27.4% (25.9-29.8) | 23.8% | 25.1% | 29.5% |
+| Beam search | 28.7% (26.6-32.2) | 22.2% | 26.7% | 30.5% |
+| **Beam search + language model** | **18.3% (16.0-20.9)** | **45.3%** | **17.0%** | **19.6%** |
+
+- **New people:** 17.0% on the 25 known words vs **12.1%** for our held-out signers on the same words (Step 10 saved
+  predictions, 3 runs): about 5 points worse for people who never trained the model and had never fingerspelled these words.
+- **New words barely hurt:** 19.6% vs 17.0%, so the model isn't memorizing our 55 words.
+- **The language model is still the biggest gain:** 27.4% greedy -> 18.3%.
+- **By person:** Riya 16.1%, May 16.2%, Emily 22.6%.
+- **Common mistakes (with the language model):** S, Z, M and J missed most (33-40% of the time), then R; M read as S
+  and U as R (similar handshapes); an extra A at the start in 45 of 450 decodings (the hand coming up). Never right on any
+  person or model: BREAD and ZEBRA (both lose the R), DOOR, NO, SEVEN. Right every time: HAPPY.
+- **Caveats:** 3 people, one clip per word, and about +-2.5 points between the 3 models.
+- **Order of events:** a first score on Emily alone (`results/step11_outside.md/.json`) was run by accident before May
+  and Riya were added. Nothing was changed after it; the full set was scored once under a new name, and Emily's 50
+  clips came out identical in both runs. Both files are committed.
 
 ## Live app: spelling so far (`p`)
 
@@ -450,7 +473,7 @@ python predict_live_ctc.py --so-far                        # live, spelling so f
 - **Every setting is fixed before it is tested**, chosen with validation data from the training signers, never with a held-out or outside signer's scores. Judge changes on 3 runs.
 - **Kaggle pretraining is in (Step 10):** with 4 files it wins on every seed, 12.3% vs 19.2% CER with the language model (greedy 20.2% vs 23.8%), on one laptop. With 2 files it was borderline; more Kaggle data was the difference. Final models: `models/step10*_final.pt`.
 - **Best decoding: beam search + letter language model** (Step 8). The word-frequency step is reported both ways (with and without our 55 words); without them it changes nothing.
-- **Outside signers are scored once**, on the final models, after everything else.
+- **Outside signers are scored once**, on the final models, after everything else. Done (Step 11): 18.3% CER, 45.3% of words fully right on 3 new people (17.0% known words vs our 12.1%; 19.6% new words).
 - **Word-list decoding is reported next to plain decoding, never instead of it.**
 - Words with J or Z are reported separately. Never commit `data_seq/`, outside clips, `data/`, `model.pickle` or `models/`; do commit `results/`.
 - **Reports are written by the team.** AI-generated code is fine but must be disclosed.
